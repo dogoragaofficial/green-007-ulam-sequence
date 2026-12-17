@@ -17,7 +17,7 @@ The classical Ulam sequence starts with 1 and 2. Each new term is the smallest i
 
 For consecutive terms $p < z$, a qualifying offset $v$ is a Ulam number with $0 < v < z-p$. Two distinct Ulam terms $s,t$ strictly between $v$ and $p$ satisfy $s+t=p+v$ in an order for which both $p-s$ and $z-t$ are absent from the sequence. Their sum $z-v$ is inside the gap. Individual missing values may recur.
 
-Study 04 allows the desired number of offsets and a lower cutoff for them to be chosen before the gap. It gives no general numerical threshold and leaves open whether arbitrarily long gaps occur. See the [exact scope and comparison with earlier work](Supplement/Lead/ReviewScope01/GREEN-007-review-scope.md).
+Study 04 allows the desired number of offsets and a lower cutoff for them to be chosen before the gap. It gives no general numerical threshold and leaves open whether arbitrarily long gaps occur. See the [exact scope](Supplement/Lead/ReviewScope01/GREEN-007-review-scope.md) and [exploratory comparison with earlier work](Supplement/Literature/Study04-prior-art-20261217/Review.pdf).
 
 ## Proof status and open work
 

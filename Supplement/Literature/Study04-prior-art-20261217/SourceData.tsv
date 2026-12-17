@@ -1,0 +1,39 @@
+Key	Locator	Role in this review
+Green7	December update p. 2 note, p. 5 Problem 7	Context for U(1,2). Density and the Fourier question. Study 04 treats the positive lower bound separately.
+Fupper	§2 Definition 6 and Lemma A p. 6, proof and Remark 7(2) p. 7	Active S2 is the case L=w, q=r+w. The local rule alone admits an all-zero word. No use of the numerical upper bound.
+Ross	§7.1.3 p. 91 and §7.2 p. 93 (PDF 100, 102), also p. 80 (PDF 89)	Complement set C_a, fixed gap frequencies, and empirical missing terms with no representations. Does not require both endpoint differences to be absent in an alternative sum.
+CS	Theorem 3 p. 943 and §3 pp. 945–946, especially p. 946 after the lower bound on small summands	Minimum ratio over n steps at most 1+c(log n)/n. Skipped sums a_n+a_k for a_k at most δa_n/2 force alternative pairs i<j≤n−1. No two endpoint tests.
+Gibbs	p. 7 discussion of size 14	Conditional residue and outlier reasoning at the single offset 2. Broader claim to 263 lacks details in this passage.
+K26	Theorem 1.1 p. 1, §2.1 p. 2, §§3.1–3.3 pp. 4–5, Lemmata 3.1 and 3.2	Preceding relative gaps, single reflection and multiplicative growth control. Graph in §2.1 uses separate sides and dissociated labels. Neither paired output nor joint weighted list.
+Fgap	§2 Definition 1 p. 3, §4.1 Proposition 7(3),(4) p. 7, §4.2 Lemma 8 and Theorem 9 pp. 8–9, §6 Q14–15 p. 16	Phase hypothesis on all but five terms. Specific forced alternative outlier sums. Finite relaxation and questions on unbounded gaps. No unrestricted tail result.
+Ffinite	p. 2 definition of the exact band, Corollary 4.8 p. 19 and Remark 6.14 p. 30	If finitely many outliers from [1/3,2/3) at irrational β then bounded gaps and positive lower density. Positive natural density under finite outliers at any real β in the remark. Conditional only.
+S26	§6 p. 13, §10 Proposition 10.1 and caution preceding it p. 19	Eventually bounded smaller summands imply bounded gaps and a lower bound. Run exclusion uses two representations. Notes a missing restriction for HK19. See also Sz261 and Sz26.
+Sz261	p. 1 version line, §6 p. 13 and §10 p. 19	Main Zenodo text dated fifth version 8 December, checked beside the arXiv text. No distinct stronger case identified.
+Sz26	Supplement §S1 Proposition S1.1 p. 1	A run of r terms starting at t restricts late blocks of width t+r to at most t+1 members. A different direction from S5.
+Shidden	§1 assumptions (Rs), (D) and scales p. 2, §1.3 p. 4, Lemma 2.3 p. 6	With positive upper density d and at most s distinct unordered pairs per large member, sums of limiting fixed-shift correlations along A are at most sd on selected scales. No excess weighting or double endpoint condition.
+Reg	§1 pp. 1–2, Theorem 2 p. 2, Table 1 pp. 4–8	Periodicity for 213 listed seed pairs. U(1,2) absent. No calculation or certificates relied on.
+Finch	Definition of regular p. 210 and Theorem 2 p. 212 (PDF 2, 4)	Finitely many even terms imply eventually periodic differences. Needs the finite-even hypothesis.
+HK19	Lemma 2.4 pp. 525–526 (PDF 6–7)	Exclusion interval from two terms a,a+k for U(1,n). Read S26 §10 warning about small a. No reliance on printed statement.
+Purple	Definition 4.6 and Lemma 4.7 p. 9	General bipartiteness test for closed walks including repetitions. Expository citation only. Does not construct a Ulam walk.
+HS12	§3.1 Def. 3.1 p. 56, Thm. 3.6(d) p. 57, Def. 3.10 and Thm. 3.11(c) pp. 59–60 (PDF 75, 76, 78–79)	General finite-union, intersection and partition-regular family principles, with upward closure. No specific heavy-slot family or Ulam probe cover.
+Glass	§§2.1 and 2.1.2 pp. 126–127 (PDF 11–12), Lemma 2.2	Terminology. Upward-closed family, partition regularity, filter, ultrafilter. Online in 2026 despite the 2027 issue.
+Agaps	Theorem 1.1(i),(ii) p. 1	Gap liminf infinity is a sufficient condition for natural density zero. Conversely density zero implies gap limsup infinity as stated. Neither asserts weighted simultaneous recurrence.
+V21	Theorem 3.4 p. 3	Conditional count hypotheses concern mixed pairs and pairs meeting U. S8 needs pairs disjoint from U and controlled witnesses.
+A26	Lemma 3.4 p. 4, Proposition 3.6 pp. 4–5, Theorem 5.1 pp. 6–7	Unverified zero-density claim. Shortest-chain versus arbitrary-chain objection in the cited proof. Even an established premise would not supply the list.
+Def26	Art. 28 Thm. 1 pp. 79–80, Art. 30 §§3–5 pp. 86–87, Thm. 2 p. 87 (PDF numbering)	Claimed global slope. Unresolved move from increasing first indices to increasing sums in the capacity proof. Its stated use in the contraction makes this unsuitable as a settled implication.
+Firr	Abstract p. 1 and Theorem 7 p. 8	Generalized initial basis of 20 terms. Does not establish bounded gaps for the seed pair 1,2.
+Ftwin	Theorem 1.1 p. 3	Fixed twin lag 2. Block lower bound with irrational β in I, FAR and finite outliers. No general gap family.
+Fdiff	§2 (A1) p. 3	Existence of limiting fixed-lag pair frequencies is assumed.
+Fchain	§2 Definition 1 p. 4	Defines the larger summand as parent. Link allows both summands and the midpoint.
+Rig	Theorem 5.8 p. 22	Classification of logical complexity of rational density comparisons. Screen only.
+Struct	Abstract p. 1	Variant allowing equal summands. Screen only.
+KS18	p. 10 Lemma 3 and surrounding discussion	Ulam set equivalence and alternative representations. Screen only.
+St15	Abstract p. 1	Fourier context. Screen only.
+Cho	Abstract p. 1	Conditional spectral extraction at positive upper density. Screen only.
+ChoJan	Abstract p. 1	Conditional explanation of signal assuming a Fourier peak. Screen only.
+Finch2	Theorem 1 p. 1	Seeds 2 and 2^k−1 for k≥3. Screen only.
+Z20	Theorem 5.1 p. 5	Older addition-chain claim of zero density. Screen only.
+Z25	Theorem 4.2 p. 6	Logarithmic density claim. Screen only.
+Gaps	Study 02, pp. 2–3, parts 3–4	The budget criterion used by the released derivation. No novelty assessment of this study.
+Pairs	Study 03, pp. 1–3, F1–F5 and Theorem 1	Prior internal alternative, pairs, shift rule, failure cover and fixed cutoffs. No novelty assessment of this study.
+Study04	Study 04, pp. 1–5, Lemmas 1–5 and Theorems 1–2	Target only. See Targets.tsv and Internal.sha256 for exact declarations and reviewed inputs.
