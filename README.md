@@ -2,7 +2,11 @@
 
 **Four studies establish partial results. The density and Fourier questions remain open in this work.**
 
-[Read the 37-page volume](GREEN-007/01%20-%20The%20Ulam%20sequence.pdf) · [Download the original evidence ZIP](https://github.com/dogoragaofficial/green-007-ulam-sequence/releases/download/studies-01-04/GREEN-007-Complete-Research.zip) · [Review the claims](GREEN-007/Edition/Claim-register.tsv) · [Read the follow-up notes](Supplement/)
+**[Read the full research paper (PDF, 37 pages)](GREEN-007-Full-Research-Paper.pdf)** · [Download PDF](GREEN-007-Full-Research-Paper.pdf?raw=1)
+
+The volume includes all four studies, the working note, the gap chart and the literature audit. For the main result on missing pairs, see [Study 04, *What long Ulam gaps force*](Papers/04-What-Long-Ulam-Gaps-Force.pdf) on pages 23–28 of the volume. [Open all four papers separately](Papers/).
+
+[Download the original evidence ZIP](https://github.com/dogoragaofficial/green-007-ulam-sequence/releases/download/studies-01-04/GREEN-007-Complete-Research.zip) · [Review the claims](GREEN-007/Edition/Claim-register.tsv) · [Read the follow-up notes](Supplement/)
 
 The classical Ulam sequence starts with 1 and 2. Each new term is the smallest integer larger than the last term with exactly one representation as a sum of two distinct earlier terms, ignoring order. [Green’s Problem 7](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=5) asks about a positive limiting density and a striking pattern in the Fourier frequencies of this sequence.
 
@@ -10,10 +14,10 @@ The classical Ulam sequence starts with 1 and 2. Each new term is the smallest i
 
 | Study and paper | Result | Lean declarations | Evidence |
 |---|---|---:|---|
-| 01 · [Counting the classical Ulam sequence](GREEN-007/Research/GREEN-007/Correspondence01/Paper01/Paper.pdf) | Equivalent constructions, enumeration and counting | 15 | [Review](GREEN-007/Research/GREEN-007/Correspondence01/Decision01.md) |
-| 02 · [Long gaps in the Ulam sequence](GREEN-007/Research/GREEN-007/Lead/Gap02/Paper/Paper.pdf) | Sufficient conditions for positive lower density, with the gap estimates still unproved | 5 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap02/Decision.md) |
-| 03 · [Pairs missing from the Ulam sequence](GREEN-007/Research/GREEN-007/Lead/Gap03/Paper/Paper.pdf) | Two qualifying offsets for gaps longer than 57 and four for gaps longer than 77 | 14 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap03/Decision.md) |
-| 04 · [What long Ulam gaps force](GREEN-007/Research/GREEN-007/Lead/Gap04/Paper/Paper.pdf) | Any fixed finite number of qualifying offsets in sufficiently long gaps, and a necessary condition if positive lower density fails | 14 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap04/Decision.md) |
+| 01 · [Counting the classical Ulam sequence](Papers/01-Counting-the-Classical-Ulam-Sequence.pdf) | Equivalent constructions, enumeration and counting | 15 | [Review](GREEN-007/Research/GREEN-007/Correspondence01/Decision01.md) |
+| 02 · [Long gaps in the Ulam sequence](Papers/02-Long-Gaps-in-the-Ulam-Sequence.pdf) | Sufficient conditions for positive lower density, with the gap estimates still unproved | 5 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap02/Decision.md) |
+| 03 · [Pairs missing from the Ulam sequence](Papers/03-Pairs-Missing-from-the-Ulam-Sequence.pdf) | Two qualifying offsets for gaps longer than 57 and four for gaps longer than 77 | 14 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap03/Decision.md) |
+| 04 · [What long Ulam gaps force](Papers/04-What-Long-Ulam-Gaps-Force.pdf) | Any fixed finite number of qualifying offsets in sufficiently long gaps, and a necessary condition if positive lower density fails | 14 | [Review](GREEN-007/Research/GREEN-007/Lead/Gap04/Decision.md) |
 
 For consecutive terms $p < z$, a qualifying offset $v$ is a Ulam number with $0 < v < z-p$. Two distinct Ulam terms $s,t$ strictly between $v$ and $p$ satisfy $s+t=p+v$ in an order for which both $p-s$ and $z-t$ are absent from the sequence. Their sum $z-v$ is inside the gap. Individual missing values may recur.
 
