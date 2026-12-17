@@ -1,0 +1,93 @@
+{
+  "claimFileSHA256": "ee54f60201975fc7683b0685ddec57373b2e00bfef8eff8ba74ae3699bbd96df",
+  "constructionSHA256": "4f3b6739b6c47406b73f70fdcc8c973af5094e5561d610f32647daea64a42de0",
+  "status": "author draft, no reference hash implied",
+  "targets": {
+    "C2": {
+      "claim": "Every u strictly increasing on positive indices whose positive-index range equals the true entries of ulam satisfies Greedy.",
+      "directProjectDependencies": [
+        "V4"
+      ],
+      "id": "C2",
+      "proof": {
+        "file": "Solution.lean",
+        "fullFileSHA256": "bac2016d95bab1e3081b5d0da0d80bdf1ac5fa54e3a874c74d27ae7fa10767b3",
+        "linesInclusive": [
+          44,
+          116
+        ],
+        "spanSHA256": "7583ce2d8f250bf7afe79733588e9464b82a074a1ffb6d52f9181b2f7e28cbed"
+      },
+      "role": "new",
+      "target": {
+        "file": "Green007.lean",
+        "fullFileSHA256": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+        "linesInclusive": [
+          120,
+          121
+        ],
+        "spanSHA256": "06c1677da31f451f0f40ff500713fc54ab54cc0485c4eb34a0c1f13a051f6a34"
+      },
+      "theorem": "Green007.Proofs.valuesToGreedy",
+      "type": "Green007.Obligations.valuesToGreedy"
+    },
+    "E1": {
+      "claim": "Some function u from naturals to naturals satisfies the one-based Greedy predicate, including strict increase and all least-next conditions from index 2 onward.",
+      "directProjectDependencies": [
+        "E2",
+        "V4",
+        "C2"
+      ],
+      "id": "E1",
+      "proof": {
+        "file": "Solution.lean",
+        "fullFileSHA256": "bac2016d95bab1e3081b5d0da0d80bdf1ac5fa54e3a874c74d27ae7fa10767b3",
+        "linesInclusive": [
+          119,
+          162
+        ],
+        "spanSHA256": "502ccafeb4adba108e4d82972bf9da2be6e1694b63ddd2b1292ac6b893fbaf8e"
+      },
+      "role": "new",
+      "target": {
+        "file": "Green007.lean",
+        "fullFileSHA256": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+        "linesInclusive": [
+          111,
+          112
+        ],
+        "spanSHA256": "bb3672cace0e7ffe533e8e3707f9a57a3a70b82a9f17a0083d386d775631c4a3"
+      },
+      "theorem": "Green007.Proofs.greedyExists",
+      "type": "Green007.Obligations.greedyExists"
+    },
+    "E2": {
+      "claim": "For each natural B there exists a natural x > B with ulam x true.",
+      "directProjectDependencies": [
+        "V4"
+      ],
+      "id": "E2",
+      "proof": {
+        "file": "Solution.lean",
+        "fullFileSHA256": "bac2016d95bab1e3081b5d0da0d80bdf1ac5fa54e3a874c74d27ae7fa10767b3",
+        "linesInclusive": [
+          7,
+          41
+        ],
+        "spanSHA256": "5c7ff840eb16fa80b503f696edc58f4302d345a1c85847fe8dfc96f64f247dc8"
+      },
+      "role": "new",
+      "target": {
+        "file": "Green007.lean",
+        "fullFileSHA256": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+        "linesInclusive": [
+          114,
+          115
+        ],
+        "spanSHA256": "4d56e21a9ae4c9ad7d69e25f44e8827b598de4dd98cc9a93b58e8039582852e1"
+      },
+      "theorem": "Green007.Proofs.unbounded",
+      "type": "Green007.Obligations.unbounded"
+    }
+  }
+}

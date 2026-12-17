@@ -1,0 +1,7 @@
+{
+  "Green007.Proofs.naturalImpliesLower": "For every Boolean set of naturals counted on [1,N], a strictly positive cut limit implies the eventual reciprocal lower bound.",
+  "Green007.Proofs.lowerWithoutLimit": "Some Boolean set of naturals counted on [1,N] satisfies that reciprocal bound but has no cut limit at all. The set need not be the Ulam set.",
+  "Green007.Proofs.naturalCriterion": "For each Boolean set s of naturals with C(N) its count on [1,N], a strictly positive cut limit is equivalent to the reciprocal lower bound together with the following condition. For each positive natural k some positive threshold works for all ordered M,N at or above it with k·C(M)·N < k·C(N)·M + M·N.",
+  "Green007.Proofs.realBridge": "For all C : Nat → Nat, PositiveNatural C iff there is a strictly positive real limit of (C N : ℝ) / (N : ℝ) as N tends to infinity.",
+  "Green007.Proofs.anyRealBridge": "For all C : Nat → Nat, (∃ d, RealCut d ∧ Converges C d) iff there is a real limit of (C N : ℝ) / (N : ℝ) as N tends to infinity, without requiring positivity."
+}

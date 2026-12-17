@@ -1,0 +1,21 @@
+Solution.lean:120:24: error: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Solution.lean:136:50: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≤ -2
+where
+ a := ↑2 ^ J
+Solution.lean:139:63: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 1
+  a - b ≥ 2
+where
+ a := ↑N
+ b := ↑2 ^ J
+'Green007.Gaps.gapHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.budgetOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfBudget' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfDirect' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

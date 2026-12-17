@@ -1,0 +1,8 @@
+{
+  "Green007.Gaps.Forcing.massSplit": "S9. ∀ (u : Nat → Nat) (P Q R : Nat → Prop) (L X T V n : Nat), (∀ m, P m → L < gap u m → Q m ∨ R m) → mass u P X (L+T+V) n ≤ mass u Q X T n + mass u R X V n. Pointwise excess inequality under a two-way cover of sufficiently long slots.",
+  "Green007.Gaps.Forcing.heavySplit": "S10. ∀ (u : Nat → Nat) (P Q R : Nat → Prop) (L : Nat), Heavy u P → (∀ m, P m → L < gap u m → Q m ∨ R m) → Heavy u Q ∨ Heavy u R. One side retains positive excess at arbitrarily late scales, even after any fixed truncation.",
+  "Green007.Gaps.Forcing.heavyOfFailure": "S11. ∀ u : Nat → Nat, Greedy u → ¬ Green007.positiveLowerDensity → Heavy u (fun _ => True). If L fails, the entire family is heavy by the Study 02 budget test.",
+  "Green007.Gaps.Forcing.heavyProbe": "S12. ∀ (u : Nat → Nat), Greedy u → ∀ (P : Nat → Prop) (k : Nat), Heavy u P → ∃ v, k < v ∧ U v ∧ Heavy u (fun m => P m ∧ Works u v m). Select one fixed probe beyond k, preserving heaviness. No fixed common coefficient asserted.",
+  "Green007.Gaps.Forcing.persistentProbes": "S13. ∀ u : Nat → Nat, Greedy u → ¬ Green007.positiveLowerDensity → ∃ f : Nat → Nat, Persistent u f. A single increasing sequence of member probes with each finite initial segment jointly good on a heavy family if L fails.",
+  "Green007.Gaps.Forcing.lowerOfNoPersistence": "S14. ∀ u : Nat → Nat, Greedy u → (¬ ∃ f : Nat → Nat, Persistent u f) → Green007.positiveLowerDensity. Ruling out persistent sequences suffices for L. This exclusion is not established."
+}

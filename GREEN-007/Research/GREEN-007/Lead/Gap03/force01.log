@@ -1,0 +1,31 @@
+Solution.lean:93:4: error: unsolved goals
+case pos
+u : Nat → Nat
+hu : Greedy u
+m v s t i w a b : Nat
+hv : 0 < v
+hvg : v < u (m + 3) - u (m + 2)
+hw : 0 < w
+hwg : w < u (i + 3) - u (i + 2)
+h₁ : u (m + 2) - s = u (i + 2) - a
+h₂ : u (m + 3) - t = u (i + 3) - b
+left✝¹³ : v < s
+left✝¹² : s < u (m + 2)
+left✝¹¹ : v < t
+left✝¹⁰ : t < u (m + 2)
+left✝⁹ : s ≠ t
+left✝⁸ : U s
+left✝⁷ : U t
+right✝¹ : s + t = u (m + 2) + v
+left✝⁶ : w < a
+left✝⁵ : a < u (i + 2)
+left✝⁴ : w < b
+left✝³ : b < u (i + 2)
+left✝² : a ≠ b
+left✝¹ : U a
+left✝ : U b
+right✝ : a + b = u (i + 2) + w
+j k : Nat
+lt : j < k
+h : j + 3 = k + 2
+⊢ u (k + 2) ≤ u (k + 2)

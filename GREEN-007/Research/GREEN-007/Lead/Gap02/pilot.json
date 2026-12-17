@@ -1,0 +1,2372 @@
+{
+  "scope": "Finite experiment only. No Lean certificate.",
+  "source": "72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959",
+  "terms": 2482471,
+  "last": 33554391,
+  "pilot": "1a3fb12a6e8cfe5e6e61757f3903337aad9ed9156a7a146609f1a99e8d04f4b5",
+  "blocks": [
+    {
+      "j": 12,
+      "terms": 311,
+      "max_gap_first_endpoint_previous_a_b": [
+        100,
+        5484,
+        5384,
+        102,
+        5382
+      ],
+      "a339_at_g_gt_128": 0,
+      "common_a_at_g_gt_128": [],
+      "64": {
+        "excess": 88,
+        "weighted": 384,
+        "fraction_excess": 0.021484375,
+        "tests": [
+          {
+            "t": 64,
+            "N": 6,
+            "allowed": 4,
+            "pass": false
+          },
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 0,
+        "weighted": 0,
+        "fraction_excess": 0.0,
+        "tests": [
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 13,
+      "terms": 633,
+      "max_gap_first_endpoint_previous_a_b": [
+        100,
+        11881,
+        11781,
+        102,
+        11779
+      ],
+      "a339_at_g_gt_128": 0,
+      "common_a_at_g_gt_128": [],
+      "64": {
+        "excess": 115,
+        "weighted": 448,
+        "fraction_excess": 0.0140380859375,
+        "tests": [
+          {
+            "t": 64,
+            "N": 7,
+            "allowed": 8,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 0,
+        "weighted": 0,
+        "fraction_excess": 0.0,
+        "tests": [
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 14,
+      "terms": 1235,
+      "max_gap_first_endpoint_previous_a_b": [
+        122,
+        18918,
+        18796,
+        339,
+        18579
+      ],
+      "a339_at_g_gt_128": 0,
+      "common_a_at_g_gt_128": [],
+      "64": {
+        "excess": 216,
+        "weighted": 704,
+        "fraction_excess": 0.01318359375,
+        "tests": [
+          {
+            "t": 64,
+            "N": 11,
+            "allowed": 17,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 0,
+        "weighted": 0,
+        "fraction_excess": 0.0,
+        "tests": [
+          {
+            "t": 128,
+            "N": 0,
+            "allowed": 8,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 15,
+      "terms": 2460,
+      "max_gap_first_endpoint_previous_a_b": [
+        262,
+        64682,
+        64420,
+        2581,
+        62101
+      ],
+      "a339_at_g_gt_128": 0,
+      "common_a_at_g_gt_128": [
+        [
+          206,
+          2
+        ],
+        [
+          8008,
+          1
+        ],
+        [
+          2581,
+          1
+        ]
+      ],
+      "64": {
+        "excess": 934,
+        "weighted": 2752,
+        "fraction_excess": 0.02850341796875,
+        "tests": [
+          {
+            "t": 64,
+            "N": 31,
+            "allowed": 33,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 4,
+            "allowed": 9,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 152,
+        "weighted": 768,
+        "fraction_excess": 0.004638671875,
+        "tests": [
+          {
+            "t": 128,
+            "N": 4,
+            "allowed": 17,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 16,
+      "terms": 4844,
+      "max_gap_first_endpoint_previous_a_b": [
+        210,
+        106364,
+        106154,
+        339,
+        106025
+      ],
+      "a339_at_g_gt_128": 4,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          4
+        ],
+        [
+          2581,
+          3
+        ],
+        [
+          273,
+          1
+        ]
+      ],
+      "64": {
+        "excess": 1896,
+        "weighted": 5376,
+        "fraction_excess": 0.0289306640625,
+        "tests": [
+          {
+            "t": 64,
+            "N": 68,
+            "allowed": 66,
+            "pass": false
+          },
+          {
+            "t": 128,
+            "N": 8,
+            "allowed": 17,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 5,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 330,
+        "weighted": 1024,
+        "fraction_excess": 0.005035400390625,
+        "tests": [
+          {
+            "t": 128,
+            "N": 8,
+            "allowed": 33,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 9,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 17,
+      "terms": 9665,
+      "max_gap_first_endpoint_previous_a_b": [
+        315,
+        253034,
+        252719,
+        10831,
+        242203
+      ],
+      "a339_at_g_gt_128": 4,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          4
+        ],
+        [
+          2581,
+          3
+        ],
+        [
+          20643,
+          1
+        ],
+        [
+          983,
+          1
+        ]
+      ],
+      "64": {
+        "excess": 3293,
+        "weighted": 9408,
+        "fraction_excess": 0.02512359619140625,
+        "tests": [
+          {
+            "t": 64,
+            "N": 119,
+            "allowed": 130,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 12,
+            "allowed": 34,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 9,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 615,
+        "weighted": 1792,
+        "fraction_excess": 0.00469207763671875,
+        "tests": [
+          {
+            "t": 128,
+            "N": 12,
+            "allowed": 66,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 17,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 5,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 18,
+      "terms": 19335,
+      "max_gap_first_endpoint_previous_a_b": [
+        218,
+        371984,
+        371766,
+        983,
+        371001
+      ],
+      "a339_at_g_gt_128": 16,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          16
+        ],
+        [
+          983,
+          7
+        ],
+        [
+          2581,
+          5
+        ],
+        [
+          1308,
+          2
+        ]
+      ],
+      "64": {
+        "excess": 7943,
+        "weighted": 21888,
+        "fraction_excess": 0.030300140380859375,
+        "tests": [
+          {
+            "t": 64,
+            "N": 278,
+            "allowed": 260,
+            "pass": false
+          },
+          {
+            "t": 128,
+            "N": 32,
+            "allowed": 66,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 18,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 5,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 1169,
+        "weighted": 4096,
+        "fraction_excess": 0.004459381103515625,
+        "tests": [
+          {
+            "t": 128,
+            "N": 32,
+            "allowed": 130,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 0,
+            "allowed": 34,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 9,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 19,
+      "terms": 38727,
+      "max_gap_first_endpoint_previous_a_b": [
+        587,
+        934296,
+        933709,
+        983,
+        933313
+      ],
+      "a339_at_g_gt_128": 18,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          18
+        ],
+        [
+          2581,
+          13
+        ],
+        [
+          983,
+          8
+        ],
+        [
+          273,
+          5
+        ]
+      ],
+      "64": {
+        "excess": 14941,
+        "weighted": 41408,
+        "fraction_excess": 0.028497695922851562,
+        "tests": [
+          {
+            "t": 64,
+            "N": 535,
+            "allowed": 517,
+            "pass": false
+          },
+          {
+            "t": 128,
+            "N": 50,
+            "allowed": 132,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 34,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 10,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 2163,
+        "weighted": 7168,
+        "fraction_excess": 0.0041255950927734375,
+        "tests": [
+          {
+            "t": 128,
+            "N": 50,
+            "allowed": 260,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 1,
+            "allowed": 66,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 18,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 5,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 20,
+      "terms": 77569,
+      "max_gap_first_endpoint_previous_a_b": [
+        337,
+        1137338,
+        1137001,
+        339,
+        1136999
+      ],
+      "a339_at_g_gt_128": 42,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          42
+        ],
+        [
+          2581,
+          30
+        ],
+        [
+          983,
+          23
+        ],
+        [
+          273,
+          12
+        ]
+      ],
+      "64": {
+        "excess": 30908,
+        "weighted": 83456,
+        "fraction_excess": 0.029476165771484375,
+        "tests": [
+          {
+            "t": 64,
+            "N": 1034,
+            "allowed": 1032,
+            "pass": false
+          },
+          {
+            "t": 128,
+            "N": 127,
+            "allowed": 261,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 4,
+            "allowed": 68,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 18,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 6,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 5147,
+        "weighted": 17280,
+        "fraction_excess": 0.004908561706542969,
+        "tests": [
+          {
+            "t": 128,
+            "N": 127,
+            "allowed": 517,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 4,
+            "allowed": 132,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 34,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 10,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 21,
+      "terms": 155729,
+      "max_gap_first_endpoint_previous_a_b": [
+        350,
+        3201987,
+        3201637,
+        1308,
+        3200679
+      ],
+      "a339_at_g_gt_128": 79,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          79
+        ],
+        [
+          2581,
+          56
+        ],
+        [
+          983,
+          35
+        ],
+        [
+          273,
+          20
+        ]
+      ],
+      "64": {
+        "excess": 58367,
+        "weighted": 159744,
+        "fraction_excess": 0.027831554412841797,
+        "tests": [
+          {
+            "t": 64,
+            "N": 2020,
+            "allowed": 2059,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 224,
+            "allowed": 520,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 7,
+            "allowed": 133,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 36,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 10,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 8611,
+        "weighted": 30464,
+        "fraction_excess": 0.004106044769287109,
+        "tests": [
+          {
+            "t": 128,
+            "N": 224,
+            "allowed": 1032,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 7,
+            "allowed": 261,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 68,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 18,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 6,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 22,
+      "terms": 310405,
+      "max_gap_first_endpoint_previous_a_b": [
+        359,
+        4398076,
+        4397717,
+        13531,
+        4384545
+      ],
+      "a339_at_g_gt_128": 145,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          145
+        ],
+        [
+          2581,
+          127
+        ],
+        [
+          983,
+          102
+        ],
+        [
+          273,
+          38
+        ]
+      ],
+      "64": {
+        "excess": 119729,
+        "weighted": 323840,
+        "fraction_excess": 0.028545618057250977,
+        "tests": [
+          {
+            "t": 64,
+            "N": 4024,
+            "allowed": 4112,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 478,
+            "allowed": 1035,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 20,
+            "allowed": 264,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 69,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 20,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 6,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 20563,
+        "weighted": 66304,
+        "fraction_excess": 0.00490260124206543,
+        "tests": [
+          {
+            "t": 128,
+            "N": 478,
+            "allowed": 2059,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 20,
+            "allowed": 520,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 0,
+            "allowed": 133,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 36,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 10,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 23,
+      "terms": 620595,
+      "max_gap_first_endpoint_previous_a_b": [
+        543,
+        14963099,
+        14962556,
+        2581,
+        14960518
+      ],
+      "a339_at_g_gt_128": 307,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          307
+        ],
+        [
+          2581,
+          265
+        ],
+        [
+          983,
+          168
+        ],
+        [
+          273,
+          91
+        ]
+      ],
+      "64": {
+        "excess": 244847,
+        "weighted": 663296,
+        "fraction_excess": 0.029188036918640137,
+        "tests": [
+          {
+            "t": 64,
+            "N": 8140,
+            "allowed": 8214,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 984,
+            "allowed": 2064,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 62,
+            "allowed": 523,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 136,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 37,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 12,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4194304,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 41748,
+        "weighted": 142336,
+        "fraction_excess": 0.004976749420166016,
+        "tests": [
+          {
+            "t": 128,
+            "N": 984,
+            "allowed": 4112,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 62,
+            "allowed": 1035,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 264,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 69,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 20,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 6,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4194304,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "j": 24,
+      "terms": 1240581,
+      "max_gap_first_endpoint_previous_a_b": [
+        543,
+        28701814,
+        28701271,
+        983,
+        28700831
+      ],
+      "a339_at_g_gt_128": 573,
+      "common_a_at_g_gt_128": [
+        [
+          339,
+          573
+        ],
+        [
+          2581,
+          527
+        ],
+        [
+          983,
+          348
+        ],
+        [
+          273,
+          197
+        ]
+      ],
+      "64": {
+        "excess": 488191,
+        "weighted": 1306688,
+        "fraction_excess": 0.029098451137542725,
+        "tests": [
+          {
+            "t": 64,
+            "N": 16197,
+            "allowed": 16416,
+            "pass": true
+          },
+          {
+            "t": 128,
+            "N": 1932,
+            "allowed": 4118,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 87,
+            "allowed": 1040,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 267,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 72,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 21,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 8,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 3,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4194304,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8388608,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      },
+      "128": {
+        "excess": 81092,
+        "weighted": 270080,
+        "fraction_excess": 0.0048334598541259766,
+        "tests": [
+          {
+            "t": 128,
+            "N": 1932,
+            "allowed": 8214,
+            "pass": true
+          },
+          {
+            "t": 256,
+            "N": 87,
+            "allowed": 2064,
+            "pass": true
+          },
+          {
+            "t": 512,
+            "N": 1,
+            "allowed": 523,
+            "pass": true
+          },
+          {
+            "t": 1024,
+            "N": 0,
+            "allowed": 136,
+            "pass": true
+          },
+          {
+            "t": 2048,
+            "N": 0,
+            "allowed": 37,
+            "pass": true
+          },
+          {
+            "t": 4096,
+            "N": 0,
+            "allowed": 12,
+            "pass": true
+          },
+          {
+            "t": 8192,
+            "N": 0,
+            "allowed": 4,
+            "pass": true
+          },
+          {
+            "t": 16384,
+            "N": 0,
+            "allowed": 2,
+            "pass": true
+          },
+          {
+            "t": 32768,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 65536,
+            "N": 0,
+            "allowed": 1,
+            "pass": true
+          },
+          {
+            "t": 131072,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 262144,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 524288,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 1048576,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 2097152,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 4194304,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          },
+          {
+            "t": 8388608,
+            "N": 0,
+            "allowed": 0,
+            "pass": true
+          }
+        ]
+      }
+    }
+  ],
+  "original": {
+    "64": {
+      "tests": 156,
+      "failures": [
+        [
+          12,
+          {
+            "t": 64,
+            "N": 6,
+            "allowed": 4,
+            "pass": false
+          }
+        ],
+        [
+          16,
+          {
+            "t": 64,
+            "N": 68,
+            "allowed": 66,
+            "pass": false
+          }
+        ],
+        [
+          18,
+          {
+            "t": 64,
+            "N": 278,
+            "allowed": 260,
+            "pass": false
+          }
+        ],
+        [
+          19,
+          {
+            "t": 64,
+            "N": 535,
+            "allowed": 517,
+            "pass": false
+          }
+        ],
+        [
+          20,
+          {
+            "t": 64,
+            "N": 1034,
+            "allowed": 1032,
+            "pass": false
+          }
+        ]
+      ]
+    },
+    "128": {
+      "tests": 143,
+      "failures": []
+    }
+  }
+}

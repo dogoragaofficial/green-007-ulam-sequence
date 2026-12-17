@@ -1,0 +1,99 @@
+2026-12-17T13:13:36.6911423+01:00
+lean --version
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -DwarningAsError=true -o Green007.olean Green007.lean
+lean -DwarningAsError=true -o GapDefs.olean GapDefs.lean
+lean -DwarningAsError=true -o ForceDefs.olean ForceDefs.lean
+lean -DwarningAsError=true -o ShiftDefs.olean ShiftDefs.lean
+lean -o Challenge.olean Challenge.lean
+Challenge.lean:7:8: warning: declaration uses `sorry`
+Challenge.lean:15:8: warning: declaration uses `sorry`
+Challenge.lean:18:8: warning: declaration uses `sorry`
+Challenge.lean:23:8: warning: declaration uses `sorry`
+Challenge.lean:29:8: warning: declaration uses `sorry`
+Challenge.lean:35:8: warning: declaration uses `sorry`
+Challenge.lean:41:8: warning: declaration uses `sorry`
+Challenge.lean:47:8: warning: declaration uses `sorry`
+lean -DwarningAsError=true Names.lean
+Green007.Gaps.Forcing.coverTwo (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m h : Nat),
+      0 < h →
+        h < Green007.Gaps.gap u m →
+          ∃ a b e,
+            Green007.Gaps.Forcing.Large h b ∧
+              ∀ (v : Nat),
+                Green007.Gaps.Forcing.On 0 h v →
+                  Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3)) v ∨
+                    v = e ∨ Green007.Gaps.Forcing.Hit (u (m + 2)) a v ∨ Green007.Gaps.Forcing.Hit (u (m + 2)) b v
+Green007.Gaps.Forcing.hitIndependent (p r k h : Nat) :
+  Green007.Gaps.Forcing.Large h r → Green007.Gaps.Forcing.Independent k h (Green007.Gaps.Forcing.Hit p r)
+Green007.Gaps.Forcing.oddObstruction (k v w p a b : Nat) :
+  k < v →
+    v < w →
+      Green007.Gaps.Forcing.U v →
+        Green007.Gaps.Forcing.U w →
+          Green007.Gaps.Forcing.U (w - v) →
+            k < a →
+              k < b →
+                Green007.Gaps.Forcing.Hit p a v →
+                  Green007.Gaps.Forcing.Hit p b w → Green007.Gaps.Forcing.U p → ¬Green007.Gaps.Forcing.Split k (p + w)
+Green007.Gaps.Forcing.fixedEscape (u : Nat → Nat) :
+  Green007.Greedy u →
+    Green007.Gaps.Forcing.UnboundedGaps u →
+      ∀ (k a : Nat),
+        ∃ h,
+          k < h ∧
+            a < h ∧
+              ∀ (m : Nat),
+                h < Green007.Gaps.gap u m →
+                  ∀ (b : Nat), Green007.Gaps.Forcing.Large h b → Green007.Gaps.Forcing.Escape k h (u (m + 2)) a b
+Green007.Gaps.Forcing.uniformEscape (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (k : Nat),
+      ∃ h,
+        k < h ∧
+          ∀ (m : Nat),
+            h < Green007.Gaps.gap u m →
+              ∀ (a b : Nat), Green007.Gaps.Forcing.Large h b → Green007.Gaps.Forcing.Escape k h (u (m + 2)) a b
+Green007.Gaps.Forcing.goodTail (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (k : Nat),
+      ∃ h,
+        k < h ∧
+          ∀ (m : Nat),
+            h < Green007.Gaps.gap u m → ∃ v, k < v ∧ v ≤ h ∧ Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3)) v
+Green007.Gaps.Forcing.manyGood (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (n k : Nat),
+      ∃ h,
+        k < h ∧
+          ∀ (m : Nat),
+            h < Green007.Gaps.gap u m →
+              Green007.Gaps.Forcing.Many (Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3))) n k h
+Green007.Gaps.Forcing.manyPairs (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (n k : Nat),
+      ∃ h,
+        k < h ∧
+          ∀ (m : Nat),
+            h < Green007.Gaps.gap u m →
+              have p := u (m + 2);
+              have z := u (m + 3);
+              ∃ f s t x y,
+                (∀ (i j : Nat), i < j → j < n → f i < f j ∧ x j + y j < x i + y i ∧ (x i ≠ x j ∨ y i ≠ y j)) ∧
+                  ∀ (i : Nat),
+                    i < n →
+                      k < f i ∧
+                        f i ≤ h ∧
+                          Green007.Gaps.Forcing.U (f i) ∧
+                            Green007.Gaps.Forcing.Edge p (f i) (s i) (t i) ∧
+                              x i = p - s i ∧
+                                y i = z - t i ∧
+                                  0 < x i ∧
+                                    0 < y i ∧
+                                      ¬Green007.Gaps.Forcing.U (x i) ∧
+                                        ¬Green007.Gaps.Forcing.U (y i) ∧
+                                          p < x i + y i ∧
+                                            x i + y i < z ∧ ¬Green007.Gaps.Forcing.U (x i + y i) ∧ x i + y i + f i = z
+2026-12-17T13:13:40.7566613+01:00

@@ -1,0 +1,9 @@
+{
+  "Challenge.lean": "992bd9c03e2718b14b4986921c2c719cfef5897eec41b9c6d6120a0d6a43efa5",
+  "Solution.lean": "114131e4ca457cbcc5e56c8bd92028875b81aa7bf992c2fe908a0dc3b0e1623c",
+  "claims.json": "08f1e4b27d09ca654c6dfc1a13512a051df51831444f055d05c389b87d83c49c",
+  "comparator.json": "47b476093e6ed66560dea2a22be5b85e5f763318a2c7b8e58bad2f551ad6ec79",
+  "lake-manifest.json": "cbb5376d82243ea008c1794498af1cd85b34d6ec3edaa0d8975fb086e8e8cc1e",
+  "lakefile.toml": "39e4a713f85d270e367591c97301973ab4bde8aaa12265bf88fdf7f28d538dc9",
+  "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+}

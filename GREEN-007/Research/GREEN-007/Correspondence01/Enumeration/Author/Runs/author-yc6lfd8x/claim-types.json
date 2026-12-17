@@ -1,0 +1,44 @@
+{
+  "Green007.Proofs.greedyExists": {
+    "claim": "Some function u from naturals to naturals satisfies the one-based Greedy predicate, including strict increase and all least-next conditions from index 2 onward.",
+    "id": "E1",
+    "role": "new",
+    "type": "Green007.Obligations.greedyExists"
+  },
+  "Green007.Proofs.oneRepresentation": {
+    "claim": "For every Boolean membership function s on naturals and every natural x, repCount s x equals one iff exactly one pair of positive members a < b of s has sum x.",
+    "id": "V3",
+    "role": "imported",
+    "type": "Green007.Obligations.oneRepresentation"
+  },
+  "Green007.Proofs.prefixStable": {
+    "claim": "For all natural x ≤ N, the lookup for x in the table through N equals ulam x.",
+    "id": "V2",
+    "role": "imported",
+    "type": "Green007.Obligations.prefixStable"
+  },
+  "Green007.Proofs.tableSize": {
+    "claim": "For every natural N, the table through N has N+1 entries.",
+    "id": "V1",
+    "role": "imported",
+    "type": "Green007.Obligations.tableSize"
+  },
+  "Green007.Proofs.unbounded": {
+    "claim": "For each natural B there exists a natural x > B with ulam x true.",
+    "id": "E2",
+    "role": "new",
+    "type": "Green007.Obligations.unbounded"
+  },
+  "Green007.Proofs.valueRule": {
+    "claim": "For every natural x, ulam x is true iff x is 1, x is 2, or x > 2 and exactly one pair of positive table members a < b has sum x.",
+    "id": "V4",
+    "role": "imported",
+    "type": "Green007.Obligations.valueRule"
+  },
+  "Green007.Proofs.valuesToGreedy": {
+    "claim": "Every u strictly increasing on positive indices whose positive-index range equals the true entries of ulam satisfies Greedy.",
+    "id": "C2",
+    "role": "new",
+    "type": "Green007.Obligations.valuesToGreedy"
+  }
+}

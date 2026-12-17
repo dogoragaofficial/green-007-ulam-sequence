@@ -1,0 +1,20 @@
+✖ [6/8] Building Solution (257ms)
+trace: .> LEAN_PATH=/mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean /home/dogoraga/.local/opt/MathVerification/lean-4.37.0-linux/bin/lean /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/Solution.lean -o /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean/Solution.olean -i /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean/Solution.ilean -c /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/ir/Solution.c --setup /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/ir/Solution.setup.json --json
+error: Solution.lean:36:19: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  true = Bool.rec false (decide (a < x - a)) (decide (0 < a))
+at case `Eq.refl`
+error: Solution.lean:39:55: Insufficient number of fields for `⟨...⟩` constructor: Constructor `Eq.refl` does not have explicit fields, but 2 were provided
+error: Solution.lean:34:6: This simp argument is unused:
+  decide_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hits, test, List.mem_filter, List.mem_range, Bool.and_eq_true, ValuePair]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Solution.lean:64:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Solution.lean:65:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:66:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Solution
+error: build failed

@@ -1,0 +1,12 @@
+✔ [4/8] Built Green007 (387ms)
+✖ [6/8] Building Solution (244ms)
+trace: .> LEAN_PATH=/mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean /home/dogoraga/.local/opt/MathVerification/lean-4.37.0-linux/bin/lean /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/Solution.lean -o /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean/Solution.olean -i /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/lib/lean/Solution.ilean -c /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/ir/Solution.c --setup /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Construction01/Author/.lake/build/ir/Solution.setup.json --json
+error: Solution.lean:23:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Solution.lean:28:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Solution.lean:29:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Solution
+error: build failed

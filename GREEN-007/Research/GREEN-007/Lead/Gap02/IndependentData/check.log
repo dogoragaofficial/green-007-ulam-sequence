@@ -1,0 +1,43 @@
+Finite data check only. No generation or convolution rerun.
+CPython 3.13.14 checker SHA256 854cf40b2678dc6ab656fb9524b0a8af010d8b30f1c7d2212169a8d7e4132f98
+Protocol.md 1480 2aed8d681855f1154e5c5a4fc4b8bd609c0df97b8b61e0ec3cd3f04efe482352
+log.txt 3521 eec21a13a45e690965a4abdf923f1c022ab6f02a2c603db40144887a0a85cc01
+terms.tsv 101090815 f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2
+rows.tsv 11149 1a3fb12a6e8cfe5e6e61757f3903337aad9ed9156a7a146609f1a99e8d04f4b5
+results.json 54004 71b94b73c1c1ced8a94e326495fd3b95e1ac67f413ca5ec93db0507f953d4f7e
+pilot.json 48332 6a701656c35a6ec4399379d6327ace29389081d7f8f62789e6f03c37510ce7eb
+E02 prefix 49731482 72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959 separate file compared True
+Boundary 12 prev 4057 x 4101 gap 44
+Block 12 terms 311 max [g,x,prev,a,b] [100, 5484, 5384, 102, 5382] g=64,128 0 0 a339|g>128 0 excess64,128 88 0
+Boundary 13 prev 8167 x 8192 gap 25
+Block 13 terms 633 max [g,x,prev,a,b] [100, 11881, 11781, 102, 11779] g=64,128 1 0 a339|g>128 0 excess64,128 115 0
+Boundary 14 prev 16372 x 16394 gap 22
+Block 14 terms 1235 max [g,x,prev,a,b] [122, 18918, 18796, 339, 18579] g=64,128 3 0 a339|g>128 0 excess64,128 216 0
+Boundary 15 prev 32753 x 32817 gap 64
+Block 15 terms 2460 max [g,x,prev,a,b] [262, 64682, 64420, 2581, 62101] g=64,128 4 0 a339|g>128 0 excess64,128 934 152
+Boundary 16 prev 65522 x 65542 gap 20
+Block 16 terms 4844 max [g,x,prev,a,b] [210, 106364, 106154, 339, 106025] g=64,128 6 0 a339|g>128 4 excess64,128 1896 330
+Boundary 17 prev 131060 x 131085 gap 25
+Block 17 terms 9665 max [g,x,prev,a,b] [315, 253034, 252719, 10831, 242203] g=64,128 11 0 a339|g>128 4 excess64,128 3293 615
+Boundary 18 prev 262114 x 262183 gap 69
+Block 18 terms 19335 max [g,x,prev,a,b] [218, 371984, 371766, 983, 371001] g=64,128 42 0 a339|g>128 16 excess64,128 7943 1169
+Boundary 19 prev 524266 x 524313 gap 47
+Block 19 terms 38727 max [g,x,prev,a,b] [587, 934296, 933709, 983, 933313] g=64,128 58 0 a339|g>128 18 excess64,128 14941 2163
+Boundary 20 prev 1048546 x 1048588 gap 42
+Block 20 terms 77569 max [g,x,prev,a,b] [337, 1137338, 1137001, 339, 1136999] g=64,128 90 0 a339|g>128 42 excess64,128 30908 5147
+Boundary 21 prev 2097142 x 2097164 gap 22
+Block 21 terms 155729 max [g,x,prev,a,b] [350, 3201987, 3201637, 1308, 3200679] g=64,128 231 0 a339|g>128 79 excess64,128 58367 8611
+Boundary 22 prev 4194293 x 4194310 gap 17
+Block 22 terms 310405 max [g,x,prev,a,b] [359, 4398076, 4397717, 13531, 4384545] g=64,128 477 0 a339|g>128 145 excess64,128 119729 20563
+Boundary 23 prev 8388607 x 8388624 gap 17
+Block 23 terms 620595 max [g,x,prev,a,b] [543, 14963099, 14962556, 2581, 14960518] g=64,128 971 0 a339|g>128 307 excess64,128 244847 41748
+Boundary 24 prev 16777196 x 16777216 gap 20
+Block 24 terms 1240581 max [g,x,prev,a,b] [543, 28701814, 28701271, 983, 28700831] g=64,128 1935 0 a339|g>128 573 excess64,128 488191 81092
+Boundary 25 prev 33554391 x 33554433 gap 42
+Block 25 terms 2481644 max [g,x,prev,a,b] [543, 38319682, 38319139, 2581, 38317101] g=64,128 3724 0 a339|g>128 1152 excess64,128 960926 158089
+Original {'64': {'tests': 156, 'failures': [[12, {'t': 64, 'N': 6, 'allowed': 4, 'pass': False}], [16, {'t': 64, 'N': 68, 'allowed': 66, 'pass': False}], [18, {'t': 64, 'N': 278, 'allowed': 260, 'pass': False}], [19, {'t': 64, 'N': 535, 'allowed': 517, 'pass': False}], [20, {'t': 64, 'N': 1034, 'allowed': 1032, 'pass': False}]]}, '128': {'tests': 143, 'failures': []}}
+pilot.json matching scalar fields 1486
+Held out {'64': {'tests': 19, 'failures': []}, '128': {'tests': 18, 'failures': []}}
+results.json matching scalar fields 1658
+Final block {"128": {"excess": 158089, "fraction_excess": 0.004711419343948364, "tests": [{"N": 3740, "allowed": 16416, "pass": true, "t": 128}, {"N": 196, "allowed": 4118, "pass": true, "t": 256}, {"N": 1, "allowed": 1040, "pass": true, "t": 512}, {"N": 0, "allowed": 267, "pass": true, "t": 1024}, {"N": 0, "allowed": 72, "pass": true, "t": 2048}, {"N": 0, "allowed": 21, "pass": true, "t": 4096}, {"N": 0, "allowed": 8, "pass": true, "t": 8192}, {"N": 0, "allowed": 3, "pass": true, "t": 16384}, {"N": 0, "allowed": 2, "pass": true, "t": 32768}, {"N": 0, "allowed": 1, "pass": true, "t": 65536}, {"N": 0, "allowed": 1, "pass": true, "t": 131072}, {"N": 0, "allowed": 0, "pass": true, "t": 262144}, {"N": 0, "allowed": 0, "pass": true, "t": 524288}, {"N": 0, "allowed": 0, "pass": true, "t": 1048576}, {"N": 0, "allowed": 0, "pass": true, "t": 2097152}, {"N": 0, "allowed": 0, "pass": true, "t": 4194304}, {"N": 0, "allowed": 0, "pass": true, "t": 8388608}, {"N": 0, "allowed": 0, "pass": true, "t": 16777216}], "weighted": 529408}, "64": {"excess": 960926, "fraction_excess": 0.028637826442718506, "tests": [{"N": 32536, "allowed": 32813, "pass": true, "t": 64}, {"N": 3740, "allowed": 8224, "pass": true, "t": 128}, {"N": 196, "allowed": 2070, "pass": true, "t": 256}, {"N": 1, "allowed": 528, "pass": true, "t": 512}, {"N": 0, "allowed": 139, "pass": true, "t": 1024}, {"N": 0, "allowed": 40, "pass": true, "t": 2048}, {"N": 0, "allowed": 13, "pass": true, "t": 4096}, {"N": 0, "allowed": 6, "pass": true, "t": 8192}, {"N": 0, "allowed": 3, "pass": true, "t": 16384}, {"N": 0, "allowed": 2, "pass": true, "t": 32768}, {"N": 0, "allowed": 1, "pass": true, "t": 65536}, {"N": 0, "allowed": 1, "pass": true, "t": 131072}, {"N": 0, "allowed": 0, "pass": true, "t": 262144}, {"N": 0, "allowed": 0, "pass": true, "t": 524288}, {"N": 0, "allowed": 0, "pass": true, "t": 1048576}, {"N": 0, "allowed": 0, "pass": true, "t": 2097152}, {"N": 0, "allowed": 0, "pass": true, "t": 4194304}, {"N": 0, "allowed": 0, "pass": true, "t": 8388608}, {"N": 0, "allowed": 0, "pass": true, "t": 16777216}], "weighted": 2611712}, "a339_at_g_gt_128": 1152, "common_a_at_g_gt_128": [[339, 1152], [2581, 979], [983, 691], [273, 345]], "j": 25, "max_gap_first_endpoint_previous_a_b": [543, 38319682, 38319139, 2581, 38317101], "terms": 2481644}
+PASS for these exact inputs only

@@ -1,0 +1,19 @@
+{
+  "defaultKernelFreshReplay": true,
+  "finishedUTC": "2026-12-17T10:43:28+00:00",
+  "imports": [
+    "Green007.Proofs.tableSize",
+    "Green007.Proofs.prefixStable",
+    "Green007.Proofs.oneRepresentation",
+    "Green007.Proofs.valueRule"
+  ],
+  "independentReproduction": false,
+  "referenceCompared": false,
+  "status": "exploratory author build only",
+  "strictBuild": true,
+  "targets": [
+    "Green007.Proofs.unbounded",
+    "Green007.Proofs.valuesToGreedy",
+    "Green007.Proofs.greedyExists"
+  ]
+}

@@ -1,0 +1,14 @@
+Proof/Solution.lean:4:38: error: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Proof/Solution.lean:4:66: error: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Green007.phaseSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.interiorPairs' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.

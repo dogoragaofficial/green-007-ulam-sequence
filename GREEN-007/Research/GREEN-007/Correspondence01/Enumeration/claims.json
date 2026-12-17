@@ -1,0 +1,5 @@
+{
+  "Green007.Proofs.unbounded": "For each natural B there exists a natural x > B with ulam x true.",
+  "Green007.Proofs.valuesToGreedy": "Every u strictly increasing on positive indices whose positive-index range equals the true entries of ulam satisfies Greedy.",
+  "Green007.Proofs.greedyExists": "Some function u from naturals to naturals satisfies the one-based Greedy predicate, including strict increase and all least-next conditions from index 2 onward."
+}

@@ -1,0 +1,36 @@
+Solution.lean:44:6: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: If you meant to destruct this conjunction, use the `cases` tactic instead
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+case succ.refine_2
+u : Nat → Nat
+hu : Greedy u
+k n j : Nat
+kj : k < j
+first : ∀ (m : Nat), j < gap u m → Many (Good (u (m + 2)) (u (m + 3))) n k j
+h : Nat
+jh : j < h
+second : ∀ (m : Nat), h < gap u m → ∃ v, j < v ∧ v ≤ h ∧ Good (u (m + 2)) (u (m + 3)) v
+m : Nat
+hm : h < gap u m
+f : Nat → Nat
+inc : ∀ (i j : Nat), i < j → j < n → f i < f j
+good : ∀ (i : Nat), i < n → k < f i ∧ f i ≤ j ∧ Good (u (m + 2)) (u (m + 3)) (f i)
+v : Nat
+jv : j < v
+vh : v ≤ h
+gv : Good (u (m + 2)) (u (m + 3)) v
+i : Nat
+hi : i < n + 1
+⊢ k < (fun i => if i < n then f i else v) i ∧
+    (fun i => if i < n then f i else v) i ≤ h ∧ Good (u (m + 2)) (u (m + 3)) ((fun i => if i < n then f i else v) i)
+'Green007.Gaps.Forcing.coverTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.hitIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.oddObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.fixedEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.uniformEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.goodTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.manyGood' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.manyPairs' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

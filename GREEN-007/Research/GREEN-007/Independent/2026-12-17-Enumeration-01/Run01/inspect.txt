@@ -1,0 +1,19 @@
+import Challenge
+#check Green007.Proofs.unbounded
+#print axioms Green007.Proofs.unbounded
+#print Green007.Obligations.unbounded
+#print axioms Green007.Obligations.unbounded
+#check Green007.Proofs.valuesToGreedy
+#print axioms Green007.Proofs.valuesToGreedy
+#print Green007.Obligations.valuesToGreedy
+#print axioms Green007.Obligations.valuesToGreedy
+#check Green007.Proofs.greedyExists
+#print axioms Green007.Proofs.greedyExists
+#print Green007.Obligations.greedyExists
+#print axioms Green007.Obligations.greedyExists
+#print Green007.ulam
+#print Green007.Increasing
+#print Green007.Enumerates
+#print Green007.IndexPair
+#print Green007.UniqueIndexSum
+#print Green007.Greedy

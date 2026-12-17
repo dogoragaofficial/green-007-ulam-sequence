@@ -1,0 +1,22 @@
+Solution.lean:57:17: error: Application type mismatch: The argument
+  prev
+has type
+  Heavy u (Q h)
+but is expected to have type
+  k < h
+in the application
+  ih prev
+Solution.lean:65:73: error: Application type mismatch: The argument
+  id
+has type
+  ?m.466 → ?m.466
+but is expected to have type
+  Heavy u (Q h) → k < h
+in the application
+  Or.elim (heavySplit u (Q (h + 1)) (Q h) (Q h) 0 head incl) ?m.465 id
+'Green007.Gaps.Forcing.massSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavyOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavyProbe' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.persistentProbes' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.lowerOfNoPersistence' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

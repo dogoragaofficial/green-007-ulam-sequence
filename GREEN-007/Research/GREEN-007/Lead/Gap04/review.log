@@ -1,0 +1,33 @@
+run-he7ii16a f4ef7a9b06c7c7177225d8fff86d01bac366f790c27592e8760068c967ef8097 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-qexmls6r 7e8a405c2897f128835642bd222189c48da36e8d003b0d4ec1bcf87da0d0ff7f 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-ng3nbc7c 51fd7679609dac58ca5d8b783525d1e975468069c398f788d7a4494ae7f23abb 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+run-6q65mvka 43968ea913cbb039a15ad3824eb94c62cf07e5785f9211e7eea5c18484979839 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the density or Fourier questions.

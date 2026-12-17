@@ -1,0 +1,60 @@
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.
+Recorded 566 files in C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\output\pdf\GREEN-007-study01\stage\SHA256SUMS.json
+File integrity check passed for 566 files.
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.
+Paper.pdf written, 95888 bytes. Check layout and content before release.
+File integrity check passed for 566 files.
+Byte-identical rebuild and clean extraction. Digests for receipt:
+GREEN-007-foundations-evidence.zip f53e38f14f7d29e4a9277b6177b8198b0c7d785bbef808dc98370bc19fb7d58d 14555156
+SHA256SUMS.json 936228ab289d3abcec13d97c3b9d645aa64f816a2d4970641efb9f4e6b9ddb97 69816
+Paper.pdf 7e11f5848e271082731b0c86a321ad87390947bd47d3eb1d44ab47e6a506d60c 95888
+Paper.typ 4fb88b38f48a75015fd0da815b28b522cd51534538b26eeb1f8231f5249dfb79 9818
+References.bib 289723705e0e8b9c70e834bce3526fa0bc0546eba3d03d755b0077bed62cf1fc 1112

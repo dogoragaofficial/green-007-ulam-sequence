@@ -1,0 +1,35 @@
+✔ [12/33] Built IndependentRule (718ms)
+✔ [14/33] Built Green007 (854ms)
+✔ [16/33] Built GapDefs (690ms)
+ℹ [18/33] Built Indexing (859ms)
+info: Indexing.lean:113:0: 'Green007.Proofs.pairShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Indexing.lean:114:0: 'Green007.Proofs.greedyShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Indexing.lean:115:0: 'Green007.Proofs.exactImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Indexing.lean:116:0: 'Green007.Proofs.uniquePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/33] Built Construction (1.1s)
+info: Construction.lean:98:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Construction.lean:99:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:100:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:101:0: 'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [22/33] Built ForceDefs (690ms)
+ℹ [24/33] Built Enumeration (1.0s)
+info: Enumeration.lean:166:0: 'Green007.Proofs.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Enumeration.lean:167:0: 'Green007.Proofs.valuesToGreedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Enumeration.lean:168:0: 'Green007.Proofs.greedyExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/33] Built Counting (908ms)
+info: Counting.lean:144:0: 'Green007.Proofs.greedyToValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Counting.lean:145:0: 'Green007.Proofs.countCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Counting.lean:146:0: 'Green007.Proofs.indexCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Counting.lean:147:0: 'Green007.Proofs.valueCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/33] Built Gaps (1.4s)
+info: Gaps.lean:164:0: 'Green007.Gaps.gapHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaps.lean:165:0: 'Green007.Gaps.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaps.lean:166:0: 'Green007.Gaps.budgetOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaps.lean:167:0: 'Green007.Gaps.lowerOfBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaps.lean:168:0: 'Green007.Gaps.lowerOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [31/33] Building Prefix (25s)
+trace: .> LEAN_PATH=C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\.lake\build\lib\lean c:\Users\Mathias\OpenBot\Shared\MathVerification\lean-4.37.0-windows\bin\lean.exe C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\Prefix.lean -o C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\.lake\build\lib\lean\Prefix.olean -i C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\.lake\build\lib\lean\Prefix.ilean -c C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\.lake\build\ir\Prefix.c --setup C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Proof\.lake\build\ir\Prefix.setup.json --json
+error: Prefix.lean:6:7: unexpected token 'prefix'; expected identifier
+Some required targets logged failures:
+- Prefix
+error: build failed

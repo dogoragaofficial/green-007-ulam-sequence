@@ -1,0 +1,128 @@
+{
+  "declarations": {
+    "Green007.bitAt": 11,
+    "Green007.repCount": 15,
+    "Green007.table": 20,
+    "Green007.ulam": 27,
+    "Green007.countUpTo": 30,
+    "Green007.A": 33,
+    "Green007.Increasing": 37,
+    "Green007.IndexPair": 40,
+    "Green007.UniqueIndexSum": 43,
+    "Green007.Greedy": 47,
+    "Green007.Enumerates": 53,
+    "Green007.PositiveLower": 59,
+    "Green007.RealCut": 62,
+    "Green007.Above": 68,
+    "Green007.ratio": 71,
+    "Green007.Converges": 75,
+    "Green007.PositiveNatural": 79,
+    "Green007.positiveLowerDensity": 83,
+    "Green007.positiveNaturalDensity": 86,
+    "Green007.ValuePair": 90,
+    "Green007.UniqueValueSum": 93,
+    "Green007.Obligations.tableSize": 99,
+    "Green007.Obligations.prefixStable": 102,
+    "Green007.Obligations.oneRepresentation": 105,
+    "Green007.Obligations.valueRule": 108,
+    "Green007.Obligations.greedyExists": 111,
+    "Green007.Obligations.unbounded": 114,
+    "Green007.Obligations.greedyToValues": 117,
+    "Green007.Obligations.valuesToGreedy": 120,
+    "Green007.Obligations.countCorrespondence": 123,
+    "Green007.Obligations.naturalImpliesLower": 126,
+    "Green007.Obligations.lowerWithoutLimit": 130,
+    "Green007.Obligations.RatioCauchy": 135,
+    "Green007.Obligations.naturalCriterion": 140
+  },
+  "mapped": [
+    [
+      "L",
+      "Green007.positiveLowerDensity",
+      83
+    ],
+    [
+      "D",
+      "Green007.positiveNaturalDensity",
+      86
+    ],
+    [
+      "V1",
+      "Green007.Obligations.tableSize",
+      99
+    ],
+    [
+      "V2",
+      "Green007.Obligations.prefixStable",
+      102
+    ],
+    [
+      "V3",
+      "Green007.Obligations.oneRepresentation",
+      105
+    ],
+    [
+      "V4",
+      "Green007.Obligations.valueRule",
+      108
+    ],
+    [
+      "E1",
+      "Green007.Obligations.greedyExists",
+      111
+    ],
+    [
+      "E2",
+      "Green007.Obligations.unbounded",
+      114
+    ],
+    [
+      "C1",
+      "Green007.Obligations.greedyToValues",
+      117
+    ],
+    [
+      "C2",
+      "Green007.Obligations.valuesToGreedy",
+      120
+    ],
+    [
+      "C3",
+      "Green007.Obligations.countCorrespondence",
+      123
+    ],
+    [
+      "G1",
+      "Green007.Obligations.naturalImpliesLower",
+      126
+    ],
+    [
+      "G2",
+      "Green007.Obligations.lowerWithoutLimit",
+      130
+    ],
+    [
+      "G3",
+      "Green007.Obligations.naturalCriterion",
+      140
+    ]
+  ],
+  "proposedOnly": {
+    "Green007.Answers.positiveLowerDensityYes": "Green007.positiveLowerDensity",
+    "Green007.Answers.positiveLowerDensityNo": "¬ Green007.positiveLowerDensity",
+    "Green007.Answers.positiveNaturalDensityYes": "Green007.positiveNaturalDensity",
+    "Green007.Answers.positiveNaturalDensityNo": "¬ Green007.positiveNaturalDensity",
+    "Green007.Proofs.tableSize": "Green007.Obligations.tableSize",
+    "Green007.Proofs.prefixStable": "Green007.Obligations.prefixStable",
+    "Green007.Proofs.oneRepresentation": "Green007.Obligations.oneRepresentation",
+    "Green007.Proofs.valueRule": "Green007.Obligations.valueRule",
+    "Green007.Proofs.greedyExists": "Green007.Obligations.greedyExists",
+    "Green007.Proofs.unbounded": "Green007.Obligations.unbounded",
+    "Green007.Proofs.greedyToValues": "Green007.Obligations.greedyToValues",
+    "Green007.Proofs.valuesToGreedy": "Green007.Obligations.valuesToGreedy",
+    "Green007.Proofs.countCorrespondence": "Green007.Obligations.countCorrespondence",
+    "Green007.Proofs.naturalImpliesLower": "Green007.Obligations.naturalImpliesLower",
+    "Green007.Proofs.lowerWithoutLimit": "Green007.Obligations.lowerWithoutLimit",
+    "Green007.Proofs.naturalCriterion": "Green007.Obligations.naturalCriterion"
+  }
+}

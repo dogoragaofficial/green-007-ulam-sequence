@@ -1,0 +1,22 @@
++ date -Iseconds
+2026-12-17T13:14:27+01:00
++ sha256sum audit.py audit.sh ../../Lead/Gap02/Extend/run01/terms.tsv ../../Architect/GapForcing01/scan.tsv
+b74258e65abfc90a6331e7e237a4fff90a6d5e317154d8bf929abe9af3e9cff9  audit.py
+7857afe67dfdd8c753408f50e66b3443fdb7cca33e7cf1fd5d060083572da763  audit.sh
+f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2  ../../Lead/Gap02/Extend/run01/terms.tsv
+0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa  ../../Architect/GapForcing01/scan.tsv
++ python3 -B audit.py run ../../Lead/Gap02/Extend/run01/terms.tsv ../../Architect/GapForcing01/scan.tsv
+Raw table hashes, all listed parent witnesses, complete gap population, forward sums through 4096 and 30 probes passed.
+x best fixed probe match 7588 best probes [3]
+y best fixed probe match 7591 best probes [38, 48, 53, 77, 82, 87, 99, 126]
+First alternative masks, corrected shifts and 60 fixed-probe partial match and neighborhood checks passed.
+All retained r,v choices through max(1024,g) rebuilt by k offsets. 3026162 eligible combinations
+Hard rows [(255, 'y', 2360758, 2360993, 235, 177, 1), (2718, 'x', 23465200, 23465471, 271, 72, 1), (4407, 'x', 38718857, 38719128, 271, 72, 1), (5037, 'y', 44492681, 44492811, 130, 177, 1)]
+Every emitted witness independently checked for admission, orientation, radius, both holes, sum and selected value.
+All block totals, multiplicities and radii verified against selections. Post hoc profile data written. AUDIT PASS
+
+real	0m12.830s
+user	0m9.554s
+sys	0m0.454s
++ date -Iseconds
+2026-12-17T13:14:41+01:00

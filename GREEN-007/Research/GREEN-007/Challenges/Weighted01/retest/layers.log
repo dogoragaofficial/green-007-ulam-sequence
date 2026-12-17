@@ -1,0 +1,5 @@
+exploratory 3.13.14 terms 2482471 last 33554391 rows 156
+64 direct failures 5 spacing failures 5 max weighted (Fraction(3, 32), 12)
+128 direct failures 0 spacing failures 0 max weighted (Fraction(3, 128), 15)
+{'j': 24, 'X': 16777216, 'T': 64, 'terms': 1240581, 'checked_narrow': 146850, 'excess': 488191, 'weight': 1306688, 'weight_over_X': '20417/262144', 'cap_over_16X': '49569053/134217728', 'raw_over_X': '6268962187/4096', 'fail_direct': 0, 'fail_spacing': 0}
+{'j': 24, 'X': 16777216, 'T': 128, 'terms': 1240581, 'checked_narrow': 146850, 'excess': 81092, 'weight': 270080, 'weight_over_X': '1055/65536', 'cap_over_16X': '41180445/134217728', 'raw_over_X': '6268700043/4096', 'fail_direct': 0, 'fail_spacing': 0}

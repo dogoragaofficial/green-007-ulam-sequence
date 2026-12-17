@@ -1,0 +1,32 @@
+study-04 1254 d01cf7b34cda2784fbb96f6ff31c103246b183aab775486a1456f50b1cd47d52
+note 154 4bb69f81e87cc5762ded6f9b16b7200b999a4d1f0be96afc71470b439af93ea8
+E01 37 acc867ea09839fddb74ba1fe0f5370ff23bfe7d55b1c6295bd63d2e0036e68ce
+paths 11 cd96445a7688403aeeadc10b167256da44d52292157c934817536dd6636a9e36
+study-01 567 f53e38f14f7d29e4a9277b6177b8198b0c7d785bbef808dc98370bc19fb7d58d
+study-02 692 ea6cd2844f201c14c557a4ded97643160448273c1ab4128109288e7f0f03caf4
+study-03b 942 03cb71f25cf17787d162f3b1ab36fdfe05d99d371a4e3a87d19996feb986f7dd
+study-03 935 1b0b4c8a0d65692264b971046107dca27ab4a960a01e9492841f48e159332537
+annex-GapForcing01-exploratory 12 da880b292eb558aa03253ba37c56aa5fd77ca80fadf0b3605c2968e63bacb698
+annex-Reuse01-exploratory 13 075fd2ae2c788df0e712bcc730da7dd6f99a47b1bfaa85c208b934c85502c519
+annex-Weighted01-2026-12-17 19 6115ec67d07f1a56a1828cfa1ba338bb92b1c76722442343ed9ddc9714b0aba5
+annex-GREEN-007-Construction01-Author-0.1 69 f55531ff115a5272d1c94362203a739fe00e849f8ca7b87bb05668d6495badc4
+annex-GREEN-007-Enumeration-Author-0.1 72 b07e192ccdbfa25bab9f193e0f9cfb368bde9b23892d56aa973d92c133e48fa9
+annex-GREEN-007-E02 37 1117df89f4e8cd72fdd70a076f3df3871d9f0d6009e3431ea1021abef3a21f37
+annex-GREEN-007-Reuse01 40 dfcb0e487e1ef038eb38c440c3542fa24dfa1bbb0b2bc5d2a29848d5017d0a21
+annex-GREEN-007-Formal-0.1 46 71d75ecc209272c03a18976b5f9a9e0f9bf61a5a0bb288f647713071b23cd4da
+annex-GREEN-007-Enumeration-Reference-2026-12-17 11 fd8ee478eafefde8d92fb8d4003dcbf5b83bebd5e9da11c4f395c157016d1087
+annex-GREEN-007-Initial-AI-Audit 9 be2cf98a9c0b2785056b1caf1da22169f890754e6ad37757641569d6066c8ea9
+annex-GREEN-007-Specification-Review-2026-12-17 46 4cac8d142e2e5dfca91d05a9c27a991c80e7d8b3701116f67d516d510a9a0131
+annex-GREEN-007-Literature-0.1 28 76912c9479dfd899b56c19717be5ac5332d87767dffdb60961b173ae486c98a5
+All source snapshots mapped. Unique archived files 720
+History/Versions/annex-GapForcing01-exploratory/SHA256SUMS.txt
+History/Versions/annex-GREEN-007-Construction01-Author-0.1/Author/SHA256SUMS.json
+History/Versions/annex-GREEN-007-Enumeration-Author-0.1/Author/SHA256SUMS.json
+History/Versions/annex-GREEN-007-Formal-0.1/Formal/SHA256SUMS.json
+History/Versions/annex-Weighted01-2026-12-17/SHA256SUMS
+History/Versions/note/GREEN-007/Research.md
+History/Versions/note/GREEN-007/Review.md
+History/Versions/paths/SHA256SUMS.json
+History/Versions/study-03/GREEN-007/Lead/Gap03/package.py
+History/Versions/study-03/SHA256SUMS.json
+History/Versions/study-04/GREEN-007/Research.md

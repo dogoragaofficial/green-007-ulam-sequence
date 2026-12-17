@@ -1,0 +1,32 @@
+Exploratory finite checks only Windows-11-10.0.26300-SP0 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Lead\Gap03\Data\check_stats.py b812ed1327928390615a176563533461b233299c2b0a1f1034b21f06974bb99e
+..\..\..\Architect\GapForcing01\audit.json 95cc2677cbbc326e34895f1b97ba69554efdff62edd3f61ac4fbbfb5538f78d7
+..\..\..\Architect\GapForcing01\classes.json af19415406f7610635963fe58cdea8c1ae10ccbcd51db685eaa5923465c3a631
+..\..\..\Architect\GapForcing01\boundary.json 7249160144e9251ba911a25baaf55de4c38fa820c21de14be8bf1f72f6ca2e76
+..\..\..\Architect\GapForcing01\scan.tsv 0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa
+..\..\Gap02\Extend\run01\terms.tsv f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2
+..\..\Gap02\results.json 71b94b73c1c1ced8a94e326495fd3b95e1ac67f413ca5ec93db0507f953d4f7e
+Probe counts, small translations, sizes, matching and coverage bounds in boundary.json agree.
+Forward generation through 4096 agrees.
+p,z,v,c,d,h 4 6 1 2 3 1 upward (source,result,present) [(2, 3, 1), (3, 4, 1)] mixed (u,w,x,y,present(x),present(y)) [(2, 3, 2, 3, 1, 1), (3, 2, 1, 4, 1, 1)]
+All aggregate count fields, block counts, classes and computed weighted expressions agree.
+all {'H0_H1_H2': [7518, 73, 0], 'lower': 211453} {'events': 7591, 'events_a339': 2340, 'common_special_gaps': 73, 'rows': 227730, 'alternatives': 34268631163, 'row_r1': 3299, 'rows_no_double_right_hole': 109, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 23359, 'accepted_right_b': 37797, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 61156, 'mixed_two_hole_pairs': 68537132845, 'failed_orientations': 129481, 'edges_without_two_hole_orientation': 559, 'both_left_survive': 0, 'common_exception': 559}
+a339 {'H0_H1_H2': [2331, 9, 0], 'lower': 65385} {'events': 2340, 'events_a339': 2340, 'common_special_gaps': 9, 'rows': 70200, 'alternatives': 10487967774, 'row_r1': 1504, 'rows_no_double_right_hole': 11, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 5000, 'accepted_right_b': 14180, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 19180, 'mixed_two_hole_pairs': 20975895284, 'failed_orientations': 40264, 'edges_without_two_hole_orientation': 33, 'both_left_survive': 0, 'common_exception': 33}
+25 {'H0_H1_H2': [3707, 33, 0], 'lower': 104225} {'events': 3740, 'events_a339': 1152, 'common_special_gaps': 33, 'rows': 112200, 'alternatives': 25550314137, 'row_r1': 1669, 'rows_no_double_right_hole': 58, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 11398, 'accepted_right_b': 18554, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 29952, 'mixed_two_hole_pairs': 51100564682, 'failed_orientations': 63592, 'edges_without_two_hole_orientation': 256, 'both_left_survive': 0, 'common_exception': 256}
+lost by v {2: 11, 69: 71, 3: 6, 47: 21} single by v {69: 986, 3: 1348, 2: 81, 47: 884}
+first blocked mixed alternative
+p,z,v,c,d,h 37562 37699 3 72 37493 134 upward (source,result,present) [(72, 206, 1), (37493, 37627, 0)] mixed (u,w,x,y,present(x),present(y)) [(72, 37493, 37490, 206, 0, 1), (37493, 72, 69, 37627, 1, 0)]
+first no double upward
+p,z,v,c,d,h 217353 217482 2 339 217016 127 upward (source,result,present) [(339, 466, 0), (217016, 217143, 1)] mixed (u,w,x,y,present(x),present(y)) [(339, 217016, 217014, 466, 0, 0), (217016, 339, 337, 217143, 0, 1)]
+first mismatch
+p,z,v,c,d,h 38991 39126 57 206 38842 78 upward (source,result,present) [(206, 284, 0), (38842, 38920, 1)] mixed (u,w,x,y,present(x),present(y)) [(206, 38842, 38785, 284, 0, 0), (38842, 206, 149, 38920, 0, 1)]
+first missing 168
+p,z,v,c,d,h 89585 89751 1 3 89583 165 upward (source,result,present) [(3, 168, 0), (89583, 89748, 0)] mixed (u,w,x,y,present(x),present(y)) [(3, 89583, 89582, 168, 0, 0), (89583, 3, 2, 89748, 1, 0)]
+Counts by missing value [(168, 14267), (154, 12510), (146, 11998), (132, 10809), (176, 10319)] and on subset 339 [(168, 11040), (146, 8754), (188, 6766), (190, 5068), (210, 4983)]
+Legacy source-shift, actually (opposite summand, shift), keys 230803 top [((3, 143), 1322), ((4, 142), 1322), ((6, 140), 1322), ((8, 138), 1322), ((13, 133), 1322)]
+Correct (shifted summand, shift), keys 230872 top [((3, 143), 1322), ((4, 142), 1322), ((6, 140), 1322), ((8, 138), 1322), ((13, 133), 1322), ((18, 128), 1322), ((28, 118), 1322), ((38, 108), 1322)]
+Count of (3,143) when shifted value is missing 1322 legacy 1322
+Symmetric discrepancy mass/2 2065 2065
+Keys with unequal counts 2208
+Counts of 168 14267 11040
+Exploratory only. No Lean certificate.

@@ -1,0 +1,5 @@
+'Green007.Gaps.gapHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.budgetOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+# Construction01 | Author sources and dependency register
+
+Accessed 17 December 2026 by the Formal Methods Specialist (AI). This is an author record, pending independent checks. No external literature, independent reference, online proof, dataset or numerical premise was consulted for this assignment. The source of the four statements is the registered construction inventory. The original problem's wording and historical provenance are outside this assignment.
+
+## Fixed inputs
+
+* **Construction01**. Mathematics Team Lead, Scope.md and claims.json, 17 December 2026. Local project record for V1 through V4. The exact wording and theorem identifiers are preserved in [claims.json](claims.json). The supplied scope is copied in [Inputs/Scope.md](Inputs/Scope.md).
+* **Definitions**. GREEN-007 initial specification 0.1, Formal Methods Specialist (AI), 17 December 2026. [Green007.lean](Green007.lean), lines 11–27, 90–95, 99–109, and [TargetMap.json](TargetMap.json), rows V1–V4. Used exactly as supplied in Construction01. [Inputs/source-sha256.json](Inputs/source-sha256.json) is the original specification inventory. Its Lake files belong to that earlier definition package. This standalone author project has distinct Lake metadata to compile Solution and the fixed module. [pins.json](pins.json) identifies the author build inputs.
+
+## Library and proof checking
+
+* **Lean**. Lean developers, Lean 4.37.0, exact revision [8ace68f13a4e75a6379035dc8cb6366221ca8c1d](https://github.com/leanprover/lean4/tree/8ace68f13a4e75a6379035dc8cb6366221ca8c1d). The code uses the pinned installation's Init library exclusively, through Green007. Consulted the following local sources in `src/lean/Init` via symbol searches and short extracts. The link identifies the revision, and the build log records the installed version.
+  * **Array**. `Data/Array/Basic.lean`, `Array.size_push` for V1. `Data/Array/Lemmas.lean`, `Array.getElem?_push` for V2 and V4. This describes lookup at the old size and at distinct indices.
+  * **List**. `Data/List/Lemmas.lean` for `mem_filter`, `length_eq_one_iff`, `mem_singleton_self`, `mem_singleton`, `filter_sublist` in V3 and `filter_congr` in V4. `Data/List/Nat/Range.lean` for `mem_range` and `nodup_range`. `Data/List/Pairwise.lean` for `Nodup.sublist` and `Nodup.count_of_mem`. `Data/List/Count.lean` for `count_eq_length`. Unused alternatives inspected include `Data/List/Perm.lean` on subset length bounds.
+  * **Arithmetic and logic**. `Data/Nat/Basic.lean` for order and subtraction, especially `Nat.add_sub_of_le`, `Nat.lt_of_sub_pos` and `Nat.add_sub_cancel_left`. `Core.lean`, `Prelude.lean`, `SimpLemmas.lean`, `PropLemmas.lean` and `Data/Bool.lean` for conditional, decision and Boolean rewrite conventions. The checked proof text records the applications and their hypotheses.
+* **Policy**. Mathematics team, MathVerification/ STANDARD.md and PaperTemplate/README.md, current 17 December 2026. SHA-256 digests respectively `73c424084ebafbf9ef332438b72b1b33ea690e1cdb07a7022ba2849ce1c057b7` and `44e2ae313eea6a0ffd7d4b28977c71043b2603c7d5b653981bc1bf2584521d4e`. Used for evidence, scope separation and reporting. The local script uses the team's toolchain pin, clean staging practice, reserved-token scan and permitted foundations. It makes no submission to the proof runner.
+* **Packaging**. Team integrity.py, SHA-256 `84332edce2e27b782ce1bb670095d425d64dc59250a1f4c204becbf704152001`. Used only for the draft archive inventory. The SHA-256 check detects changed bytes, without judging mathematical content.

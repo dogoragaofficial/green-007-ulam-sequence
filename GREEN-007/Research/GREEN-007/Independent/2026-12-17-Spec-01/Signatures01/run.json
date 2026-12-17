@@ -1,0 +1,17 @@
+{
+  "startUTC": "2026-12-17T10:33:24.467918+00:00",
+  "hashes": {
+    "Green007.lean": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+    "IndependentRule.lean": "57bfb8f170ec8442ba0dc9cadc72f4f480ffa7edacaa3764adb3b32703144d6f",
+    "ReviewSignatures.lean": "0b37214a444e404abe4f2bc47f46d60c14c68d202027eb4caa9545e2f80b445a"
+  },
+  "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+  "commands": [
+    "lean -DwarningAsError=true -o Green007.olean Green007.lean",
+    "lean -DwarningAsError=true -o IndependentRule.olean IndependentRule.lean",
+    "lean -DwarningAsError=true ReviewSignatures.lean"
+  ],
+  "driver": "c78dfde41a2fd1721d98b827f02d3f70fa327a1f370dba5f6d5fa0f0aa3afdb6",
+  "endUTC": "2026-12-17T10:33:24.963761+00:00",
+  "exit": 0
+}

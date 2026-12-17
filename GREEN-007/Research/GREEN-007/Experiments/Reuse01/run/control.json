@@ -1,0 +1,24 @@
+{
+  "rows": 227730,
+  "wrong_source_rows": 2065,
+  "first_credit_discrepancy": [
+    48,
+    38991,
+    39126,
+    57,
+    206,
+    38842,
+    78
+  ],
+  "correct_keys": 230872,
+  "legacy_keys": 230803,
+  "changed_keys": 2208,
+  "corrected_3_143": 1322,
+  "missing_168": 14267,
+  "first_orientation_masks": {
+    "3": 158703,
+    "1": 67881,
+    "2": 945,
+    "0": 201
+  }
+}

@@ -1,0 +1,4 @@
+'Green007.Gaps.Forcing.restrictCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.twoThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.fourThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.fourOnly' depends on axioms: [propext, Classical.choice, Quot.sound]

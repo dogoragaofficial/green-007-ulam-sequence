@@ -1,0 +1,117 @@
+ZIP 2e508cfa6c212802f31beb01507735e1f25ac7340bae945ee0a3bb837dc1dd18 82269800
+ZIP 1436 files. Longest name 125
+1435 file hashes match the outer inventory
+20 archived file sets accounted for
+20 saved reports with all six checker results. Matching snapshots for 48 study declarations and 2 working-note targets.
+529 local index links checked.
+This reads recorded evidence. It does not rerun Lean, establish novelty or resolve the open questions.
+File integrity check passed for 1398 files.
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.
+run-mp84we_y f0f089c85a7e9ede4f67f94184c5f9e3177e23182dfc7005886f83e4a3a2a942 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+run-l34c4pmf 9fee3598ff8d185e954e3239f3be175be75ac0ca5f986d42ebc4754dc3e23ea5 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+Both reports and approved target hashes agree. No verified claim about finite data or fulfillment of either premise.
+run-jeurv77l 34edc376a9d5c389de4b183019014ebc0096141729b01506f9ce51b2afebe36a 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-0e15k81g a76dc249af16f6994b8add7a9587e23f585d92d9313598770b9f1941ce76b10f 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-z_syrydx 90814b38d73837817012a904c568d79f1a2e23c5f5b225520684a7ca7f29ae91 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+run-lvx4mkxr d19be519eb23f0ee27890fd4b6a764c5aa25aba5f7bc9e1260b27f93ff3fd57d 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the survey or density question.
+run-he7ii16a f4ef7a9b06c7c7177225d8fff86d01bac366f790c27592e8760068c967ef8097 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-qexmls6r 7e8a405c2897f128835642bd222189c48da36e8d003b0d4ec1bcf87da0d0ff7f 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-ng3nbc7c 51fd7679609dac58ca5d8b783525d1e975468069c398f788d7a4494ae7f23abb 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+run-6q65mvka 43968ea913cbb039a15ad3824eb94c62cf07e5785f9211e7eea5c18484979839 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the density or Fourier questions.
+study-04 1254 original member paths and contents restored to C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\tmp\pdfs\green007-collection\Fresh\recovery
+File integrity check passed for 1253 files.
+note 154 original member paths and contents restored to C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\tmp\pdfs\green007-collection\Fresh\initial
+File integrity check passed for 153 files.
+Checked all contents, evidence and both snapshot recovery tests.

@@ -1,0 +1,27 @@
+def Review007.tailSeq : (Nat → Nat) → Nat → Nat :=
+fun u k => u (k + 1)
+def Review007.uniquePositive : Prop :=
+∀ (u v : Nat → Nat), Green007.Greedy u → Green007.Greedy v → ∀ (i : Nat), 1 ≤ i → u i = v i
+def Review007.greedyShift : Prop :=
+∀ (u : Nat → Nat), Green007.Greedy u ↔ Green007Review.IsUlam (Review007.tailSeq u)
+def Review007.exactImage : Prop :=
+∀ (v : Nat → Nat), Green007Review.IsUlam v ↔ ∃ u, Green007.Greedy u ∧ Review007.tailSeq u = v
+def Review007.pairShift : Prop :=
+∀ (u : Nat → Nat) (n x : Nat), Green007.UniqueIndexSum u n x ↔ Green007Review.OnePair (Review007.tailSeq u) n x
+def Review007.indexCard : Prop :=
+∀ (u : Nat → Nat),
+  Green007.Greedy u → ∀ (N : Nat), ∃ l, l.Nodup ∧ (∀ (i : Nat), i ∈ l ↔ 1 ≤ i ∧ u i ≤ N) ∧ l.length = Green007.A N
+def Review007.valueCard : Prop :=
+∀ (u : Nat → Nat),
+  Green007.Greedy u →
+    ∀ (N : Nat), ∃ l, l.Nodup ∧ (∀ (x : Nat), x ∈ l ↔ 1 ≤ x ∧ x ≤ N ∧ ∃ i, 1 ≤ i ∧ u i = x) ∧ l.length = Green007.A N
+def Review007.rationalEndpoint : Prop :=
+∀ (t : Rat), (Green007.RealCut fun a => a < t) ∧ ∀ (b : Rat), Green007.Above (fun a => a < t) b ↔ t < b
+'Review007.tailSeq' does not depend on any axioms
+'Review007.uniquePositive' does not depend on any axioms
+'Review007.greedyShift' does not depend on any axioms
+'Review007.exactImage' does not depend on any axioms
+'Review007.pairShift' does not depend on any axioms
+'Review007.indexCard' does not depend on any axioms
+'Review007.valueCard' does not depend on any axioms
+'Review007.rationalEndpoint' does not depend on any axioms

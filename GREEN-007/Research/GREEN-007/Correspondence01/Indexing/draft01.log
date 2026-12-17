@@ -1,0 +1,26 @@
+✔ [5/11] Built IndependentRule (851ms)
+✔ [7/11] Built Green007 (939ms)
+✖ [9/11] Building Solution (897ms)
+trace: .> LEAN_PATH=C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\.lake\build\lib\lean c:\Users\Mathias\OpenBot\Shared\MathVerification\lean-4.37.0-windows\bin\lean.exe C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\Solution.lean -o C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\.lake\build\lib\lean\Solution.olean -i C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\.lake\build\lib\lean\Solution.ilean -c C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\.lake\build\ir\Solution.c --setup C:\Users\Mathias\OpenBot\Shared\MathVerification\GREEN-007\Correspondence01\Indexing\Compare01\.lake\build\ir\Solution.setup.json --json
+error: Solution.lean:55:13: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 1
+where
+ a := ↑(u (1 + 1))
+error: Solution.lean:61:59: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 1
+where
+ a := ↑i
+ b := ↑(u n)
+ c := ↑(u i)
+info: Solution.lean:110:0: 'Green007.Proofs.pairShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:111:0: 'Green007.Proofs.greedyShift' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Solution.lean:112:0: 'Green007.Proofs.exactImage' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Solution.lean:113:0: 'Green007.Proofs.uniquePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Solution
+error: build failed

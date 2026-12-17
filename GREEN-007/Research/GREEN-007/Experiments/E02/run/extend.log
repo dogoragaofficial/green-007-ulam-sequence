@@ -1,0 +1,132 @@
++ date -Iseconds
+2026-12-17T11:33:35+01:00
++ sha256sum -c Protocol.sha256
+Protocol.md: OK
++ sha256sum -c -
++ grep -E '  (generate|convolution)\.cpp$' E01-SHA256SUMS
+convolution.cpp: OK
+generate.cpp: OK
++ sha256sum whole.log extend.sh E01-SHA256SUMS generate.cpp convolution.cpp
+0a56b1b21f06d72974ddcf0c691fd8091101cf43902dac7517f233e75fd73c39  whole.log
+4c549edbc4b0f27b01230231c14a882e60b47c33bc8c180eb25781523e9322f3  extend.sh
+0d70ca71d164932bfacb3f5cfb05961bf2245e785649426315466ad97608aae2  E01-SHA256SUMS
+fd97267d45ffe195b870722edaad013f2feb773215f5138411a8807460d063eb  generate.cpp
+c3a23ba8456390d263f7ea58bdf8f898b35f534236b24626e7fc6351f66c1f2d  convolution.cpp
++ uname -smr
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
++ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
++ lscpu
++ grep -E '^Model name|^Architecture|^CPU\(s\)|^Flags:'
+Architecture:                            x86_64
+CPU(s):                                  20
+Model name:                              12th Gen Intel(R) Core(TM) i7-12700F
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities
++ bash --version
+GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu)
+Copyright (C) 2025 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
++ g++ --version
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ ldd --version
+ldd (Ubuntu GLIBC 2.43-2ubuntu2.3) 2.43
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Written by Roland McGrath and Ulrich Drepper.
++ python3 -VV
+Python 3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]
++ sha256sum --version
+sha256sum (uutils coreutils) 0.8.0
++ g++ -std=c++20 -O3 -march=native -Wall -Wextra -Wpedantic generate.cpp -o run/generate
++ g++ -std=c++20 -O3 -Wall -Wextra -Wpedantic convolution.cpp -o run/check
++ date -Iseconds
+2026-12-17T11:33:38+01:00
++ nice -n 10 run/generate 33554431
+through 3 members 3 last 3 none 0 multiple 0 seconds 0.00677476
+through 7 members 5 last 6 none 0 multiple 2 seconds 0.0111329
+through 15 members 8 last 13 none 0 multiple 7 seconds 0.0166477
+through 31 members 12 last 28 none 2 multiple 17 seconds 0.0212624
+through 63 members 19 last 62 none 6 multiple 38 seconds 0.0258112
+through 127 members 30 last 126 none 12 multiple 85 seconds 0.031304
+through 255 members 50 last 253 none 24 multiple 181 seconds 0.0359205
+through 511 members 81 last 502 none 53 multiple 377 seconds 0.0406578
+through 1023 members 128 last 1023 none 135 multiple 760 seconds 0.0459809
+through 2047 members 220 last 2034 none 298 multiple 1529 seconds 0.051273
+through 4095 members 382 last 4057 none 662 multiple 3051 seconds 0.0567378
+through 8191 members 693 last 8167 none 1423 multiple 6075 seconds 0.0621819
+through 16383 members 1326 last 16372 none 2880 multiple 12177 seconds 0.0687598
+through 32767 members 2561 last 32753 none 5884 multiple 24322 seconds 0.0754986
+through 65535 members 5021 last 65522 none 11944 multiple 48570 seconds 0.0846232
+through 131071 members 9865 last 131060 none 24119 multiple 97087 seconds 0.0973378
+through 262143 members 19530 last 262114 none 48483 multiple 194130 seconds 0.123331
+through 524287 members 38865 last 524266 none 97421 multiple 388001 seconds 0.194495
+through 1048575 members 77592 last 1048546 none 195099 multiple 775884 seconds 0.426729
+through 2097151 members 155161 last 2097142 none 390615 multiple 1551375 seconds 1.26094
+through 4194303 members 310890 last 4194293 none 780316 multiple 3103097 seconds 4.51485
+through 8388607 members 621295 last 8388607 none 1561408 multiple 6205904 seconds 17.881
+through 16777215 members 1241890 last 16777196 none 3123359 multiple 12411966 seconds 69.9078
+through 33554431 members 2482471 last 33554391 none 6248860 multiple 24823100 seconds 286.544
+
+real	4m46.553s
+user	4m39.936s
+sys	0m0.604s
++ date -Iseconds
+2026-12-17T11:38:24+01:00
++ sha256sum run/terms.tsv
+72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959  run/terms.tsv
++ wc -lc run/terms.tsv
+ 2482472 49731482 run/terms.tsv
++ head -n 1241891 run/terms.tsv
++ sha256sum
++ cat run/prefix.sha256
+9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec  -
+++ cut '-d ' -f1 run/prefix.sha256
+++ grep -F '  run01/terms.tsv' E01-SHA256SUMS
+++ cut '-d ' -f1
++ test 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec = 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec
++ awk 'NR==1241891 {print "old last", $0; if($1!=16777196)exit 1} NR==1241892 {print "new first", $0; if($1<16777216)exit 1; ok=1; exit} END{if(!ok)exit 1}' run/terms.tsv
+old last 16777196	2	16777194
+new first 16777216	69	16777147
++ test -n ../run01/terms.tsv
+++ wc -l
++ test 1241891 -eq 1241891
+++ wc -c
++ cmp -n 24056278 ../run01/terms.tsv run/terms.tsv
++ echo 'E01 raw bytes matched'
+E01 raw bytes matched
++ date -Iseconds
+2026-12-17T11:38:28+01:00
++ nice -n 10 run/check 33554431 run/terms.tsv
+modulus 2013265921 n 67108864 limit 33554431
+members 2482471 last 33554391 none 6248860 unique 2482469 multiple 24823100 max_pairs 379210 sum_all_ordered 6162662265841
+PASS membership all candidates 3..33554431, distinct parent witnesses all nonseeds
+
+real	0m16.607s
+user	0m15.443s
+sys	0m0.372s
++ sha256sum -c Protocol.sha256
+Protocol.md: OK
++ date -Iseconds
+2026-12-17T11:38:44+01:00
++ echo 'EXTENSION AND CONVOLUTION PASS'
+EXTENSION AND CONVOLUTION PASS

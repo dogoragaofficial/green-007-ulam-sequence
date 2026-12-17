@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Proofs.pairShift",
+    "Green007.Proofs.greedyShift",
+    "Green007.Proofs.exactImage",
+    "Green007.Proofs.uniquePositive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Gaps.gapHalf",
+    "Green007.Gaps.layer",
+    "Green007.Gaps.budgetOfDirect",
+    "Green007.Gaps.lowerOfBudget",
+    "Green007.Gaps.lowerOfDirect"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

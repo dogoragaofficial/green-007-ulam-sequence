@@ -1,0 +1,9 @@
+import Challenge
+#check Green007.Gaps.Forcing.coverTwo
+#check Green007.Gaps.Forcing.hitIndependent
+#check Green007.Gaps.Forcing.oddObstruction
+#check Green007.Gaps.Forcing.fixedEscape
+#check Green007.Gaps.Forcing.uniformEscape
+#check Green007.Gaps.Forcing.goodTail
+#check Green007.Gaps.Forcing.manyGood
+#check Green007.Gaps.Forcing.manyPairs

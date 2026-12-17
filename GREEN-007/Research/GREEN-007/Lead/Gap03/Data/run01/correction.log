@@ -1,0 +1,108 @@
+{
+  "status": "Finite diagnostic only. This record supersedes first_witness.source_shift in the indicated audit.json. No Lean certificate.",
+  "inputs": {
+    "terms.tsv": "f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2",
+    "scan.tsv": "0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa",
+    "audit.json": "95cc2677cbbc326e34895f1b97ba69554efdff62edd3f61ac4fbbfb5538f78d7"
+  },
+  "code": "e86b39d80e88b83c904cb19bca6fc98c5de11bff7147d3017dcb423d5465309c",
+  "rows": 227730,
+  "rows_crediting_the_wrong_source": 2065,
+  "first_such_row_i_p_z_v_c_d_h": [
+    48,
+    38991,
+    39126,
+    57,
+    206,
+    38842,
+    78
+  ],
+  "legacy": {
+    "keys": 230803,
+    "most_common": [
+      [
+        [
+          3,
+          143
+        ],
+        1322
+      ],
+      [
+        [
+          4,
+          142
+        ],
+        1322
+      ],
+      [
+        [
+          6,
+          140
+        ],
+        1322
+      ],
+      [
+        [
+          8,
+          138
+        ],
+        1322
+      ],
+      [
+        [
+          13,
+          133
+        ],
+        1322
+      ]
+    ]
+  },
+  "corrected": {
+    "keys": 230872,
+    "most_common": [
+      [
+        [
+          3,
+          143
+        ],
+        1322
+      ],
+      [
+        [
+          4,
+          142
+        ],
+        1322
+      ],
+      [
+        [
+          6,
+          140
+        ],
+        1322
+      ],
+      [
+        [
+          8,
+          138
+        ],
+        1322
+      ],
+      [
+        [
+          13,
+          133
+        ],
+        1322
+      ]
+    ]
+  },
+  "keys_with_count_differences": 2208,
+  "displaced_mass_after_cancellations": 2065,
+  "labels": [
+    "source",
+    "shift",
+    "original",
+    "corrected"
+  ]
+}

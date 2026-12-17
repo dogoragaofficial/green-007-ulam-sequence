@@ -1,0 +1,22 @@
+import MassDefs
+import ProbesTail
+namespace Green007.Gaps.Forcing
+
+theorem heavyOfFailure : ∀ u : Nat → Nat, Greedy u → ¬ Green007.positiveLowerDensity → Heavy u (fun _ => True) := by
+  intro u hu failure
+  refine ⟨8,by decide,?_⟩
+  intro T J
+  have full (X n : Nat) : mass u (fun _ => True) X T n = charge u X T n := by
+    induction n with
+    | zero => rfl
+    | succ m ih => simp only [mass,charge,ih,true_and]
+  apply Classical.byContradiction
+  intro no
+  apply failure
+  apply lowerOfBudget u hu T J
+  intro j hj n
+  have le : 8 * mass u (fun _ => True) (2^j) T n ≤ 2^j :=
+    Nat.le_of_not_gt (fun e => no ⟨j,n,hj,e⟩)
+  rw [full] at le
+  omega
+end Green007.Gaps.Forcing

@@ -1,0 +1,8 @@
+Recorded 45 files in /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Formal/pack-jhdpce03/Formal/SHA256SUMS.json
+File integrity check passed for 45 files.
+Five input hashes match the staged copy. The runner matches its logged hash.
+14 closed propositions mapped once each, 16 distinct prospective theorem names.
+34 definitions in audit, five successful command exits, fresh replay marker present.
+No evidence of a mathematical proof or independent approval is inferred.
+71d75ecc209272c03a18976b5f9a9e0f9bf61a5a0bb288f647713071b23cd4da GREEN-007-Formal-0.1.zip
+075c763acc2d82e0797df2dd8db592ed7c34eb00f816ee9695a6e70be3af22c5 SHA256SUMS.json

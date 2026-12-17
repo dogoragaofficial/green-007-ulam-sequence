@@ -1,0 +1,9 @@
+✔ [5/11] Built Green007 (341ms)
+ℹ [7/11] Built Construction (402ms)
+info: Construction.lean:98:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Construction.lean:99:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:100:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:101:0: 'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/11] Built Solution (376ms)
+info: Solution.lean:45:0: 'Green007.Proofs.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11 jobs).

@@ -1,0 +1,4 @@
+2026-12-17T11:17:36.225521+01:00  Local elaboration of independent predicates only. No theorem check or comparator.
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+../../lean-4.37.0-windows/bin/lean.exe -DwarningAsError=true IndependentRule.lean
+exit 0

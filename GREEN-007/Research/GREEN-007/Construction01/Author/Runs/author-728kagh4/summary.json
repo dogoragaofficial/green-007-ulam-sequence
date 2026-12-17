@@ -1,0 +1,14 @@
+{
+  "defaultKernelFreshReplay": true,
+  "finishedUTC": "2026-12-17T10:35:32+00:00",
+  "independentReproduction": false,
+  "referenceCompared": false,
+  "status": "exploratory author build only",
+  "strictBuild": true,
+  "targets": [
+    "Green007.Proofs.tableSize",
+    "Green007.Proofs.prefixStable",
+    "Green007.Proofs.oneRepresentation",
+    "Green007.Proofs.valueRule"
+  ]
+}

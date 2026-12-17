@@ -1,0 +1,52 @@
+2026-12-17T11:39:40+01:00
+Protocol.md: OK
+Findings.md: OK
+Log.md: OK
+README.md: OK
+References.bib: OK
+Sources.md: OK
+analyse.sh: OK
+audit.py: OK
+check.sh: OK
+convolution.cpp: OK
+generate.cpp: OK
+generate.sh: OK
+package.py: OK
+paths.py: OK
+phase.sh: OK
+phasecheck.py: OK
+pilot/generate.log: OK
+pilot/peek.py: OK
+pilot/peek.txt: OK
+pilot/terms.tsv: OK
+run01/analysis.log: OK
+run01/audit.log: OK
+run01/bands.tsv: OK
+run01/blocks.tsv: OK
+run01/check.log: OK
+run01/cos-nonnegative.tsv: OK
+run01/generation.log: OK
+run01/impact.tsv: OK
+run01/jumps.tsv: OK
+run01/large-gaps.tsv: OK
+run01/paths.tsv.gz: OK
+run01/phase.log: OK
+run01/phase.tsv: OK
+run01/selected-paths.tsv: OK
+run01/small-paths.tsv: OK
+run01/terms.tsv: OK
+small.py: OK
+acc867ea09839fddb74ba1fe0f5370ff23bfe7d55b1c6295bd63d2e0036e68ce  GREEN-007-E01.zip
+Comparison using 130-digit Decimal, AGM pi and reduced phase modulo one turn.
+A components 48 triples 16 pass 14 fail 2
+A decimal radians 2.5714474995
+A worst {'i': 2401733, 'x': 32465964, 'a': 14059895, 'b': 18406069, 'role': 'x', 't': 32465964, 'deviation_rad': '0.038584736757146622481757', 'margin_to_cutoff_rad': '0.008584736757146622481757'} first fail {'i': 1920823, 'x': 25966501, 'a': 9291907, 'b': 16674594, 'role': 'x', 't': 25966501, 'deviation_rad': '0.032012688281895285194621', 'margin_to_cutoff_rad': '0.002012688281895285194621'}
+A closest to cutoff {'i': 1832284, 'x': 24766641, 'a': 6360572, 'b': 18406069, 'role': 'x', 't': 24766641, 'deviation_rad': '0.029909075760148878037200', 'margin_to_cutoff_rad': '0.000090924239851121962800'}
+A binary64 diagnostic only, changed decisions 0 max absolute deviation error 7.5093240E-9
+B components 48 triples 16 pass 16 fail 0
+B decimal radians 2.571447498549202876959708558155697806601468196728350999
+B worst {'i': 1644770, 'x': 22226309, 'a': 11021380, 'b': 11204929, 'role': 'a', 't': 11021380, 'deviation_rad': '0.010287288474429636537263', 'margin_to_cutoff_rad': '0.019712711525570363462737'} first fail None
+B closest to cutoff {'i': 1644770, 'x': 22226309, 'a': 11021380, 'b': 11204929, 'role': 'a', 't': 11021380, 'deviation_rad': '0.010287288474429636537263', 'margin_to_cutoff_rad': '0.019712711525570363462737'}
+B binary64 diagnostic only, changed decisions 0 max absolute deviation error 8.5681041E-9
+AUDIT PASS: selection, counts, all high-precision distances within enclosures, nearest margins, first failures and maxima
+2026-12-17T11:39:42+01:00

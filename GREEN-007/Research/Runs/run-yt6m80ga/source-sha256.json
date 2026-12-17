@@ -1,0 +1,11 @@
+{
+  "Challenge.lean": "c2ab2b664a1d25dabc0499f60cdcdae5d8a3b50761e63198ab92232b0a11f873",
+  "Green007.lean": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+  "IndependentRule.lean": "57bfb8f170ec8442ba0dc9cadc72f4f480ffa7edacaa3764adb3b32703144d6f",
+  "Solution.lean": "ba7cf47b9b7ffbb28c7b823ec9f1c26b5274779f7853cb3d06548b6eace75b03",
+  "claims.json": "aa354244dd5fcfdea64051f71096070b84dd20332419426cf4c42331b693d80c",
+  "comparator.json": "16b544f0c343e32b20780388c281a11def9afc4a5bdca288168f7dbd420dbc4f",
+  "lake-manifest.json": "fafa486b50848d711c6aa8fbf6b1d03b64ba27c39f10e17d6f995c2817f2e45c",
+  "lakefile.toml": "2d9313c0d2d1d25bdaeddf3a27d62aa46634bd85d4f1805445f31ec8348ea7f1",
+  "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+}

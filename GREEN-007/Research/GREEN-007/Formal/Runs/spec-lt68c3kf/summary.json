@@ -1,0 +1,13 @@
+{
+  "auditedDefinitions": 34,
+  "axiomUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "finishedUTC": "2026-12-17T10:19:23+00:00",
+  "independentReview": false,
+  "proofClaims": [],
+  "referenceComparison": false,
+  "status": "definitions type-checked only"
+}

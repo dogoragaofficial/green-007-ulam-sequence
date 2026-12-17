@@ -1,0 +1,70 @@
+[
+  {
+    "argv": [
+      "lean",
+      "--version"
+    ],
+    "cwd": "clean-8mm6p9t3",
+    "endUTC": "2026-12-17T10:34:15+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:34:15+00:00",
+    "stderr": "lean.err",
+    "stdout": "lean.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "--version"
+    ],
+    "cwd": "clean-8mm6p9t3",
+    "endUTC": "2026-12-17T10:34:15+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:34:15+00:00",
+    "stderr": "lake.err",
+    "stdout": "lake.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "build",
+      "Solution"
+    ],
+    "cwd": "clean-8mm6p9t3",
+    "endUTC": "2026-12-17T10:34:16+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:34:15+00:00",
+    "stderr": "build.err",
+    "stdout": "build.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "env",
+      "lean",
+      "-DwarningAsError=true",
+      "TypeAudit.lean"
+    ],
+    "cwd": "clean-8mm6p9t3",
+    "endUTC": "2026-12-17T10:34:16+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:34:16+00:00",
+    "stderr": "audit.err",
+    "stdout": "audit.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "env",
+      "leanchecker",
+      "-v",
+      "--fresh",
+      "Solution"
+    ],
+    "cwd": "clean-8mm6p9t3",
+    "endUTC": "2026-12-17T10:35:32+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:34:16+00:00",
+    "stderr": "replay.err",
+    "stdout": "replay.out"
+  }
+]

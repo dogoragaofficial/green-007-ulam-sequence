@@ -1,0 +1,9 @@
+2026-12-17T11:32:58+01:00
+8de89058f63aa9bf6344351c80d83c6726f5b955b3bc76e0590f736d7e91383a  Protocol.md
+0a56b1b21f06d72974ddcf0c691fd8091101cf43902dac7517f233e75fd73c39  whole.log
+acc867ea09839fddb74ba1fe0f5370ff23bfe7d55b1c6295bd63d2e0036e68ce  ../GREEN-007-E01.zip
+9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec  ../run01/terms.tsv
+Log.md: FAILED
+convolution.cpp: OK
+generate.cpp: OK
+sha256sum: WARNING: 1 computed checksum did NOT match

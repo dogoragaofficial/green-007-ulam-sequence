@@ -1,0 +1,35 @@
+{
+  "Green007.Proofs.greedyExists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Proofs.oneRepresentation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Proofs.prefixStable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Proofs.tableSize": [
+    "propext"
+  ],
+  "Green007.Proofs.unbounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Proofs.valueRule": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Proofs.valuesToGreedy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

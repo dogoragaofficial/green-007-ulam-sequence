@@ -1,0 +1,80 @@
++ date -Iseconds
+2026-12-17T12:00:25+01:00
++ uname -smr
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
++ g++ --version
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ sha256sum ../Protocol.md forward.cpp rebuild.sh ../../../Experiments/E02/convolution.cpp
+2aed8d681855f1154e5c5a4fc4b8bd609c0df97b8b61e0ec3cd3f04efe482352  ../Protocol.md
+d519fd2a959ba0b0e80bfe47902ac7b37512d0e32fad81847488dbfa1fcce2f6  forward.cpp
+8290f3a11b5bbda589e678b60acc4e6e4294ea9f544595b30d9cd400c823c6a4  rebuild.sh
+c3a23ba8456390d263f7ea58bdf8f898b35f534236b24626e7fc6351f66c1f2d  ../../../Experiments/E02/convolution.cpp
++ echo '72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959  ../../../Experiments/E02/run/terms.tsv'
++ sha256sum -c -
+../../../Experiments/E02/run/terms.tsv: OK
++ g++ -std=c++20 -O3 -march=native -Wall -Wextra -Wpedantic forward.cpp -o run01/forward
++ g++ -std=c++20 -O3 -march=native -Wall -Wextra -Wpedantic ../../../Experiments/E02/convolution.cpp -o run01/verify
++ run01/forward 18 ../../../Experiments/E02/run/terms.tsv
+prefix terms 19530 seconds 0.0268713
+prefix square complete 262144 seconds 0.0873263
+new terms 19335 seconds 0.257579
+total members 38865 last 524266
++ awk 'NR == 1 || $1 < 524288 {print; next} {exit}' ../../../Experiments/E02/run/terms.tsv
++ cmp - run01/small.tsv
++ run01/verify 524287 run01/small.tsv
+modulus 2013265921 n 1048576 limit 524287
+members 38865 last 524266 none 97421 unique 38863 multiple 388001 max_pairs 5981 sum_all_ordered 1510488225
+PASS membership all candidates 3..524287, distinct parent witnesses all nonseeds
++ date -Iseconds
+2026-12-17T12:00:29+01:00
++ nice -n 8 run01/forward 25 ../../../Experiments/E02/run/terms.tsv
+prefix terms 2482471 seconds 3.83503
+prefix square complete 33554432 seconds 15.1576
+computed through 35651583 seconds 17.6852
+computed through 37748735 seconds 20.533
+computed through 39845887 seconds 24.185
+computed through 41943039 seconds 26.6585
+computed through 44040191 seconds 32.0649
+computed through 46137343 seconds 34.5428
+computed through 48234495 seconds 37.7455
+computed through 50331647 seconds 40.2604
+computed through 52428799 seconds 49.6153
+computed through 54525951 seconds 52.3179
+computed through 56623103 seconds 55.5124
+computed through 58720255 seconds 58.062
+computed through 60817407 seconds 62.5637
+computed through 62914559 seconds 65.0812
+computed through 65011711 seconds 68.1897
+computed through 67108863 seconds 70.6758
+new terms 2481644 seconds 70.6778
+total members 4964115 last 67108825
+
+real	1m10.706s
+user	1m2.754s
+sys	0m1.028s
++ date -Iseconds
+2026-12-17T12:01:39+01:00
++ sha256sum run01/terms.tsv
+f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2  run01/terms.tsv
++ wc -lc run01/terms.tsv
+  4964116 101090815 run01/terms.tsv
+++ wc -c
++ cmp -n 49731482 ../../../Experiments/E02/run/terms.tsv run01/terms.tsv
++ echo 'E02 PREFIX PASS'
+E02 PREFIX PASS
++ nice -n 8 run01/verify 67108863 run01/terms.tsv
+modulus 2013265921 n 134217728 limit 67108863
+members 4964115 last 67108825 none 12500198 unique 4964113 multiple 49644550 max_pairs 758793 sum_all_ordered 24642437733225
+PASS membership all candidates 3..67108863, distinct parent witnesses all nonseeds
+
+real	0m32.442s
+user	0m30.282s
+sys	0m0.777s
++ date -Iseconds
+2026-12-17T12:02:16+01:00
++ echo 'FULL VALIDATION PASS'
+FULL VALIDATION PASS

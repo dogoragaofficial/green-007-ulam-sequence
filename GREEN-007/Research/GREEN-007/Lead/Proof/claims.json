@@ -1,0 +1,4 @@
+{
+  "Green007.phaseSplit": "For arbitrary natural a,b,p,d,h with 0<d, d<4h and 3h<=d, put r(t)=t*p mod d. If r(a),r(b),r(a+b) are all in [h,d-h], then either r(a),r(b)<=d-2h with r(a+b)>=2h and r(a)+r(b)=r(a+b), or r(a),r(b)>=2h with r(a+b)<=d-2h and r(a)+r(b)=r(a+b)+d.",
+  "Green007.interiorPairs": "For any predicate U on natural numbers, naturals K,N,p,d,h with 0<d, d<4h and 3h<=d, assume h<=r(t)<=d-h whenever K<t<=N and U(t), where r(t)=t*p mod d. If x<=N and d-2h<r(x)<2h, then for every a,b the predicate 0<a<b, U(a), U(b), a+b=x is equivalent to that same predicate with the extra requirement a<=K. No U(x) assumption."
+}

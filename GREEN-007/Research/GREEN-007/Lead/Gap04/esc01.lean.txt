@@ -1,0 +1,58 @@
+import LocalGraph
+namespace Green007.Gaps.Forcing
+
+set_option maxHeartbeats 600000 in
+theorem fixedEscape : ∀ u : Nat → Nat, Greedy u → UnboundedGaps u → ∀ k a : Nat, ∃ h : Nat, k < h ∧ a < h ∧ ∀ m, h < gap u m → ∀ b, Large h b → Escape k h (u (m+2)) a b := by
+  intro u hu un k a
+  let Miss := fun v => ¬ (0 < a ∧ U a ∧ U (a+v))
+  have missHit (p v : Nat) (hv : Miss v) : ¬ Hit p a v :=
+    fun e => hv ⟨e.1.1,e.1.2.2.1,e.2⟩
+  have ends (i : Nat) (hg : k+a < gap u i) :
+      k+a < u (i+2) ∧ U (u (i+2)) ∧ Miss (u (i+2)) := by
+    have gh := gapHalf u hu i
+    unfold gap at gh hg
+    have mem := Proofs.greedyToValues u hu
+    refine ⟨by omega,(mem _).mpr ⟨i+2,by omega,rfl⟩,?_⟩
+    rintro ⟨pos,_,um⟩
+    obtain ⟨j,hj,ej⟩ := (mem _).mp um
+    by_cases small : j < i+2
+    · have := hu.2.2.1 _ _ hj small
+      omega
+    by_cases big : i+3 < j
+    · have := hu.2.2.1 _ _ (by omega) big
+      omega
+    rcases (show j=i+2 ∨ j=i+3 by omega) with rfl|rfl <;> omega
+  by_cases pair : ∃ v w : Nat, k+a < v ∧ v < w ∧ U v ∧ U w ∧ U (w-v) ∧ Miss v ∧ Miss w
+  · obtain ⟨v,w,lo,vw,uv,uw,ud,mv,mw⟩ := pair
+    refine ⟨w,by omega,by omega,?_⟩
+    intro m _ b hb
+    have ov : On k w v := ⟨by omega,by omega,uv⟩
+    have ow : On k w w := ⟨by omega,by omega,uw⟩
+    by_cases hit : Hit (u (m+2)) b v
+    · exact ⟨w,ow,missHit _ _ mw,hitIndependent _ _ _ _ hb v w ov ow vw ud hit⟩
+    exact ⟨v,ov,missHit _ _ mv,hit⟩
+  obtain ⟨i,hi⟩ := un (k+a)
+  let v := u (i+2)
+  obtain ⟨(lo : k+a < v),(uv : U v),(mv : Miss v)⟩ := ends i hi
+  refine ⟨v,by omega,by omega,?_⟩
+  intro m hm b large
+  let p := u (m+2)
+  obtain ⟨_,(up : U p),(mp : Miss p)⟩ := ends m (by omega)
+  refine ⟨v,⟨by omega,by omega,uv⟩,missHit _ _ mv,?_⟩
+  rintro ⟨⟨pos,bp,ub,ud⟩,ubv⟩
+  have vb : v < b := large.resolve_left (by omega)
+  have both : 0 < a ∧ U a ∧ U (a+b) :=
+    Classical.byContradiction (fun mb => pair ⟨b,p,by omega,bp,ub,up,ud,mb,mp⟩)
+  have allU : 0 < a ∧ U a ∧ U (a+(b+v)) :=
+    Classical.byContradiction (fun m => pair ⟨v,b+v,lo,by omega,uv,ubv,
+      by rwa [Nat.add_sub_cancel],mv,m⟩)
+  obtain ⟨pa,ua,uab⟩ := both
+  have hv := (Proofs.valueRule _).mp allU.2.2
+  rcases hv with e | e | ⟨_,l,r,_,unique⟩
+  · omega
+  · omega
+  have h1 := unique a (b+v) ⟨pa,by omega,ua,ubv,rfl⟩
+  have h2 := unique v (a+b) ⟨by omega,by omega,uv,uab,by omega⟩
+  omega
+
+end Green007.Gaps.Forcing

@@ -1,0 +1,62 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output": {"proc": {"stdout": "checked 2311 declarations\n", "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 2314 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 2314 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.3s\ncon-leche: stats: check pool: 0.325s wall, 20 workers, 2315 records, busy 4.595s (70.5%); tail 0.115s after the last start, 20 busy then, 0.445s worker-time in it (19.2%)\ncon-leche: stats: peak RSS 0.15 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Green007.Gaps.Forcing.massSplit",
+    "Green007.Gaps.Forcing.heavySplit",
+    "Green007.Gaps.Forcing.heavyOfFailure",
+    "Green007.Gaps.Forcing.heavyProbe",
+    "Green007.Gaps.Forcing.persistentProbes",
+    "Green007.Gaps.Forcing.lowerOfNoPersistence"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "definition_names": null,
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [33/65] Built IndependentRule (180ms)\nℹ [35/65] Built Construction (224ms)\ninfo: Construction.lean:98:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]\ninfo: Construction.lean:99:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Construction.lean:100:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Construction.lean:101:0: 'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [37/65] Built Splitting (372ms)\nℹ [39/65] Built Indexing (327ms)\ninfo: Indexing.lean:113:0: 'Green007.Proofs.pairShift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Indexing.lean:114:0: 'Green007.Proofs.greedyShift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Indexing.lean:115:0: 'Green007.Proofs.exactImage' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Indexing.lean:116:0: 'Green007.Proofs.uniquePositive' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [41/65] Built Enumeration (408ms)\ninfo: Enumeration.lean:166:0: 'Green007.Proofs.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Enumeration.lean:167:0: 'Green007.Proofs.valuesToGreedy' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Enumeration.lean:168:0: 'Green007.Proofs.greedyExists' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [43/65] Built Counting (329ms)\ninfo: Counting.lean:144:0: 'Green007.Proofs.greedyToValues' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Counting.lean:145:0: 'Green007.Proofs.countCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Counting.lean:146:0: 'Green007.Proofs.indexCard' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Counting.lean:147:0: 'Green007.Proofs.valueCard' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [45/65] Built Gaps (695ms)\ninfo: Gaps.lean:164:0: 'Green007.Gaps.gapHalf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Gaps.lean:165:0: 'Green007.Gaps.layer' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Gaps.lean:166:0: 'Green007.Gaps.budgetOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Gaps.lean:167:0: 'Green007.Gaps.lowerOfBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Gaps.lean:168:0: 'Green007.Gaps.lowerOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [47/65] Built Prefix (1.8s)\n✔ [49/65] Built Two (509ms)\n✔ [51/65] Built Probes (1.1s)\nℹ [53/65] Built Structure (1.9s)\ninfo: Structure.lean:249:0: 'Green007.Gaps.Forcing.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:250:0: 'Green007.Gaps.Forcing.forcedAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:251:0: 'Green007.Gaps.Forcing.mixedHoles' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:252:0: 'Green007.Gaps.Forcing.mixedInjective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:253:0: 'Green007.Gaps.Forcing.translateFree' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:254:0: 'Green007.Gaps.Forcing.coverGap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:255:0: 'Green007.Gaps.Forcing.twoProbes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:256:0: 'Green007.Gaps.Forcing.fourProbes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:257:0: 'Green007.Gaps.Forcing.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Structure.lean:258:0: 'Green007.Gaps.Forcing.fourRows' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [55/65] Built LocalGraph (245ms)\n✔ [57/65] Built Escape (675ms)\n✔ [59/65] Built Cover (1.4s)\nℹ [61/65] Built ProbesTail (328ms)\ninfo: ProbesTail.lean:90:0: 'Green007.Gaps.Forcing.coverTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:91:0: 'Green007.Gaps.Forcing.hitIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:92:0: 'Green007.Gaps.Forcing.oddObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:93:0: 'Green007.Gaps.Forcing.fixedEscape' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:94:0: 'Green007.Gaps.Forcing.uniformEscape' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:95:0: 'Green007.Gaps.Forcing.goodTail' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:96:0: 'Green007.Gaps.Forcing.manyGood' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ProbesTail.lean:97:0: 'Green007.Gaps.Forcing.manyPairs' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [63/65] Built Solution (242ms)\ninfo: Solution.lean:110:0: 'Green007.Gaps.Forcing.massSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:111:0: 'Green007.Gaps.Forcing.heavySplit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:112:0: 'Green007.Gaps.Forcing.heavyOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:113:0: 'Green007.Gaps.Forcing.heavyProbe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:114:0: 'Green007.Gaps.Forcing.persistentProbes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:115:0: 'Green007.Gaps.Forcing.lowerOfNoPersistence' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (65 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [8/20] Built Green007 (1.7s)\n✔ [10/20] Built GapDefs (163ms)\n✔ [12/20] Built ForceDefs (153ms)\n✔ [14/20] Built ShiftDefs (137ms)\n✔ [16/20] Built MassDefs (170ms)\n⚠ [18/20] Built Challenge (141ms)\nwarning: Challenge.lean:7:8: declaration uses `sorry`\nwarning: Challenge.lean:12:8: declaration uses `sorry`\nwarning: Challenge.lean:17:8: declaration uses `sorry`\nwarning: Challenge.lean:21:8: declaration uses `sorry`\nwarning: Challenge.lean:25:8: declaration uses `sorry`\nwarning: Challenge.lean:29:8: declaration uses `sorry`\nBuild completed successfully (20 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

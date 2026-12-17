@@ -1,0 +1,9 @@
+threshold failures, j and t 12 [64]
+threshold failures, j and t 16 [64]
+threshold failures, j and t 18 [64]
+threshold failures, j and t 19 [64]
+threshold failures, j and t 20 [64]
+exploratory internal comparison: all fields agree 156 26
+terms 2482471 last 33554391 band checks with multiplicity 710144
+T 64 max cap/(16X), j (Fraction(49569053, 134217728), 24)
+T 128 max cap/(16X), j (Fraction(41180445, 134217728), 24)

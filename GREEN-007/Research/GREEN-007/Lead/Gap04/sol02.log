@@ -1,0 +1,8 @@
+'Green007.Gaps.Forcing.coverTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.hitIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.oddObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.fixedEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.uniformEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.goodTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.manyGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.manyPairs' depends on axioms: [propext, Classical.choice, Quot.sound]

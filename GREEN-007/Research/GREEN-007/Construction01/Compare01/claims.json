@@ -1,0 +1,6 @@
+{
+  "Green007.Proofs.tableSize": "For every natural N, the table through N has N+1 entries.",
+  "Green007.Proofs.prefixStable": "For all natural x ≤ N, the lookup for x in the table through N equals ulam x.",
+  "Green007.Proofs.oneRepresentation": "For every Boolean membership function s on naturals and every natural x, repCount s x equals one iff exactly one pair of positive members a < b of s has sum x.",
+  "Green007.Proofs.valueRule": "For every natural x, ulam x is true iff x is 1, x is 2, or x > 2 and exactly one pair of positive table members a < b has sum x."
+}

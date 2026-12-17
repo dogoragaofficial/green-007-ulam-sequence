@@ -1,0 +1,17 @@
+{
+  "binarySHA256": {
+    "lake": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429",
+    "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+    "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0"
+  },
+  "env": {
+    "HOME": "/home/dogoraga",
+    "LANG": "C.UTF-8",
+    "LEAN_NUM_THREADS": "2",
+    "PATH": "/home/dogoraga/.local/opt/MathVerification/lean-4.37.0-linux/bin:/usr/bin:/bin"
+  },
+  "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]",
+  "runnerSHA256": "7ac5aef143ef2854831dd9930ae9f5176ad5d70bc3ba62ac9565eaf5d73d929a",
+  "timeUTC": "2026-12-17T10:34:14+00:00"
+}

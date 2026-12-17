@@ -1,0 +1,7 @@
+{
+  "Green007.Gaps.gapHalf": "For every greedy u and m, twice the actual gap between terms m+2 and m+3 is strictly below term m+3.",
+  "Green007.Gaps.layer": "For every u, X,t,n the excess charge above t for the first n gaps starting after the second term with right endpoint in [X,2X) is bounded by the analogous charge above 2t plus t times the number of these gaps greater than t.",
+  "Green007.Gaps.budgetOfDirect": "For every greedy u, all natural k,J, Direct u k J implies Budget u (2^k) J. Direct is test A for every j≥J and k≤r<j and every prefix, with X=2^j, T=2^k, t=2^r. Budget bounds the sum of (gap-T)₊ by 3X/8 at those block heights.",
+  "Green007.Gaps.lowerOfBudget": "For every greedy u, all T,J, Budget u T J implies the original L for A.",
+  "Green007.Gaps.lowerOfDirect": "For every greedy u, all k,J, Direct u k J implies the original L for A. This is conditional only."
+}

@@ -1,0 +1,6 @@
+{
+  "Green007.Proofs.pairShift": "For every u : Nat → Nat and all natural n,x, UniqueIndexSum u n x iff OnePair (fun k => u (k+1)) n x.",
+  "Green007.Proofs.greedyShift": "For every u : Nat → Nat, Greedy u iff IsUlam (fun k => u (k+1)).",
+  "Green007.Proofs.exactImage": "For every v : Nat → Nat, IsUlam v iff there exists u with Greedy u and (fun k => u (k+1)) = v.",
+  "Green007.Proofs.uniquePositive": "For all Greedy u,v and every natural i with i ≥ 1, u i = v i. No constraint at index 0."
+}

@@ -1,0 +1,218 @@
+def Green007.bitAt : (t : Array.{0} Bool) → (x : Nat) → Bool :=
+fun (t : Array.{0} Bool) (x : Nat) =>
+  @Option.getD.{0} Bool
+    (@GetElem?.getElem?.{0, 0, 0} (Array.{0} Bool) Nat Bool
+      (fun (xs : Array.{0} Bool) (i : Nat) => @LT.lt.{0} Nat instLTNat i (@Array.size.{0} Bool xs))
+      (@Array.instGetElem?NatLtSize.{0} Bool) t x)
+    Bool.false
+def Green007.repCount : (s : Nat → Bool) → (x : Nat) → Nat :=
+fun (s : Nat → Bool) (x : Nat) =>
+  @List.length.{0} Nat
+    (@List.filter.{0} Nat
+      (fun (a : Nat) =>
+        Bool.and
+          (Bool.and
+            (@Decidable.decide
+              (And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+                (@LT.lt.{0} Nat instLTNat a (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) x a)))
+              (@instDecidableAnd
+                (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+                (@LT.lt.{0} Nat instLTNat a (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) x a))
+                (Nat.decLt (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+                (Nat.decLt a (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) x a))))
+            (s a))
+          (s (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) x a)))
+      (List.range x))
+def Green007.table : Nat → Array.{0} Bool :=
+fun (x : Nat) => @Nat.brecOn.{1} (fun (x : Nat) => Array.{0} Bool) x Green007.table._f
+def Green007.ulam : (x : Nat) → Bool :=
+fun (x : Nat) => Green007.bitAt (Green007.table x) x
+def Green007.countUpTo : (s : Nat → Bool) → (N : Nat) → Nat :=
+fun (s : Nat → Bool) (N : Nat) =>
+  @List.length.{0} Nat
+    (@List.filter.{0} Nat
+      (fun (i : Nat) =>
+        s
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) i
+            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+      (List.range N))
+def Green007.A : Nat → Nat :=
+Green007.countUpTo Green007.ulam
+def Green007.Increasing : (u : Nat → Nat) → Prop :=
+fun (u : Nat → Nat) =>
+  ∀ (i j : Nat),
+    @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) i →
+      @LT.lt.{0} Nat instLTNat i j → @LT.lt.{0} Nat instLTNat (u i) (u j)
+def Green007.IndexPair : (u : Nat → Nat) → (n x i j : Nat) → Prop :=
+fun (u : Nat → Nat) (n x i j : Nat) =>
+  And (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) i)
+    (And (@LT.lt.{0} Nat instLTNat i j)
+      (And (@LE.le.{0} Nat instLENat j n)
+        (@Eq.{1} Nat (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (u i) (u j)) x)))
+def Green007.UniqueIndexSum : (u : Nat → Nat) → (n x : Nat) → Prop :=
+fun (u : Nat → Nat) (n x : Nat) =>
+  @Exists.{1} Nat fun (i : Nat) =>
+    @Exists.{1} Nat fun (j : Nat) =>
+      And (Green007.IndexPair u n x i j)
+        (∀ (k l : Nat), Green007.IndexPair u n x k l → And (@Eq.{1} Nat k i) (@Eq.{1} Nat l j))
+def Green007.Greedy : (u : Nat → Nat) → Prop :=
+fun (u : Nat → Nat) =>
+  And
+    (@Eq.{1} Nat (u (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+    (And
+      (@Eq.{1} Nat (u (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (And (Green007.Increasing u)
+        (∀ (n : Nat),
+          @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) n →
+            And
+              (Green007.UniqueIndexSum u n
+                (u
+                  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                    (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+              (∀ (x : Nat),
+                @LT.lt.{0} Nat instLTNat (u n) x →
+                  @LT.lt.{0} Nat instLTNat x
+                      (u
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))) →
+                    Not (Green007.UniqueIndexSum u n x)))))
+def Green007.Enumerates : (u : Nat → Nat) → Prop :=
+fun (u : Nat → Nat) =>
+  ∀ (x : Nat),
+    Iff (@Eq.{1} Bool (Green007.ulam x) Bool.true)
+      (@Exists.{1} Nat fun (i : Nat) =>
+        And (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) i)
+          (@Eq.{1} Nat (u i) x))
+def Green007.PositiveLower : (C : Nat → Nat) → Prop :=
+fun (C : Nat → Nat) =>
+  @Exists.{1} Nat fun (q : Nat) =>
+    @Exists.{1} Nat fun (N₀ : Nat) =>
+      And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) q)
+        (And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) N₀)
+          (∀ (N : Nat),
+            @LE.le.{0} Nat instLENat N₀ N →
+              @LE.le.{0} Nat instLENat N (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) q (C N))))
+def Green007.RealCut : (d : Rat → Prop) → Prop :=
+fun (d : Rat → Prop) =>
+  And (@Exists.{1} Rat fun (r : Rat) => d r)
+    (And (@Exists.{1} Rat fun (r : Rat) => Not (d r))
+      (And (∀ (a b : Rat), @LT.lt.{0} Rat Rat.instLT a b → d b → d a)
+        (∀ (a : Rat), d a → @Exists.{1} Rat fun (b : Rat) => And (@LT.lt.{0} Rat Rat.instLT a b) (d b))))
+def Green007.Above : (d : Rat → Prop) → (b : Rat) → Prop :=
+fun (d : Rat → Prop) (b : Rat) => @Exists.{1} Rat fun (r : Rat) => And (Not (d r)) (@LT.lt.{0} Rat Rat.instLT r b)
+def Green007.ratio : (C : Nat → Nat) → (N : Nat) → Rat :=
+fun (C : Nat → Nat) (N : Nat) =>
+  @HDiv.hDiv.{0, 0, 0} Rat Rat Rat (@instHDiv.{0} Rat Rat.instDiv) (@Nat.cast.{0} Rat Rat.instNatCast (C N))
+    (@Nat.cast.{0} Rat Rat.instNatCast N)
+def Green007.Converges : (C : Nat → Nat) → (d : Rat → Prop) → Prop :=
+fun (C : Nat → Nat) (d : Rat → Prop) =>
+  ∀ (a b : Rat),
+    d a →
+      Green007.Above d b →
+        @Exists.{1} Nat fun (N₀ : Nat) =>
+          And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) N₀)
+            (∀ (N : Nat),
+              @LE.le.{0} Nat instLENat N₀ N →
+                And (@LT.lt.{0} Rat Rat.instLT a (Green007.ratio C N))
+                  (@LT.lt.{0} Rat Rat.instLT (Green007.ratio C N) b))
+def Green007.PositiveNatural : (C : Nat → Nat) → Prop :=
+fun (C : Nat → Nat) =>
+  @Exists.{1} (Rat → Prop) fun (d : Rat → Prop) =>
+    And (Green007.RealCut d)
+      (And (d (@OfNat.ofNat.{0} Rat (nat_lit 0) (@Rat.instOfNat (nat_lit 0)))) (Green007.Converges C d))
+def Green007.positiveLowerDensity : Prop :=
+Green007.PositiveLower Green007.A
+def Green007.positiveNaturalDensity : Prop :=
+Green007.PositiveNatural Green007.A
+def Green007.ValuePair : (s : Nat → Bool) → (x a b : Nat) → Prop :=
+fun (s : Nat → Bool) (x a b : Nat) =>
+  And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+    (And (@LT.lt.{0} Nat instLTNat a b)
+      (And (@Eq.{1} Bool (s a) Bool.true)
+        (And (@Eq.{1} Bool (s b) Bool.true)
+          (@Eq.{1} Nat (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a b) x))))
+def Green007.UniqueValueSum : (s : Nat → Bool) → (x : Nat) → Prop :=
+fun (s : Nat → Bool) (x : Nat) =>
+  @Exists.{1} Nat fun (a : Nat) =>
+    @Exists.{1} Nat fun (b : Nat) =>
+      And (Green007.ValuePair s x a b)
+        (∀ (c e : Nat), Green007.ValuePair s x c e → And (@Eq.{1} Nat c a) (@Eq.{1} Nat e b))
+def Green007.Obligations.tableSize : Prop :=
+∀ (N : Nat),
+  @Eq.{1} Nat (@Array.size.{0} Bool (Green007.table N))
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) N
+      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+def Green007.Obligations.prefixStable : Prop :=
+∀ (N x : Nat), @LE.le.{0} Nat instLENat x N → @Eq.{1} Bool (Green007.bitAt (Green007.table N) x) (Green007.ulam x)
+def Green007.Obligations.oneRepresentation : Prop :=
+∀ (s : Nat → Bool) (x : Nat),
+  Iff (@Eq.{1} Nat (Green007.repCount s x) (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+    (Green007.UniqueValueSum s x)
+def Green007.Obligations.valueRule : Prop :=
+∀ (x : Nat),
+  Iff (@Eq.{1} Bool (Green007.ulam x) Bool.true)
+    (Or (@Eq.{1} Nat x (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (Or (@Eq.{1} Nat x (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) x)
+          (Green007.UniqueValueSum Green007.ulam x))))
+def Green007.Obligations.greedyExists : Prop :=
+@Exists.{1} (Nat → Nat) fun (u : Nat → Nat) => Green007.Greedy u
+def Green007.Obligations.unbounded : Prop :=
+∀ (B : Nat),
+  @Exists.{1} Nat fun (x : Nat) => And (@LT.lt.{0} Nat instLTNat B x) (@Eq.{1} Bool (Green007.ulam x) Bool.true)
+def Green007.Obligations.greedyToValues : Prop :=
+∀ (u : Nat → Nat), Green007.Greedy u → Green007.Enumerates u
+def Green007.Obligations.valuesToGreedy : Prop :=
+∀ (u : Nat → Nat), Green007.Increasing u → Green007.Enumerates u → Green007.Greedy u
+def Green007.Obligations.countCorrespondence : Prop :=
+∀ (u : Nat → Nat),
+  Green007.Greedy u →
+    ∀ (N i : Nat),
+      @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) i →
+        Iff (@LE.le.{0} Nat instLENat i (Green007.A N)) (@LE.le.{0} Nat instLENat (u i) N)
+def Green007.Obligations.naturalImpliesLower : Prop :=
+∀ (s : Nat → Bool), Green007.PositiveNatural (Green007.countUpTo s) → Green007.PositiveLower (Green007.countUpTo s)
+def Green007.Obligations.lowerWithoutLimit : Prop :=
+@Exists.{1} (Nat → Bool) fun (s : Nat → Bool) =>
+  And (Green007.PositiveLower (Green007.countUpTo s))
+    (Not
+      (@Exists.{1} (Rat → Prop) fun (d : Rat → Prop) =>
+        And (Green007.RealCut d) (Green007.Converges (Green007.countUpTo s) d)))
+def Green007.Obligations.RatioCauchy : (C : Nat → Nat) → Prop :=
+fun (C : Nat → Nat) =>
+  ∀ (k : Nat),
+    @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) k →
+      @Exists.{1} Nat fun (N₀ : Nat) =>
+        And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) N₀)
+          (∀ (M N : Nat),
+            @LE.le.{0} Nat instLENat N₀ M →
+              @LE.le.{0} Nat instLENat N₀ N →
+                @LT.lt.{0} Nat instLTNat
+                  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) k (C M)) N)
+                  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) k (C N)) M)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) M N)))
+def Green007.Obligations.naturalCriterion : Prop :=
+∀ (s : Nat → Bool),
+  Iff (Green007.PositiveNatural (Green007.countUpTo s))
+    (And (Green007.PositiveLower (Green007.countUpTo s)) (Green007.Obligations.RatioCauchy (Green007.countUpTo s)))
+Green007.positiveLowerDensity : Prop
+¬Green007.positiveLowerDensity : Prop
+Green007.positiveNaturalDensity : Prop
+¬Green007.positiveNaturalDensity : Prop
+Green007.Obligations.tableSize : Prop
+Green007.Obligations.prefixStable : Prop
+Green007.Obligations.oneRepresentation : Prop
+Green007.Obligations.valueRule : Prop
+Green007.Obligations.greedyExists : Prop
+Green007.Obligations.unbounded : Prop
+Green007.Obligations.greedyToValues : Prop
+Green007.Obligations.valuesToGreedy : Prop
+Green007.Obligations.countCorrespondence : Prop
+Green007.Obligations.naturalImpliesLower : Prop
+Green007.Obligations.lowerWithoutLimit : Prop
+Green007.Obligations.naturalCriterion : Prop

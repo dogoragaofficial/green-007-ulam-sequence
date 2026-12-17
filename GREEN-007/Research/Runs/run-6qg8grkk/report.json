@@ -1,0 +1,61 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output": {"proc": {"stdout": "checked 1422 declarations\n", "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 1425 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 1425 declarations (--verified)\n",
+      "stderr":
+      "con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check pool: 0.046s wall, 20 workers, 1426 records, busy 0.538s (58.0%); tail 0.023s after the last start, 20 busy then, 0.093s worker-time in it (20.1%)\ncon-leche: stats: peak RSS 0.08 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Green007.Proofs.pairShift",
+    "Green007.Proofs.greedyShift",
+    "Green007.Proofs.exactImage",
+    "Green007.Proofs.uniquePositive"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "definition_names": null,
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [9/11] Built Solution (257ms)\ninfo: Solution.lean:113:0: 'Green007.Proofs.pairShift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:114:0: 'Green007.Proofs.greedyShift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:115:0: 'Green007.Proofs.exactImage' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Solution.lean:116:0: 'Green007.Proofs.uniquePositive' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (11 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [5/11] Built IndependentRule (148ms)\n✔ [7/11] Built Green007 (204ms)\n⚠ [9/11] Built Challenge (128ms)\nwarning: Challenge.lean:9:8: declaration uses `sorry`\nwarning: Challenge.lean:12:8: declaration uses `sorry`\nwarning: Challenge.lean:15:8: declaration uses `sorry`\nwarning: Challenge.lean:18:8: declaration uses `sorry`\nBuild completed successfully (11 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

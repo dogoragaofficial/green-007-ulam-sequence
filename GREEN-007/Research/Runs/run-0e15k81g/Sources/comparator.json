@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Gaps.Forcing.prefix",
+    "Green007.Gaps.Forcing.forcedAlternative",
+    "Green007.Gaps.Forcing.mixedHoles",
+    "Green007.Gaps.Forcing.mixedInjective",
+    "Green007.Gaps.Forcing.translateFree",
+    "Green007.Gaps.Forcing.coverGap",
+    "Green007.Gaps.Forcing.twoProbes",
+    "Green007.Gaps.Forcing.fourProbes",
+    "Green007.Gaps.Forcing.twoRows",
+    "Green007.Gaps.Forcing.fourRows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

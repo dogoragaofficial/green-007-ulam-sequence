@@ -1,0 +1,15 @@
+{
+  "startUTC": "2026-12-17T10:31:11.887204+00:00",
+  "binarySHA256": {
+    "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+    "lake": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429",
+    "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0"
+  },
+  "driver": "c2bb603220a0dd9226c988d3e06f389e5abd3251f356c7a3de22c8095e10668d",
+  "inputs": "c9332651dffcca12b4d9e3c8e9b94bec3b78a2298cc7cb521fa053c242845dfb",
+  "isolation": "bwrap, fresh /work, no network, read-only source",
+  "module": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+  "label": "Run01",
+  "endUTC": "2026-12-17T10:32:01.366849+00:00",
+  "exit": 0
+}

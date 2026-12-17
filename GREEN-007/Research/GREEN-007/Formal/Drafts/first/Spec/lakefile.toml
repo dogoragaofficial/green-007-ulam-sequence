@@ -1,0 +1,7 @@
+name = "green007"
+version = "0.1.0"
+defaultTargets = ["Green007"]
+
+[[lean_lib]]
+name = "Green007"
+leanOptions = { warningAsError = true }

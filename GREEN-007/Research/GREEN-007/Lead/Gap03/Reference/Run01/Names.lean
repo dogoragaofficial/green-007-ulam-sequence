@@ -1,0 +1,11 @@
+import Challenge
+#check Green007.Gaps.Forcing.«prefix»
+#check Green007.Gaps.Forcing.forcedAlternative
+#check Green007.Gaps.Forcing.mixedHoles
+#check Green007.Gaps.Forcing.mixedInjective
+#check Green007.Gaps.Forcing.translateFree
+#check Green007.Gaps.Forcing.coverGap
+#check Green007.Gaps.Forcing.twoProbes
+#check Green007.Gaps.Forcing.fourProbes
+#check Green007.Gaps.Forcing.twoRows
+#check Green007.Gaps.Forcing.fourRows

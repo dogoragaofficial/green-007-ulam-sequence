@@ -1,0 +1,66 @@
+ℹ [7/11] Replayed Construction
+info: Construction.lean:98:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Construction.lean:99:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:100:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:101:0: 'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [9/11] Building Solution (356ms)
+trace: .> LEAN_PATH=/mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/.lake/build/lib/lean /home/dogoraga/.local/opt/MathVerification/lean-4.37.0-linux/bin/lean /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/Solution.lean -o /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/.lake/build/lib/lean/Solution.olean -i /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/.lake/build/lib/lean/Solution.ilean -c /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/.lake/build/ir/Solution.c --setup /mnt/c/Users/Mathias/OpenBot/Shared/MathVerification/GREEN-007/Correspondence01/Enumeration/Author/.lake/build/ir/Solution.setup.json --json
+error: Solution.lean:52:4: unsolved goals
+case inl
+u : Nat → Nat
+inc : Increasing u
+enumerates : Enumerates u
+member : ∀ (i : Nat), 1 ≤ i → ulam (u i) = true
+pos : ∀ (i : Nat), 1 ≤ i → 0 < u i
+i j : Nat
+hi : 1 ≤ i
+hij : i ≤ j
+h : i = j
+⊢ u j ≤ u j
+error: Solution.lean:83:54: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≥ 0
+  h ≥ 0
+  h - k ≥ 0
+  g ≥ 1
+  f ≥ 1
+  f - h ≤ -1
+  f + h ≥ 0
+  e ≥ 1
+  e - g ≤ -1
+  d ≥ 0
+  d - f - h ≥ 0
+  c ≥ 2
+where
+ c := ↑n
+ d := ↑(u (n + 1))
+ e := ↑i
+ f := ↑(u i)
+ g := ↑j
+ h := ↑(u j)
+ k := ↑(u n.succ)
+error: Solution.lean:115:56: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 1
+  c ≥ 0
+  c - e ≥ 1
+  b ≥ 2
+  b - c ≤ -1
+  b - e ≤ -1
+  a ≥ 2
+  a - d ≤ -1
+where
+ a := ↑n
+ b := ↑(u n)
+ c := ↑(u (n + 1))
+ d := ↑i
+ e := ↑(u i)
+ f := ↑(u n.succ)
+info: Solution.lean:120:0: 'Green007.Proofs.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:121:0: 'Green007.Proofs.valuesToGreedy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Solution
+error: build failed

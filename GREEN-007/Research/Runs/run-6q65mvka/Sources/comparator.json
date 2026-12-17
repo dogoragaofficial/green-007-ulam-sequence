@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Gaps.Forcing.massSplit",
+    "Green007.Gaps.Forcing.heavySplit",
+    "Green007.Gaps.Forcing.heavyOfFailure",
+    "Green007.Gaps.Forcing.heavyProbe",
+    "Green007.Gaps.Forcing.persistentProbes",
+    "Green007.Gaps.Forcing.lowerOfNoPersistence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

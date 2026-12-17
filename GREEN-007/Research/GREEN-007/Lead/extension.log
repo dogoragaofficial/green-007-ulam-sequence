@@ -1,0 +1,15 @@
+selected {'intervals': 1, 'endpoints': [['133631/326520', '376817/920730']], 'midpoint_radians': [2.5714476096617953]}
+matched {'intervals': 1, 'endpoints': [['364673/891060', '400907/979590']], 'midpoint_radians': [2.571448596415166]}
+nonmember {'intervals': 1, 'endpoints': [['313933/689130', '377557/828790']], 'midpoint_radians': [2.862310787590294]}
+{'through': 200000, 'extra_terms': 7391, 'missed': 0, 'extra_triples': 23, 'missed_triples': 0, 'fit': {'intervals': 1, 'endpoints': [['724813/1771040', '582277/1422760']], 'midpoint_radians': [2.571447517105993]}}
+{'through': 500000, 'extra_terms': 29519, 'missed': 0, 'extra_triples': 84, 'missed_triples': 0, 'fit': {'intervals': 1, 'endpoints': [['1966393/4804770', '289661/707770']], 'midpoint_radians': [2.5714475129188417]}}
+{'through': 1000000, 'extra_terms': 66500, 'missed': 0, 'extra_triples': 185, 'missed_triples': 0, 'fit': {'intervals': 1, 'endpoints': [['1217581/2975090', '3954887/9663540']], 'midpoint_radians': [2.571447492960518]}}
+{'through': 2000000, 'extra_terms': 140376, 'missed': 6, 'extra_triples': 358, 'missed_triples': 2, 'fit': {'intervals': 1, 'endpoints': [['8049633/19668820', '2724369/6656840']], 'midpoint_radians': [2.5714474957798665]}}
+{'through': 4000000, 'extra_terms': 288777, 'missed': 5595, 'extra_triples': 746, 'missed_triples': 334, 'fit': {'intervals': 1, 'endpoints': [['15711633/38390480', '15393607/37613400']], 'midpoint_radians': [2.5714474969768037]}}
+{'through': 8000000, 'extra_terms': 584925, 'missed': 84645, 'extra_triples': 1470, 'missed_triples': 1058, 'fit': {'intervals': 1, 'endpoints': [['31987593/78159860', '31553047/77098070']], 'midpoint_radians': [2.571447498272637]}}
+{'through': 16777215, 'extra_terms': 1234306, 'missed': 381682, 'extra_triples': 2990, 'missed_triples': 2578, 'fit': {'intervals': 1, 'endpoints': [['7612627/18601020', '68426357/167195900']], 'midpoint_radians': [2.571447498549203]}}
+input_sha256 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec
+midpoint 8202545249/20042450640
+first_term_miss 1898376
+first_triple_miss [8368, 1972383, 1980751]
+matching_rows 14973

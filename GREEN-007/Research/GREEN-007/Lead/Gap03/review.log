@@ -1,0 +1,33 @@
+run-jeurv77l 34edc376a9d5c389de4b183019014ebc0096141729b01506f9ce51b2afebe36a 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-0e15k81g a76dc249af16f6994b8add7a9587e23f585d92d9313598770b9f1941ce76b10f 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-z_syrydx 90814b38d73837817012a904c568d79f1a2e23c5f5b225520684a7ca7f29ae91 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+run-lvx4mkxr d19be519eb23f0ee27890fd4b6a764c5aa25aba5f7bc9e1260b27f93ff3fd57d 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the survey or density question.

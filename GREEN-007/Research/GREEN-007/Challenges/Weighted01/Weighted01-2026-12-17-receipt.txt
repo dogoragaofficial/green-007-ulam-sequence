@@ -1,0 +1,34 @@
+17 December 2026 | Weighted01 | exploratory. No Lean certificate or independent review.
+Archive Weighted01-2026-12-17.zip
+Archive SHA-256 6115ec67d07f1a56a1828cfa1ba338bb92b1c76722442343ed9ddc9714b0aba5
+Manifest SHA-256 54c830bcc5931a989c584c53aa3d39156eae32df1aca840e1c4d5a386b3213ca
+Files matched after unpacking 18
+Replay in extracted directory matched the two tables and three logs.
+All nine earlier challenge files still match their original inventory.
+exploratory 3.13.14 terms 2482471 last 33554391 rows 156
+64 direct failures 5 spacing failures 5 max weighted (Fraction(3, 32), 12)
+128 direct failures 0 spacing failures 0 max weighted (Fraction(3, 128), 15)
+{'j': 24, 'X': 16777216, 'T': 64, 'terms': 1240581, 'checked_narrow': 146850, 'excess': 488191, 'weight': 1306688, 'weight_over_X': '20417/262144', 'cap_over_16X': '49569053/134217728', 'raw_over_X': '6268962187/4096', 'fail_direct': 0, 'fail_spacing': 0}
+{'j': 24, 'X': 16777216, 'T': 128, 'terms': 1240581, 'checked_narrow': 146850, 'excess': 81092, 'weight': 270080, 'weight_over_X': '1055/65536', 'cap_over_16X': '41180445/134217728', 'raw_over_X': '6268700043/4096', 'fail_direct': 0, 'fail_spacing': 0}
+rows.tsv identical 1a3fb12a6e8cfe5e6e61757f3903337aad9ed9156a7a146609f1a99e8d04f4b5
+summary.tsv identical 8f47140516fef2becee0f3cf12effb0ee08e0bead08310486ac458176454602a
+threshold failures, j and t 12 [64]
+threshold failures, j and t 16 [64]
+threshold failures, j and t 18 [64]
+threshold failures, j and t 19 [64]
+threshold failures, j and t 20 [64]
+exploratory internal comparison: all fields agree 156 26
+terms 2482471 last 33554391 band checks with multiplicity 710144
+T 64 max cap/(16X), j (Fraction(49569053, 134217728), 24)
+T 128 max cap/(16X), j (Fraction(41180445, 134217728), 24)
+exploratory auxiliary examples 3.13.14
+admissible rational band triples through denominator 120 105710
+hole k,a,b,z,predecessor,g,X 1 131546 263597 395143 395013 130 262144
+hole k,a,b,z,predecessor,g,X 2 790308 1580840 2371148 2370373 775 2097152
+hole k,a,b,z,predecessor,g,X 3 4742858 9485918 14228776 14224145 4631 8388608
+middle j,t,count,X 6 4 2 64
+middle j,t,count,X 8 8 4 256
+middle j,t,count,X 10 16 8 1024
+middle j,t,count,X 12 32 16 4096
+middle j,t,count,X 14 64 32 16384
+archived finite checks reproduced internally, no Lean check

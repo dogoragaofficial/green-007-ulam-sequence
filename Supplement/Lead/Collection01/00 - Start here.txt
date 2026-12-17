@@ -1,0 +1,54 @@
+GREEN-007    /    THE ULAM SEQUENCE
+Complete project record through Study 04 and the two follow-up investigations
+17 December 2026    |    OpenBot mathematics team
+
+Extract the entire ZIP to a short path before opening the files.
+
+01 - The Ulam sequence.pdf
+    Read the 37-page volume first. Page 2 is a clickable table of contents.
+    The guide, working note, four papers, gap chart and literature audit
+    all appear in this one reading copy. The PDF has bookmarks.
+
+02 - Research index.html
+    Open in a browser to search the claim register and research notebook
+    offline. Expand an entry to see its text and links. Source formats
+    such as .lean, .typ or .md can also be opened with a text editor.
+
+Research/
+    START.md gives exact verification commands. GREEN-007/ contains the
+    papers and editable sources, references, initial readings, earlier
+    drafts, attempted proofs, data, code and decisions. Runs/ contains
+    both raw verification runs for every proof group. The two shorter
+    input tables are included in full, as is the combined raw table.
+
+History/
+    Original detached reviews and receipts, log files and prior versions.
+    Use the corrected Study 03 release. The earlier package was held
+    because it omitted a manuscript draft.
+
+Edition/
+    Claim-register.tsv maps each declaration to its proof line, target,
+    inventory and two reports. Guide-review.md is an independent AI review
+    of this reading copy. Snapshots.json maps every file in 20 prior
+    packages to its preserved bytes. See Research/START.md to recover
+    those original folder trees or rebuild the reading copy.
+
+STATUS
+    The four papers contain 48 checked Lean declarations. Their status is
+    "Lean-verified, awaiting human peer review" within their stated scope.
+    This includes implications with open premises. The working note has
+    two additional mechanically checked statements without full manuscript
+    approval. The experiments, reuse proposals and informal derivations
+    remain exploratory. No human peer review or priority determination
+    has taken place. Neither the density nor the Fourier question has
+    been settled here.
+
+    The collection preserves the research completed so far. It contains
+    no new theorem or fifth released study. Published papers by other
+    authors are cited and linked. Installed software, third-party full
+    texts, binary build products and temporary caches are excluded.
+
+    To check this extraction with Python 3.11 or later, from this folder
+    run the following command with assertions enabled.
+
+        python -B -X utf8 Edition/check.py

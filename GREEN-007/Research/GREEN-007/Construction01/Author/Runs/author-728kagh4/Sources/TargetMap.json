@@ -1,0 +1,164 @@
+{
+  "revision": "0.1",
+  "status": "Proposals only. No theorems submitted. Select one polarity per question only after review.",
+  "source": "Spec/Green007.lean",
+  "sha256": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+  "targets": [
+    {
+      "id": "L",
+      "section": "Question",
+      "declaration": "Green007.positiveLowerDensity",
+      "line": 83,
+      "wording": "For the table count A, do positive naturals q and N₀ exist such that every natural N ≥ N₀ satisfies N ≤ q·A(N)?",
+      "status": "open question",
+      "candidateTheorems": {
+        "Green007.Answers.positiveLowerDensityYes": "Green007.positiveLowerDensity",
+        "Green007.Answers.positiveLowerDensityNo": "¬ Green007.positiveLowerDensity"
+      }
+    },
+    {
+      "id": "D",
+      "section": "Question",
+      "declaration": "Green007.positiveNaturalDensity",
+      "line": 86,
+      "wording": "For A, is there a nonempty proper downward-closed rational cut d with no greatest element, containing zero, such that in every open rational interval (a,b) with d(a) and some r < b outside d, all A(N)/N lie in (a,b) from some positive integer threshold onward?",
+      "status": "open question",
+      "candidateTheorems": {
+        "Green007.Answers.positiveNaturalDensityYes": "Green007.positiveNaturalDensity",
+        "Green007.Answers.positiveNaturalDensityNo": "¬ Green007.positiveNaturalDensity"
+      }
+    },
+    {
+      "id": "V1",
+      "section": "Construction",
+      "declaration": "Green007.Obligations.tableSize",
+      "line": 99,
+      "wording": "For every natural N, the table through N has N+1 entries.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.tableSize": "Green007.Obligations.tableSize"
+      }
+    },
+    {
+      "id": "V2",
+      "section": "Construction",
+      "declaration": "Green007.Obligations.prefixStable",
+      "line": 102,
+      "wording": "For all natural x ≤ N, the lookup for x in the table through N equals ulam x.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.prefixStable": "Green007.Obligations.prefixStable"
+      }
+    },
+    {
+      "id": "V3",
+      "section": "Construction",
+      "declaration": "Green007.Obligations.oneRepresentation",
+      "line": 105,
+      "wording": "For every Boolean membership function s on naturals and every natural x, repCount s x equals one iff exactly one pair of positive members a < b of s has sum x.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.oneRepresentation": "Green007.Obligations.oneRepresentation"
+      }
+    },
+    {
+      "id": "V4",
+      "section": "Construction",
+      "declaration": "Green007.Obligations.valueRule",
+      "line": 108,
+      "wording": "For every natural x, ulam x is true iff x is 1, x is 2, or x > 2 and exactly one pair of positive table members a < b has sum x.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.valueRule": "Green007.Obligations.valueRule"
+      }
+    },
+    {
+      "id": "E1",
+      "section": "Nonvacuity",
+      "declaration": "Green007.Obligations.greedyExists",
+      "line": 111,
+      "wording": "Some function u from naturals to naturals satisfies the one-based Greedy predicate, including strict increase and all least-next conditions from index 2 onward.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.greedyExists": "Green007.Obligations.greedyExists"
+      }
+    },
+    {
+      "id": "E2",
+      "section": "Nonvacuity",
+      "declaration": "Green007.Obligations.unbounded",
+      "line": 114,
+      "wording": "For each natural B there exists a natural x > B with ulam x true.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.unbounded": "Green007.Obligations.unbounded"
+      }
+    },
+    {
+      "id": "C1",
+      "section": "Correspondence",
+      "declaration": "Green007.Obligations.greedyToValues",
+      "line": 117,
+      "wording": "Every Greedy u has exactly the true entries of ulam as its range on positive indices.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.greedyToValues": "Green007.Obligations.greedyToValues"
+      }
+    },
+    {
+      "id": "C2",
+      "section": "Correspondence",
+      "declaration": "Green007.Obligations.valuesToGreedy",
+      "line": 120,
+      "wording": "Every u strictly increasing on positive indices whose positive-index range equals the true entries of ulam satisfies Greedy.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.valuesToGreedy": "Green007.Obligations.valuesToGreedy"
+      }
+    },
+    {
+      "id": "C3",
+      "section": "Correspondence",
+      "declaration": "Green007.Obligations.countCorrespondence",
+      "line": 123,
+      "wording": "For every Greedy u, every natural N and every positive index i, i ≤ A(N) iff u(i) ≤ N.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.countCorrespondence": "Green007.Obligations.countCorrespondence"
+      }
+    },
+    {
+      "id": "G1",
+      "section": "Density gap",
+      "declaration": "Green007.Obligations.naturalImpliesLower",
+      "line": 126,
+      "wording": "For every Boolean set of naturals counted on [1,N], a strictly positive cut limit implies the eventual reciprocal lower bound.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.naturalImpliesLower": "Green007.Obligations.naturalImpliesLower"
+      }
+    },
+    {
+      "id": "G2",
+      "section": "Density gap",
+      "declaration": "Green007.Obligations.lowerWithoutLimit",
+      "line": 130,
+      "wording": "Some Boolean set of naturals counted on [1,N] satisfies that reciprocal bound but has no cut limit at all. The set need not be the Ulam set.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.lowerWithoutLimit": "Green007.Obligations.lowerWithoutLimit"
+      }
+    },
+    {
+      "id": "G3",
+      "section": "Density gap",
+      "declaration": "Green007.Obligations.naturalCriterion",
+      "line": 140,
+      "wording": "For each Boolean set s of naturals with C(N) its count on [1,N], a strictly positive cut limit is equivalent to the reciprocal lower bound together with the following condition. For each positive natural k some positive threshold works for all ordered M,N at or above it with k·C(M)·N < k·C(N)·M + M·N.",
+      "status": "unproved obligation",
+      "candidateTheorems": {
+        "Green007.Proofs.naturalCriterion": "Green007.Obligations.naturalCriterion"
+      }
+    }
+  ]
+}

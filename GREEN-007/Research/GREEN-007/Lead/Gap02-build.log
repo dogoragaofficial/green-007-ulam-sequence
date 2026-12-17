@@ -1,0 +1,86 @@
+run-mp84we_y f0f089c85a7e9ede4f67f94184c5f9e3177e23182dfc7005886f83e4a3a2a942 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+run-l34c4pmf 9fee3598ff8d185e954e3239f3be175be75ac0ca5f986d42ebc4754dc3e23ea5 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+Both reports and approved target hashes agree. No verified claim about finite data or fulfillment of either premise.
+Recorded 691 files in C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\output\pdf\GREEN-007-study02\stage\SHA256SUMS.json
+ZIP entries 692
+File integrity check passed for 691 files.
+run-mp84we_y f0f089c85a7e9ede4f67f94184c5f9e3177e23182dfc7005886f83e4a3a2a942 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+run-l34c4pmf 9fee3598ff8d185e954e3239f3be175be75ac0ca5f986d42ebc4754dc3e23ea5 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+Both reports and approved target hashes agree. No verified claim about finite data or fulfillment of either premise.
+Paper.pdf written, 114649 bytes. Check layout and content before release.
+WARN pillow==12.3.0 needs to be downloaded from a registry
+WARN pillow needs to be downloaded from a registry
+WARN charset-normalizer==3.5.1 needs to be downloaded from a registry
+WARN pillow==12.2.0 needs to be downloaded from a registry
+WARN pillow needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.5.0 needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.4.9 needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.4.7 needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.4.6 needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.4.5 needs to be downloaded from a registry
+WARN charset-normalizer needs to be downloaded from a registry
+WARN charset-normalizer==3.4.3 needs to be downloaded from a registry
+WARN charset-normalizer==3.4.2 needs to be downloaded from a registry
+WARN charset-normalizer==3.4.1 needs to be downloaded from a registry
+File integrity check passed for 691 files.
+GREEN-007-gap-evidence.zip ea6cd2844f201c14c557a4ded97643160448273c1ab4128109288e7f0f03caf4 28357139
+SHA256SUMS.json a65699a474c1c184b4ef1f1a4b5edd23e37629b5363a8c8abda92f87aa0a2be4 84002
+Paper.pdf c0c89dd1e297905d73bd9ebe5b5ad5e13540c3fac74d0d3c637bffea2b1c032b 114649
+Paper.typ 72aeb1a5b9297ec12ff742f2c526fa986aa4629fbedddb644856322e50c6dc0d 8092
+References.bib 647c72477f5517a2e0a370191124c600f51efeafb5e2f2c4407542ba63b1c4a1 1669
+Observed-gaps.pdf 421d6e3307dc62b146549dd04e08ee9ac81bc895786506cf933cf72a9d7ac3f0 3409
+run01/terms.tsv 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec
+E02/run/terms.tsv 72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.
+Matching pilot.json
+Matching results.json
+Independent data recount passed on extracted copy, both PDFs rebuilt identically.

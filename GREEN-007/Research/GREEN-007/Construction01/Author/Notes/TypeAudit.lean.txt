@@ -1,0 +1,18 @@
+import Solution
+
+/- Inferred types and explicit ascriptions against the four fixed local obligations. -/
+#check Green007.Proofs.tableSize
+#check (Green007.Proofs.tableSize : Green007.Obligations.tableSize)
+#print axioms Green007.Proofs.tableSize
+
+#check Green007.Proofs.prefixStable
+#check (Green007.Proofs.prefixStable : Green007.Obligations.prefixStable)
+#print axioms Green007.Proofs.prefixStable
+
+#check Green007.Proofs.oneRepresentation
+#check (Green007.Proofs.oneRepresentation : Green007.Obligations.oneRepresentation)
+#print axioms Green007.Proofs.oneRepresentation
+
+#check Green007.Proofs.valueRule
+#check (Green007.Proofs.valueRule : Green007.Obligations.valueRule)
+#print axioms Green007.Proofs.valueRule

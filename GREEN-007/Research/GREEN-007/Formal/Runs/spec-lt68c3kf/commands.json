@@ -1,0 +1,70 @@
+[
+  {
+    "argv": [
+      "lean",
+      "--version"
+    ],
+    "cwd": "clean-yu17zk95",
+    "endUTC": "2026-12-17T10:17:57+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:17:56+00:00",
+    "stderr": "lean.err",
+    "stdout": "lean.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "--version"
+    ],
+    "cwd": "clean-yu17zk95",
+    "endUTC": "2026-12-17T10:17:57+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:17:57+00:00",
+    "stderr": "lake.err",
+    "stdout": "lake.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "build",
+      "Green007"
+    ],
+    "cwd": "clean-yu17zk95",
+    "endUTC": "2026-12-17T10:17:59+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:17:57+00:00",
+    "stderr": "build.err",
+    "stdout": "build.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "env",
+      "lean",
+      "-DwarningAsError=true",
+      "Audit.lean"
+    ],
+    "cwd": "clean-yu17zk95",
+    "endUTC": "2026-12-17T10:17:59+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:17:59+00:00",
+    "stderr": "audit.err",
+    "stdout": "audit.out"
+  },
+  {
+    "argv": [
+      "lake",
+      "env",
+      "leanchecker",
+      "-v",
+      "--fresh",
+      "Green007"
+    ],
+    "cwd": "clean-yu17zk95",
+    "endUTC": "2026-12-17T10:19:23+00:00",
+    "exitCode": 0,
+    "startUTC": "2026-12-17T10:17:59+00:00",
+    "stderr": "replay.err",
+    "stdout": "replay.out"
+  }
+]

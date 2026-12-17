@@ -1,0 +1,14 @@
+{
+  "Construction.lean": "4f3b6739b6c47406b73f70fdcc8c973af5094e5561d610f32647daea64a42de0",
+  "Green007.lean": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+  "Inputs/Inventory.json": "10e52808267754ccb71e3eaad3d349508a0c6bf199f19b80a2399ceefa582fe8",
+  "Inputs/basis.json": "a9a4b4cb044f0482f418ee0c3f24d693f6fca320376899d41b149463c6955d57",
+  "Inputs/construction-claims.json": "ff16c2ca225153fd3fffa9d472f0676882703e343f22b0f007cc368a85f70217",
+  "Notes/TypeAudit.lean.txt": "0d381ab14caebd822442fb530d7cd569e37475f92e9bc23e30dd39ca9eb4a08b",
+  "Solution.lean": "bac2016d95bab1e3081b5d0da0d80bdf1ac5fa54e3a874c74d27ae7fa10767b3",
+  "TargetMap.json": "2b13a9fba6336d7612da6991997b6ec5484b2529bbec9ad9d470b39adce4aa94",
+  "claims.json": "ee54f60201975fc7683b0685ddec57373b2e00bfef8eff8ba74ae3699bbd96df",
+  "lake-manifest.json": "c9d9888b43c9bb44af590338f859f66645d0c03c76d3958d4be7f202387494a3",
+  "lakefile.toml": "7ccf7b9bb18f055f13ea569712a2f78255b2f42366d6408082eba004e757d2be",
+  "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+}

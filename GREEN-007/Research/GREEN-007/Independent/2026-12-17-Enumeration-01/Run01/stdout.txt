@@ -1,0 +1,38 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Challenge.lean:9:8: warning: declaration uses `sorry`
+Challenge.lean:12:8: warning: declaration uses `sorry`
+Challenge.lean:15:8: warning: declaration uses `sorry`
+Green007.Proofs.unbounded : Green007.Obligations.unbounded
+'Green007.Proofs.unbounded' depends on axioms: [sorryAx]
+def Green007.Obligations.unbounded : Prop :=
+∀ (B : Nat), ∃ x, B < x ∧ Green007.ulam x = true
+'Green007.Obligations.unbounded' does not depend on any axioms
+Green007.Proofs.valuesToGreedy : Green007.Obligations.valuesToGreedy
+'Green007.Proofs.valuesToGreedy' depends on axioms: [sorryAx]
+def Green007.Obligations.valuesToGreedy : Prop :=
+∀ (u : Nat → Nat), Green007.Increasing u → Green007.Enumerates u → Green007.Greedy u
+'Green007.Obligations.valuesToGreedy' does not depend on any axioms
+Green007.Proofs.greedyExists : Green007.Obligations.greedyExists
+'Green007.Proofs.greedyExists' depends on axioms: [sorryAx]
+def Green007.Obligations.greedyExists : Prop :=
+∃ u, Green007.Greedy u
+'Green007.Obligations.greedyExists' does not depend on any axioms
+def Green007.ulam : Nat → Bool :=
+fun x => Green007.bitAt (Green007.table x) x
+def Green007.Increasing : (Nat → Nat) → Prop :=
+fun u => ∀ (i j : Nat), 1 ≤ i → i < j → u i < u j
+def Green007.Enumerates : (Nat → Nat) → Prop :=
+fun u => ∀ (x : Nat), Green007.ulam x = true ↔ ∃ i, 1 ≤ i ∧ u i = x
+def Green007.IndexPair : (Nat → Nat) → Nat → Nat → Nat → Nat → Prop :=
+fun u n x i j => 1 ≤ i ∧ i < j ∧ j ≤ n ∧ u i + u j = x
+def Green007.UniqueIndexSum : (Nat → Nat) → Nat → Nat → Prop :=
+fun u n x => ∃ i j, Green007.IndexPair u n x i j ∧ ∀ (k l : Nat), Green007.IndexPair u n x k l → k = i ∧ l = j
+def Green007.Greedy : (Nat → Nat) → Prop :=
+fun u =>
+  u 1 = 1 ∧
+    u 2 = 2 ∧
+      Green007.Increasing u ∧
+        ∀ (n : Nat),
+          2 ≤ n →
+            Green007.UniqueIndexSum u n (u (n + 1)) ∧
+              ∀ (x : Nat), u n < x → x < u (n + 1) → ¬Green007.UniqueIndexSum u n x

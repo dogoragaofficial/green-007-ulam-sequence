@@ -1,0 +1,144 @@
++ date -Iseconds
+2026-12-17T11:38:53+01:00
++ sha256sum -c Protocol.sha256
+Protocol.md: OK
++ sha256sum analyse.sh selftest.py reselect.cpp score.py audit.py provenance.json whole.log run/terms.tsv
+2b456b640d23b32ac50a5769155ec11501541797cc71e74495712e7296d849dc  analyse.sh
+3f74eff303b52d1460d5f8aead0a5f61e2320567b9ffcdcf179c8ea2310052b8  selftest.py
+028a34898e256ba8bfd76c01f59caa69f7a72b3dbbd86776ee254f7b43f07861  reselect.cpp
+9d9d7d51c3bb7652e30d4d91cd8ac568c69a21e66c0ce2a1adf3123f5d9e11a4  score.py
+a1fde539a74afdcd5bac18019652c534159edc892f4adb9aa20aef3a6299bcec  audit.py
+1386e2b06c4039bfc79592278df29c839dc06c67a06e309ac36109a0f5c1dcfd  provenance.json
+0a56b1b21f06d72974ddcf0c691fd8091101cf43902dac7517f233e75fd73c39  whole.log
+72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959  run/terms.tsv
++ python3 -B selftest.py
+PASS inclusive boundary, uncertain interval rejection, absolute intervals, constants, empty set, earliest failure and tie, E01 fixture
++ g++ -std=c++20 -O2 -Wall -Wextra -Wpedantic reselect.cpp -o run/reselect
++ nice -n 10 run/reselect run/terms.tsv
++ cat run/recount.log
+direct recount passed, old 1241890 new 1240581 total 2482471 qualifying 16 exact quarter ties 0 last 33554391
++ python3 -B score.py run
+{
+  "status": "Exploratory / unverified",
+  "lower": 16777216,
+  "stop": 33554432,
+  "old_count": 1241890,
+  "new_count": 1240581,
+  "total_count": 2482471,
+  "first_new": 16777216,
+  "last": 33554391,
+  "qualifying": 16,
+  "pi_scaled_lower": 3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825,
+  "pi_scaled_upper": 3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034826,
+  "pi_scale": 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "distance_denominator": 116625535493175000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "threshold_numerator": 3498766064795250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "A_radians": "25714474995/10000000000",
+  "B_turns": "15910000360709/38875178497725",
+  "A": {
+    "triples": 16,
+    "passes": 14,
+    "failures": 2,
+    "first_failure": {
+      "i": 1920823,
+      "x": 25966501,
+      "a": 9291907,
+      "b": 16674594,
+      "role": "x",
+      "t": 25966501,
+      "deviation_rad": "0.032012688281895285194621",
+      "margin_to_cutoff_rad": "0.002012688281895285194621"
+    },
+    "worst": {
+      "i": 2401733,
+      "x": 32465964,
+      "a": 14059895,
+      "b": 18406069,
+      "role": "x",
+      "t": 32465964,
+      "deviation_rad": "0.038584736757146622481757",
+      "margin_to_cutoff_rad": "0.008584736757146622481757"
+    },
+    "nearest_component": {
+      "i": 1832284,
+      "x": 24766641,
+      "a": 6360572,
+      "b": 18406069,
+      "role": "x",
+      "t": 24766641,
+      "deviation_rad": "0.029909075760148878037200",
+      "margin_to_cutoff_rad": "0.000090924239851121962800"
+    },
+    "nearest_triple": {
+      "i": 1832284,
+      "x": 24766641,
+      "a": 6360572,
+      "b": 18406069,
+      "role": "x",
+      "t": 24766641,
+      "deviation_rad": "0.029909075760148878037200",
+      "margin_to_cutoff_rad": "0.000090924239851121962800"
+    },
+    "max_interval_width_units": 3099200993418143800350
+  },
+  "B": {
+    "triples": 16,
+    "passes": 16,
+    "failures": 0,
+    "first_failure": null,
+    "worst": {
+      "i": 1644770,
+      "x": 22226309,
+      "a": 11021380,
+      "b": 11204929,
+      "role": "a",
+      "t": 11021380,
+      "deviation_rad": "0.010287288474429636537263",
+      "margin_to_cutoff_rad": "0.019712711525570363462737"
+    },
+    "nearest_component": {
+      "i": 1644770,
+      "x": 22226309,
+      "a": 11021380,
+      "b": 11204929,
+      "role": "a",
+      "t": 11021380,
+      "deviation_rad": "0.010287288474429636537263",
+      "margin_to_cutoff_rad": "0.019712711525570363462737"
+    },
+    "nearest_triple": {
+      "i": 1644770,
+      "x": 22226309,
+      "a": 11021380,
+      "b": 11204929,
+      "role": "a",
+      "t": 11021380,
+      "deviation_rad": "0.010287288474429636537263",
+      "margin_to_cutoff_rad": "0.019712711525570363462737"
+    },
+    "max_interval_width_units": 381895636830
+  }
+}
++ python3 -B audit.py run
++ cat run/audit.log
+Comparison using 130-digit Decimal, AGM pi and reduced phase modulo one turn.
+A components 48 triples 16 pass 14 fail 2
+A decimal radians 2.5714474995
+A worst {'i': 2401733, 'x': 32465964, 'a': 14059895, 'b': 18406069, 'role': 'x', 't': 32465964, 'deviation_rad': '0.038584736757146622481757', 'margin_to_cutoff_rad': '0.008584736757146622481757'} first fail {'i': 1920823, 'x': 25966501, 'a': 9291907, 'b': 16674594, 'role': 'x', 't': 25966501, 'deviation_rad': '0.032012688281895285194621', 'margin_to_cutoff_rad': '0.002012688281895285194621'}
+A closest to cutoff {'i': 1832284, 'x': 24766641, 'a': 6360572, 'b': 18406069, 'role': 'x', 't': 24766641, 'deviation_rad': '0.029909075760148878037200', 'margin_to_cutoff_rad': '0.000090924239851121962800'}
+A binary64 diagnostic only, changed decisions 0 max absolute deviation error 7.5093240E-9
+B components 48 triples 16 pass 16 fail 0
+B decimal radians 2.571447498549202876959708558155697806601468196728350999
+B worst {'i': 1644770, 'x': 22226309, 'a': 11021380, 'b': 11204929, 'role': 'a', 't': 11021380, 'deviation_rad': '0.010287288474429636537263', 'margin_to_cutoff_rad': '0.019712711525570363462737'} first fail None
+B closest to cutoff {'i': 1644770, 'x': 22226309, 'a': 11021380, 'b': 11204929, 'role': 'a', 't': 11021380, 'deviation_rad': '0.010287288474429636537263', 'margin_to_cutoff_rad': '0.019712711525570363462737'}
+B binary64 diagnostic only, changed decisions 0 max absolute deviation error 8.5681041E-9
+AUDIT PASS: selection, counts, all high-precision distances within enclosures, nearest margins, first failures and maxima
++ sha256sum run/selection.tsv run/summary.json run/components.tsv run/triples.tsv
+0ef5e2cbde2e637daf64012963d69d0d5ceaf90bbf749ad53e67ba51a98dfea7  run/selection.tsv
+45fc64b370a0d87d4dab94277a471bd37dd661f8a9c38780731f55304bbd9ecf  run/summary.json
+1fdaf294df708580b5681f12a450ce9547e82d84d6bdcf9eff6407ec9c407f90  run/components.tsv
+e447952bd7920c2853d96779e22e1bd718ec489b07968c8509e677ba564baad4  run/triples.tsv
++ date -Iseconds
+2026-12-17T11:38:57+01:00
++ echo 'ANALYSIS PASS'
+ANALYSIS PASS

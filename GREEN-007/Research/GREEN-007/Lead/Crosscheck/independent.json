@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-17T11:17:11.864130+01:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "cutoffs": [
+    100000,
+    200000
+  ],
+  "train_size": 7584,
+  "held_size": 7391,
+  "tests": [
+    {
+      "K": 100,
+      "low": "3/10",
+      "train": 1578,
+      "terms": 2382,
+      "intervals": [],
+      "control": [],
+      "validation": 1531,
+      "combined": [],
+      "sweep_iterations": [
+        209,
+        157,
+        209
+      ],
+      "midpoints": []
+    },
+    {
+      "K": 100,
+      "low": "33/100",
+      "train": 1578,
+      "terms": 2382,
+      "intervals": [],
+      "control": [],
+      "validation": 1531,
+      "combined": [],
+      "sweep_iterations": [
+        185,
+        144,
+        185
+      ],
+      "midpoints": []
+    },
+    {
+      "K": 1000,
+      "low": "3/10",
+      "train": 136,
+      "terms": 249,
+      "intervals": [],
+      "control": [
+        [
+          "10563/25810",
+          "4727/11550"
+        ]
+      ],
+      "validation": 119,
+      "combined": [],
+      "sweep_iterations": [
+        1630,
+        1404,
+        1630
+      ],
+      "midpoints": []
+    },
+    {
+      "K": 1000,
+      "low": "33/100",
+      "train": 136,
+      "terms": 249,
+      "intervals": [],
+      "control": [],
+      "validation": 119,
+      "combined": [],
+      "sweep_iterations": [
+        1440,
+        1282,
+        1440
+      ],
+      "midpoints": []
+    },
+    {
+      "K": 5000,
+      "low": "3/10",
+      "train": 31,
+      "terms": 70,
+      "intervals": [
+        [
+          "133631/326520",
+          "376817/920730"
+        ]
+      ],
+      "control": [
+        [
+          "3/50180",
+          "7/59440"
+        ],
+        [
+          "1/3860",
+          "17/59440"
+        ],
+        [
+          "23843/58260",
+          "23717/57950"
+        ]
+      ],
+      "validation": 23,
+      "combined": [
+        [
+          "724813/1771040",
+          "582277/1422760"
+        ]
+      ],
+      "sweep_iterations": [
+        9295,
+        6935,
+        9302
+      ],
+      "midpoints": [
+        {
+          "mid": "8202545249/20042450640",
+          "failed_terms": [],
+          "failed_triples": [],
+          "extremes": [
+            [
+              "275767163/835102110",
+              139128
+            ],
+            [
+              "3388607861/5010612660",
+              142276
+            ]
+          ],
+          "binding": [
+            [
+              92073,
+              "upper"
+            ],
+            [
+              97956,
+              "lower"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "K": 5000,
+      "low": "33/100",
+      "train": 31,
+      "terms": 70,
+      "intervals": [],
+      "control": [
+        [
+          "33/501800",
+          "67/594400"
+        ],
+        [
+          "133/501800",
+          "167/594400"
+        ],
+        [
+          "238433/582600",
+          "205367/501800"
+        ]
+      ],
+      "validation": 23,
+      "combined": [],
+      "sweep_iterations": [
+        8362,
+        6414,
+        8362
+      ],
+      "midpoints": []
+    }
+  ]
+}

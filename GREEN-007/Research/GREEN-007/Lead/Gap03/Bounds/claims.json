@@ -1,0 +1,6 @@
+{
+  "Green007.Gaps.Forcing.restrictCover": "F10. ∀ (P : Nat → Prop) (i j : Nat), i ≤ j → Covered P j → Covered P i. The same predicate works at the smaller cutoff.",
+  "Green007.Gaps.Forcing.twoThreshold": "F11. ∀ h : Nat, (∀ P : Nat → Prop, Covered P h → Two P h) ↔ 57 ≤ h. Exact threshold for a guarantee about all covered predicates.",
+  "Green007.Gaps.Forcing.fourThreshold": "F12. ∀ h : Nat, (∀ P : Nat → Prop, Covered P h → Four P h) ↔ 77 ≤ h. Exact threshold for four in the same abstract class.",
+  "Green007.Gaps.Forcing.fourOnly": "F13. ∀ h : Nat, h ≤ 128 → Covered (fun v => v = 1 ∨ v = 2 ∨ v = 6 ∨ v = 36) h. Explicit four-element predicate remains covered. No realizability claim for actual gaps."
+}

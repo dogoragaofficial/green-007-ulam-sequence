@@ -1,0 +1,10 @@
+exploratory auxiliary examples 3.13.14
+admissible rational band triples through denominator 120 105710
+hole k,a,b,z,predecessor,g,X 1 131546 263597 395143 395013 130 262144
+hole k,a,b,z,predecessor,g,X 2 790308 1580840 2371148 2370373 775 2097152
+hole k,a,b,z,predecessor,g,X 3 4742858 9485918 14228776 14224145 4631 8388608
+middle j,t,count,X 6 4 2 64
+middle j,t,count,X 8 8 4 256
+middle j,t,count,X 10 16 8 1024
+middle j,t,count,X 12 32 16 4096
+middle j,t,count,X 14 64 32 16384

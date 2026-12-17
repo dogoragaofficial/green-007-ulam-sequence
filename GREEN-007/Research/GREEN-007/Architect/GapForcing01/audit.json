@@ -1,0 +1,487 @@
+{
+  "status": "Exploratory only, not a certificate",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hash": {
+    "..\\..\\Lead\\Gap02\\Extend\\run01\\terms.tsv": "f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2",
+    "..\\..\\Lead\\Gap02\\results.json": "71b94b73c1c1ced8a94e326495fd3b95e1ac67f413ca5ec93db0507f953d4f7e",
+    "scan.tsv": "0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa",
+    "scan.cpp": "b5df69dcff0f3313405796a8b112976dcf272ec9bcb2d548af881fc8e3d219c7",
+    "scan.sh": "b504f2d4914641e5734d2adfb9514f023dcedea4bdbda71f70ca320c2a7d987f",
+    "audit.py": "954682ed4a3adc4bdd6f711f35261b0baa75d50a59ccdf9c0f2a29061af2e9fa"
+  },
+  "small_rows_checked": 360,
+  "counts": {
+    "all": {
+      "events": 7591,
+      "events_a339": 2340,
+      "rows": 227730,
+      "alternatives": 34268631163,
+      "row_r1": 3299,
+      "rows_no_double_right_hole": 109,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 23359,
+      "accepted_right_b": 37797,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 61156,
+      "mixed_two_hole_pairs": 68537132845,
+      "failed_orientations": 129481,
+      "edges_without_two_hole_orientation": 559,
+      "both_left_survive": 0,
+      "common_exception": 559,
+      "common_special_gaps": 73
+    },
+    "15": {
+      "events": 4,
+      "events_a339": 0,
+      "rows": 120,
+      "alternatives": 27670,
+      "row_r1": 1,
+      "rows_no_double_right_hole": 0,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 10,
+      "accepted_right_b": 28,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 38,
+      "mixed_two_hole_pairs": 55263,
+      "failed_orientations": 77,
+      "edges_without_two_hole_orientation": 9,
+      "both_left_survive": 0,
+      "common_exception": 9,
+      "common_special_gaps": 1
+    },
+    "16": {
+      "events": 8,
+      "events_a339": 4,
+      "rows": 240,
+      "alternatives": 123267,
+      "row_r1": 5,
+      "rows_no_double_right_hole": 0,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 16,
+      "accepted_right_b": 46,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 62,
+      "mixed_two_hole_pairs": 246397,
+      "failed_orientations": 137,
+      "edges_without_two_hole_orientation": 0,
+      "both_left_survive": 0,
+      "common_exception": 0,
+      "common_special_gaps": 0
+    },
+    "a339": {
+      "events": 2340,
+      "events_a339": 2340,
+      "rows": 70200,
+      "alternatives": 10487967774,
+      "row_r1": 1504,
+      "rows_no_double_right_hole": 11,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 5000,
+      "accepted_right_b": 14180,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 19180,
+      "mixed_two_hole_pairs": 20975895284,
+      "failed_orientations": 40264,
+      "edges_without_two_hole_orientation": 33,
+      "both_left_survive": 0,
+      "common_exception": 33,
+      "common_special_gaps": 9
+    },
+    "17": {
+      "events": 12,
+      "events_a339": 4,
+      "rows": 360,
+      "alternatives": 358717,
+      "row_r1": 9,
+      "rows_no_double_right_hole": 1,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 32,
+      "accepted_right_b": 54,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 86,
+      "mixed_two_hole_pairs": 717235,
+      "failed_orientations": 199,
+      "edges_without_two_hole_orientation": 0,
+      "both_left_survive": 0,
+      "common_exception": 0,
+      "common_special_gaps": 0
+    },
+    "18": {
+      "events": 32,
+      "events_a339": 16,
+      "rows": 960,
+      "alternatives": 1641608,
+      "row_r1": 17,
+      "rows_no_double_right_hole": 1,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 92,
+      "accepted_right_b": 173,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 265,
+      "mixed_two_hole_pairs": 3282663,
+      "failed_orientations": 553,
+      "edges_without_two_hole_orientation": 0,
+      "both_left_survive": 0,
+      "common_exception": 0,
+      "common_special_gaps": 0
+    },
+    "19": {
+      "events": 50,
+      "events_a339": 18,
+      "rows": 1500,
+      "alternatives": 5441844,
+      "row_r1": 24,
+      "rows_no_double_right_hole": 1,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 167,
+      "accepted_right_b": 271,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 438,
+      "mixed_two_hole_pairs": 10882800,
+      "failed_orientations": 888,
+      "edges_without_two_hole_orientation": 0,
+      "both_left_survive": 0,
+      "common_exception": 0,
+      "common_special_gaps": 0
+    },
+    "20": {
+      "events": 127,
+      "events_a339": 42,
+      "rows": 3810,
+      "alternatives": 27320007,
+      "row_r1": 59,
+      "rows_no_double_right_hole": 0,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 373,
+      "accepted_right_b": 652,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 1025,
+      "mixed_two_hole_pairs": 54637849,
+      "failed_orientations": 2165,
+      "edges_without_two_hole_orientation": 13,
+      "both_left_survive": 0,
+      "common_exception": 13,
+      "common_special_gaps": 2
+    },
+    "21": {
+      "events": 224,
+      "events_a339": 79,
+      "rows": 6720,
+      "alternatives": 96420162,
+      "row_r1": 106,
+      "rows_no_double_right_hole": 3,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 693,
+      "accepted_right_b": 1105,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 1798,
+      "mixed_two_hole_pairs": 192836510,
+      "failed_orientations": 3814,
+      "edges_without_two_hole_orientation": 4,
+      "both_left_survive": 0,
+      "common_exception": 4,
+      "common_special_gaps": 1
+    },
+    "22": {
+      "events": 478,
+      "events_a339": 145,
+      "rows": 14340,
+      "alternatives": 406376427,
+      "row_r1": 168,
+      "rows_no_double_right_hole": 7,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 1527,
+      "accepted_right_b": 2341,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 3868,
+      "mixed_two_hole_pairs": 812744682,
+      "failed_orientations": 8172,
+      "edges_without_two_hole_orientation": 27,
+      "both_left_survive": 0,
+      "common_exception": 27,
+      "common_special_gaps": 3
+    },
+    "23": {
+      "events": 984,
+      "events_a339": 307,
+      "rows": 29520,
+      "alternatives": 1676407377,
+      "row_r1": 395,
+      "rows_no_double_right_hole": 15,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 3114,
+      "accepted_right_b": 4917,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 8031,
+      "mixed_two_hole_pairs": 3352797852,
+      "failed_orientations": 16902,
+      "edges_without_two_hole_orientation": 103,
+      "both_left_survive": 0,
+      "common_exception": 103,
+      "common_special_gaps": 14
+    },
+    "24": {
+      "events": 1932,
+      "events_a339": 573,
+      "rows": 57960,
+      "alternatives": 6504199947,
+      "row_r1": 846,
+      "rows_no_double_right_hole": 23,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 5937,
+      "accepted_right_b": 9656,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 15593,
+      "mixed_two_hole_pairs": 13008366912,
+      "failed_orientations": 32982,
+      "edges_without_two_hole_orientation": 147,
+      "both_left_survive": 0,
+      "common_exception": 147,
+      "common_special_gaps": 19
+    },
+    "25": {
+      "events": 3740,
+      "events_a339": 1152,
+      "rows": 112200,
+      "alternatives": 25550314137,
+      "row_r1": 1669,
+      "rows_no_double_right_hole": 58,
+      "rows_no_two_hole_orientation": 0,
+      "accepted_right_a": 11398,
+      "accepted_right_b": 18554,
+      "accepted_right_diagonal": 0,
+      "alternatives_both_right_survive": 0,
+      "alternatives_single_right_survive": 29952,
+      "mixed_two_hole_pairs": 51100564682,
+      "failed_orientations": 63592,
+      "edges_without_two_hole_orientation": 256,
+      "both_left_survive": 0,
+      "common_exception": 256,
+      "common_special_gaps": 33
+    },
+    "12": {},
+    "13": {},
+    "14": {}
+  },
+  "examples": {
+    "no_two_hole_orientation": [
+      37699,
+      37562,
+      206,
+      37493,
+      3,
+      72,
+      37493,
+      [
+        69,
+        37493
+      ],
+      [
+        206,
+        37493
+      ]
+    ],
+    "no_double_right_hole_row": [
+      217482,
+      217353,
+      339,
+      217143,
+      2,
+      339,
+      217016,
+      1
+    ]
+  },
+  "first_witness": {
+    "hole": {
+      "keys": 189643,
+      "most_common": [
+        [
+          168,
+          14267
+        ],
+        [
+          154,
+          12510
+        ],
+        [
+          146,
+          11998
+        ],
+        [
+          132,
+          10809
+        ],
+        [
+          176,
+          10319
+        ]
+      ]
+    },
+    "source_shift": {
+      "keys": 230803,
+      "most_common": [
+        [
+          [
+            3,
+            143
+          ],
+          1322
+        ],
+        [
+          [
+            4,
+            142
+          ],
+          1322
+        ],
+        [
+          [
+            6,
+            140
+          ],
+          1322
+        ],
+        [
+          [
+            8,
+            138
+          ],
+          1322
+        ],
+        [
+          [
+            13,
+            133
+          ],
+          1322
+        ]
+      ]
+    },
+    "summand": {
+      "keys": 80977,
+      "most_common": [
+        [
+          99,
+          16386
+        ],
+        [
+          145,
+          12867
+        ],
+        [
+          106,
+          11935
+        ],
+        [
+          138,
+          10417
+        ],
+        [
+          69,
+          8970
+        ]
+      ]
+    },
+    "hole_339": {
+      "keys": 59544,
+      "most_common": [
+        [
+          168,
+          11040
+        ],
+        [
+          146,
+          8754
+        ],
+        [
+          188,
+          6766
+        ],
+        [
+          190,
+          5068
+        ],
+        [
+          210,
+          4983
+        ]
+      ]
+    }
+  },
+  "no_double_right_hole_by_v": {
+    "2": 11,
+    "69": 71,
+    "3": 6,
+    "47": 21
+  },
+  "single_alt_by_v": {
+    "69": 986,
+    "3": 1348,
+    "2": 81,
+    "47": 884
+  },
+  "small_boundary": {
+    "both_right": [
+      6,
+      4,
+      1,
+      2,
+      3,
+      1
+    ],
+    "both_left": [
+      6,
+      4,
+      1,
+      2,
+      3,
+      1
+    ],
+    "diagonal": [
+      6,
+      4,
+      1,
+      2,
+      3,
+      1
+    ],
+    "both_mixed_fail": [
+      6,
+      4,
+      1,
+      2,
+      3,
+      1
+    ],
+    "whole_row_mixed_fail": [
+      6,
+      4,
+      1,
+      [
+        2
+      ]
+    ],
+    "whole_row_right_fail": [
+      6,
+      4,
+      1,
+      [
+        2
+      ]
+    ]
+  }
+}

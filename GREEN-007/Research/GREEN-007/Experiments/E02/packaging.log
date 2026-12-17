@@ -1,0 +1,43 @@
+2026-12-17T11:40:19+01:00
+Report table, headline counts, margins, population and local links agree with the files.
+All 36 payload hashes checked.
+Archive entries checked 37 bytes 13412776
+SHA256 1117df89f4e8cd72fdd70a076f3df3871d9f0d6009e3431ea1021abef3a21f37 GREEN-007-E02.zip
+All 36 payload hashes checked.
+E01-SHA256SUMS: OK
+Findings.md: OK
+Log.md: OK
+Protocol.md: OK
+Protocol.sha256: OK
+README.md: OK
+References.bib: OK
+Sources.md: OK
+analyse.sh: OK
+audit.py: OK
+check_report.py: OK
+convolution.cpp: OK
+extend.sh: OK
+freeze.log: OK
+generate.cpp: OK
+initial-prefix.log: OK
+package.py: OK
+postflight.log: OK
+preflight.log: OK
+provenance.json: OK
+provenance.py: OK
+reselect.cpp: OK
+run/analysis.log: OK
+run/audit.log: OK
+run/components.tsv: OK
+run/extend.log: OK
+run/prefix.sha256: OK
+run/recount.log: OK
+run/selection.tsv: OK
+run/summary.json: OK
+run/terms.tsv: OK
+run/triples.tsv: OK
+score.py: OK
+selftest.py: OK
+smoke.log: OK
+whole.log: OK
+2026-12-17T11:40:23+01:00

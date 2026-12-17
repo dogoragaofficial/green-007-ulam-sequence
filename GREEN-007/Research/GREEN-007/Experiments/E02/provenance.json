@@ -1,0 +1,18 @@
+{
+  "source_hashes": {
+    "whole.log": "0a56b1b21f06d72974ddcf0c691fd8091101cf43902dac7517f233e75fd73c39",
+    "whole.py": "69b219a58ec65c503aaefac9c73b3c897dbe309b97254b19e000d555431ac718",
+    "extension.json": "fddb69908f215052c32c63d26a4b4e166fef00cb8f88efca5d272fc1ab62c36c",
+    "extend.py": "d73fa90c6de9e414f2bdbf62bc2fe653e86e202ca485d30d79e54e74aa5ea3ad",
+    "probe.py": "5f008198b52bbcff72b458be24409d248d4ba468a13731bbeb324049bd076947",
+    "Protocol.md": "dd502989c712d03effa9c3a4ae4a14d96b38718081759b092eebba1079c9d7de"
+  },
+  "discovery_sha256": "9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec",
+  "through": 16777215,
+  "endpoints_turns": [
+    "7612627/18601020",
+    "68426357/167195900"
+  ],
+  "midpoint_turns": "15910000360709/38875178497725",
+  "check": "Stored midpoint matches. No refit."
+}

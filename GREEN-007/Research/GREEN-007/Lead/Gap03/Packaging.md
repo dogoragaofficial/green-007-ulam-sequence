@@ -1,0 +1,7 @@
+# Packaging correction · 17 December 2026, 12:54 CET
+
+The first, unreleased ZIP with digest 1b0b4c8a0d65692264b971046107dca27ab4a960a01e9492841f48e159332537 passed the proof, final manuscript, input and data checks. Its 934-file manifest did not include Paper/Draft01. The independent archive reviewer detected this discrepancy against the revision record. An earlier PowerShell file selection created the draft directory without copying the inputs. The file-count check covered what was present and did not detect the missing historical copy.
+
+The Lead restored the saved original manuscript text, copied the four unchanged inputs explicitly by name, and rebuilt the historical PDF using the same offline package. It reproduced the original five-page count and 141,036 bytes. There was no preserved hash for the very first draft PDF, so the restored draft is identified as a reconstruction. Rebuilt SHA-256 8daac4546af50179a54da92bf28267f90bac447de11aa5970eb8c78c49a1a466. The revised package script now checks all six draft filenames, verifies the restored digest and performs a separate draft rebuild from the extraction as well as the final manuscript rebuild. Neither the final manuscript nor the formal proofs, citations, reviews or experimental inputs changed.
+
+The detached receipt and final independent archive review identify the corrected release. The initial local packaging attempt and its output log are retained separately. No scientific result depends on the earlier layout or the packaging code.

@@ -1,0 +1,29 @@
+import Green007
+
+/- GREEN-007 / Construction01. Author draft for V1–V4. -/
+namespace Green007.Proofs
+
+/-- V1. Each stage appends one bit to the table starting at index zero. -/
+theorem tableSize : Obligations.tableSize := by
+  intro N
+  induction N with
+  | zero => rfl
+  | succ n ih => rw [table, Array.size_push, ih]
+
+/-- V2. Go from the stage x to any later stage by preserving an old index. -/
+theorem prefixStable : Obligations.prefixStable := by
+  intro N x hx
+  induction hx with
+  | refl => rfl
+  | @step n hn ih =>
+    have hne : x ≠ (table n).size := by
+      rw [tableSize n]
+      exact Nat.ne_of_lt (Nat.lt_succ_of_le hn)
+    unfold bitAt at ih ⊢
+    rw [table, Array.getElem?_push, ite_eq_right hne]
+    exact ih
+
+end Green007.Proofs
+
+#print axioms Green007.Proofs.tableSize
+#print axioms Green007.Proofs.prefixStable

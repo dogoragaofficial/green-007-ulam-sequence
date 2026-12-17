@@ -1,0 +1,114 @@
+def Green007.bitAt : Array Bool → Nat → Bool :=
+fun t x => t[x]?.getD false
+'Green007.bitAt' does not depend on any axioms
+def Green007.repCount : (Nat → Bool) → Nat → Nat :=
+fun s x => (List.filter (fun a => decide (0 < a ∧ a < x - a) && s a && s (x - a)) (List.range x)).length
+'Green007.repCount' does not depend on any axioms
+def Green007.table : Nat → Array Bool :=
+fun x => Nat.brecOn x Green007.table._f
+'Green007.table' does not depend on any axioms
+def Green007.ulam : Nat → Bool :=
+fun x => Green007.bitAt (Green007.table x) x
+'Green007.ulam' does not depend on any axioms
+def Green007.countUpTo : (Nat → Bool) → Nat → Nat :=
+fun s N => (List.filter (fun i => s (i + 1)) (List.range N)).length
+'Green007.countUpTo' does not depend on any axioms
+def Green007.A : Nat → Nat :=
+Green007.countUpTo Green007.ulam
+'Green007.A' does not depend on any axioms
+def Green007.Increasing : (Nat → Nat) → Prop :=
+fun u => ∀ (i j : Nat), 1 ≤ i → i < j → u i < u j
+'Green007.Increasing' does not depend on any axioms
+def Green007.IndexPair : (Nat → Nat) → Nat → Nat → Nat → Nat → Prop :=
+fun u n x i j => 1 ≤ i ∧ i < j ∧ j ≤ n ∧ u i + u j = x
+'Green007.IndexPair' does not depend on any axioms
+def Green007.UniqueIndexSum : (Nat → Nat) → Nat → Nat → Prop :=
+fun u n x => ∃ i j, Green007.IndexPair u n x i j ∧ ∀ (k l : Nat), Green007.IndexPair u n x k l → k = i ∧ l = j
+'Green007.UniqueIndexSum' does not depend on any axioms
+def Green007.Greedy : (Nat → Nat) → Prop :=
+fun u =>
+  u 1 = 1 ∧
+    u 2 = 2 ∧
+      Green007.Increasing u ∧
+        ∀ (n : Nat),
+          2 ≤ n →
+            Green007.UniqueIndexSum u n (u (n + 1)) ∧
+              ∀ (x : Nat), u n < x → x < u (n + 1) → ¬Green007.UniqueIndexSum u n x
+'Green007.Greedy' does not depend on any axioms
+def Green007.Enumerates : (Nat → Nat) → Prop :=
+fun u => ∀ (x : Nat), Green007.ulam x = true ↔ ∃ i, 1 ≤ i ∧ u i = x
+'Green007.Enumerates' does not depend on any axioms
+def Green007.PositiveLower : (Nat → Nat) → Prop :=
+fun C => ∃ q N₀, 0 < q ∧ 0 < N₀ ∧ ∀ (N : Nat), N₀ ≤ N → N ≤ q * C N
+'Green007.PositiveLower' does not depend on any axioms
+def Green007.RealCut : (Rat → Prop) → Prop :=
+fun d => (∃ r, d r) ∧ (∃ r, ¬d r) ∧ (∀ (a b : Rat), a < b → d b → d a) ∧ ∀ (a : Rat), d a → ∃ b, a < b ∧ d b
+'Green007.RealCut' does not depend on any axioms
+def Green007.Above : (Rat → Prop) → Rat → Prop :=
+fun d b => ∃ r, ¬d r ∧ r < b
+'Green007.Above' does not depend on any axioms
+def Green007.ratio : (Nat → Nat) → Nat → Rat :=
+fun C N => ↑(C N) / ↑N
+'Green007.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.Converges : (Nat → Nat) → (Rat → Prop) → Prop :=
+fun C d =>
+  ∀ (a b : Rat),
+    d a → Green007.Above d b → ∃ N₀, 0 < N₀ ∧ ∀ (N : Nat), N₀ ≤ N → a < Green007.ratio C N ∧ Green007.ratio C N < b
+'Green007.Converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.PositiveNatural : (Nat → Nat) → Prop :=
+fun C => ∃ d, Green007.RealCut d ∧ d 0 ∧ Green007.Converges C d
+'Green007.PositiveNatural' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.positiveLowerDensity : Prop :=
+Green007.PositiveLower Green007.A
+'Green007.positiveLowerDensity' does not depend on any axioms
+def Green007.positiveNaturalDensity : Prop :=
+Green007.PositiveNatural Green007.A
+'Green007.positiveNaturalDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.ValuePair : (Nat → Bool) → Nat → Nat → Nat → Prop :=
+fun s x a b => 0 < a ∧ a < b ∧ s a = true ∧ s b = true ∧ a + b = x
+'Green007.ValuePair' does not depend on any axioms
+def Green007.UniqueValueSum : (Nat → Bool) → Nat → Prop :=
+fun s x => ∃ a b, Green007.ValuePair s x a b ∧ ∀ (c e : Nat), Green007.ValuePair s x c e → c = a ∧ e = b
+'Green007.UniqueValueSum' does not depend on any axioms
+def Green007.Obligations.tableSize : Prop :=
+∀ (N : Nat), (Green007.table N).size = N + 1
+'Green007.Obligations.tableSize' does not depend on any axioms
+def Green007.Obligations.prefixStable : Prop :=
+∀ (N x : Nat), x ≤ N → Green007.bitAt (Green007.table N) x = Green007.ulam x
+'Green007.Obligations.prefixStable' does not depend on any axioms
+def Green007.Obligations.oneRepresentation : Prop :=
+∀ (s : Nat → Bool) (x : Nat), Green007.repCount s x = 1 ↔ Green007.UniqueValueSum s x
+'Green007.Obligations.oneRepresentation' does not depend on any axioms
+def Green007.Obligations.valueRule : Prop :=
+∀ (x : Nat), Green007.ulam x = true ↔ x = 1 ∨ x = 2 ∨ 2 < x ∧ Green007.UniqueValueSum Green007.ulam x
+'Green007.Obligations.valueRule' does not depend on any axioms
+def Green007.Obligations.greedyExists : Prop :=
+∃ u, Green007.Greedy u
+'Green007.Obligations.greedyExists' does not depend on any axioms
+def Green007.Obligations.unbounded : Prop :=
+∀ (B : Nat), ∃ x, B < x ∧ Green007.ulam x = true
+'Green007.Obligations.unbounded' does not depend on any axioms
+def Green007.Obligations.greedyToValues : Prop :=
+∀ (u : Nat → Nat), Green007.Greedy u → Green007.Enumerates u
+'Green007.Obligations.greedyToValues' does not depend on any axioms
+def Green007.Obligations.valuesToGreedy : Prop :=
+∀ (u : Nat → Nat), Green007.Increasing u → Green007.Enumerates u → Green007.Greedy u
+'Green007.Obligations.valuesToGreedy' does not depend on any axioms
+def Green007.Obligations.countCorrespondence : Prop :=
+∀ (u : Nat → Nat), Green007.Greedy u → ∀ (N i : Nat), 1 ≤ i → (i ≤ Green007.A N ↔ u i ≤ N)
+'Green007.Obligations.countCorrespondence' does not depend on any axioms
+def Green007.Obligations.naturalImpliesLower : Prop :=
+∀ (s : Nat → Bool), Green007.PositiveNatural (Green007.countUpTo s) → Green007.PositiveLower (Green007.countUpTo s)
+'Green007.Obligations.naturalImpliesLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.Obligations.lowerWithoutLimit : Prop :=
+∃ s,
+  Green007.PositiveLower (Green007.countUpTo s) ∧ ¬∃ d, Green007.RealCut d ∧ Green007.Converges (Green007.countUpTo s) d
+'Green007.Obligations.lowerWithoutLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Green007.Obligations.RatioCauchy : (Nat → Nat) → Prop :=
+fun C => ∀ (k : Nat), 0 < k → ∃ N₀, 0 < N₀ ∧ ∀ (M N : Nat), N₀ ≤ M → N₀ ≤ N → k * C M * N < k * C N * M + M * N
+'Green007.Obligations.RatioCauchy' does not depend on any axioms
+def Green007.Obligations.naturalCriterion : Prop :=
+∀ (s : Nat → Bool),
+  Green007.PositiveNatural (Green007.countUpTo s) ↔
+    Green007.PositiveLower (Green007.countUpTo s) ∧ Green007.Obligations.RatioCauchy (Green007.countUpTo s)
+'Green007.Obligations.naturalCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]

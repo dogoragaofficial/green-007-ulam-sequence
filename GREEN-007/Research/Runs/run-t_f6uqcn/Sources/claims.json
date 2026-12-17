@@ -1,0 +1,6 @@
+{
+  "Green007.Proofs.greedyToValues": "Every Greedy u has exactly the true entries of ulam as its range on positive indices.",
+  "Green007.Proofs.countCorrespondence": "For every Greedy u, every natural N and every positive index i, i ≤ A(N) iff u(i) ≤ N.",
+  "Green007.Proofs.indexCard": "For every Greedy u and every natural N there exists a list without repetition whose entries are exactly the positive i with u i ≤ N and whose length is A N.",
+  "Green007.Proofs.valueCard": "For every Greedy u and every natural N there exists a list without repetition whose entries are exactly the positive x ≤ N attained at a positive index of u and whose length is A N."
+}

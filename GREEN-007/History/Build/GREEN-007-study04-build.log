@@ -1,0 +1,293 @@
+run-he7ii16a f4ef7a9b06c7c7177225d8fff86d01bac366f790c27592e8760068c967ef8097 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-qexmls6r 7e8a405c2897f128835642bd222189c48da36e8d003b0d4ec1bcf87da0d0ff7f 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-ng3nbc7c 51fd7679609dac58ca5d8b783525d1e975468069c398f788d7a4494ae7f23abb 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+run-6q65mvka 43968ea913cbb039a15ad3824eb94c62cf07e5785f9211e7eea5c18484979839 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the density or Fourier questions.
+Recorded 1253 files in C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\output\pdf\GREEN-007-study04\stage\SHA256SUMS.json
+ZIP entries 1254
+File integrity check passed for 1253 files.
+run-he7ii16a f4ef7a9b06c7c7177225d8fff86d01bac366f790c27592e8760068c967ef8097 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-qexmls6r 7e8a405c2897f128835642bd222189c48da36e8d003b0d4ec1bcf87da0d0ff7f 24 inputs, six checkers OK
+Green007.Gaps.Forcing.coverTwo propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.hitIndependent propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.oddObstruction propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fixedEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.uniformEscape propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.goodTail propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyGood propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.manyPairs propext, Classical.choice, Quot.sound
+run-ng3nbc7c 51fd7679609dac58ca5d8b783525d1e975468069c398f788d7a4494ae7f23abb 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+run-6q65mvka 43968ea913cbb039a15ad3824eb94c62cf07e5785f9211e7eea5c18484979839 27 inputs, six checkers OK
+Green007.Gaps.Forcing.massSplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavySplit propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyOfFailure propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.heavyProbe propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.persistentProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.lowerOfNoPersistence propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the density or Fourier questions.
+run-jeurv77l 34edc376a9d5c389de4b183019014ebc0096141729b01506f9ce51b2afebe36a 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-0e15k81g a76dc249af16f6994b8add7a9587e23f585d92d9313598770b9f1941ce76b10f 19 inputs, six checkers OK
+Green007.Gaps.Forcing.prefix propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.forcedAlternative propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedHoles propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.mixedInjective propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.translateFree propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.coverGap propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourProbes propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoRows propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourRows propext, Classical.choice, Quot.sound
+run-z_syrydx 90814b38d73837817012a904c568d79f1a2e23c5f5b225520684a7ca7f29ae91 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+run-lvx4mkxr d19be519eb23f0ee27890fd4b6a764c5aa25aba5f7bc9e1260b27f93ff3fd57d 20 inputs, six checkers OK
+Green007.Gaps.Forcing.restrictCover propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.twoThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourThreshold propext, Classical.choice, Quot.sound
+Green007.Gaps.Forcing.fourOnly propext, Classical.choice, Quot.sound
+Four reports for fourteen declarations match the intended source and reference snapshots. No certification of the survey or density question.
+run-mp84we_y f0f089c85a7e9ede4f67f94184c5f9e3177e23182dfc7005886f83e4a3a2a942 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+run-l34c4pmf 9fee3598ff8d185e954e3239f3be175be75ac0ca5f986d42ebc4754dc3e23ea5 14 inputs, six checkers OK
+Green007.Gaps.gapHalf propext, Classical.choice, Quot.sound
+Green007.Gaps.layer propext, Classical.choice, Quot.sound
+Green007.Gaps.budgetOfDirect propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfBudget propext, Classical.choice, Quot.sound
+Green007.Gaps.lowerOfDirect propext, Classical.choice, Quot.sound
+Both reports and approved target hashes agree. No verified claim about finite data or fulfillment of either premise.
+Paper.pdf written, 156008 bytes. Check layout and content before release.
+Paper.pdf written, 154930 bytes. Check layout and content before release.
+Paper.pdf written, 154811 bytes. Check layout and content before release.
+File integrity check passed for 1253 files.
+GREEN-007-offsets-evidence.zip d01cf7b34cda2784fbb96f6ff31c103246b183aab775486a1456f50b1cd47d52 41673400
+SHA256SUMS.json f0ffe71199f54efe619457e78b7a85adc32b778200cdc34b02b88a69054c24a4 148118
+Paper.pdf 12570cc0984853e8f1c95bd14be3ffb3838cb69b7f2d4c0f35cdf297175c0511 156008
+Paper.typ b60ee1f94788a00c0d1e007720b73b2a6b56a3e7d282a42acb5ef631f50ba6f1 14232
+References.bib e461d3fa04808762297854b79230931d3cdaae01ec5ed26a8b20c2568bc0739a 2140
+Review.md 224971ef800c308000a1f6899af2b44cd1741036f9c6f3f0e4168ad5af4c81f6 12156
+run01/terms.tsv 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec
+E02/run/terms.tsv 72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959
+2026-12-17-Spec-01 45 digest entries checked
+2026-12-17-Enumeration-01 10 digest entries checked
+Literature 27 digest entries checked
+Challenges 9 digest entries checked
+E02 36 digest entries checked
+Construction01 sections 2.1 runs 24g633o0 g4fxot4c files 8 six checkers accepted in both
+V1 Green007.Proofs.tableSize propext
+V2 Green007.Proofs.prefixStable propext,Classical.choice,Quot.sound
+V3 Green007.Proofs.oneRepresentation propext,Classical.choice,Quot.sound
+V4 Green007.Proofs.valueRule propext,Classical.choice,Quot.sound
+Indexing sections 3.2 runs 6qg8grkk yt6m80ga files 9 six checkers accepted in both
+R2p Green007.Proofs.pairShift propext,Classical.choice,Quot.sound
+R2a Green007.Proofs.greedyShift propext,Classical.choice,Quot.sound
+R2b Green007.Proofs.exactImage propext,Classical.choice,Quot.sound
+R1 Green007.Proofs.uniquePositive propext,Classical.choice,Quot.sound
+Enumeration sections 2.2, 2.3, 3.1 runs jwor1vpk qx1pk45c files 9 six checkers accepted in both
+E2 Green007.Proofs.unbounded propext,Classical.choice,Quot.sound
+C2 Green007.Proofs.valuesToGreedy propext,Classical.choice,Quot.sound
+E1 Green007.Proofs.greedyExists propext,Classical.choice,Quot.sound
+Counting sections 3.3 runs t_f6uqcn hajp18wy files 12 six checkers accepted in both
+C1 Green007.Proofs.greedyToValues propext,Classical.choice,Quot.sound
+C3 Green007.Proofs.countCorrespondence propext,Classical.choice,Quot.sound
+C4 Green007.Proofs.indexCard propext,Classical.choice,Quot.sound
+C5 Green007.Proofs.valueCard propext,Classical.choice,Quot.sound
+All 15 targets matched. No numerical experiment, asymptotic statement or human verdict is certified by this script.
+Exploratory finite checks only Windows-11-10.0.26300-SP0 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+C:\Users\Mathias\OpenBot\Agents\agent-a1b44d63-d779-491a-83d3-bdf335dfb06b\output\pdf\GREEN-007-study04\replay\GREEN-007\Lead\Gap03\Data\check_stats.py b812ed1327928390615a176563533461b233299c2b0a1f1034b21f06974bb99e
+..\..\..\Architect\GapForcing01\audit.json 95cc2677cbbc326e34895f1b97ba69554efdff62edd3f61ac4fbbfb5538f78d7
+..\..\..\Architect\GapForcing01\classes.json af19415406f7610635963fe58cdea8c1ae10ccbcd51db685eaa5923465c3a631
+..\..\..\Architect\GapForcing01\boundary.json 7249160144e9251ba911a25baaf55de4c38fa820c21de14be8bf1f72f6ca2e76
+..\..\..\Architect\GapForcing01\scan.tsv 0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa
+..\..\Gap02\Extend\run01\terms.tsv f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2
+..\..\Gap02\results.json 71b94b73c1c1ced8a94e326495fd3b95e1ac67f413ca5ec93db0507f953d4f7e
+Probe counts, small translations, sizes, matching and coverage bounds in boundary.json agree.
+Forward generation through 4096 agrees.
+p,z,v,c,d,h 4 6 1 2 3 1 upward (source,result,present) [(2, 3, 1), (3, 4, 1)] mixed (u,w,x,y,present(x),present(y)) [(2, 3, 2, 3, 1, 1), (3, 2, 1, 4, 1, 1)]
+All aggregate count fields, block counts, classes and computed weighted expressions agree.
+all {'H0_H1_H2': [7518, 73, 0], 'lower': 211453} {'events': 7591, 'events_a339': 2340, 'common_special_gaps': 73, 'rows': 227730, 'alternatives': 34268631163, 'row_r1': 3299, 'rows_no_double_right_hole': 109, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 23359, 'accepted_right_b': 37797, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 61156, 'mixed_two_hole_pairs': 68537132845, 'failed_orientations': 129481, 'edges_without_two_hole_orientation': 559, 'both_left_survive': 0, 'common_exception': 559}
+a339 {'H0_H1_H2': [2331, 9, 0], 'lower': 65385} {'events': 2340, 'events_a339': 2340, 'common_special_gaps': 9, 'rows': 70200, 'alternatives': 10487967774, 'row_r1': 1504, 'rows_no_double_right_hole': 11, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 5000, 'accepted_right_b': 14180, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 19180, 'mixed_two_hole_pairs': 20975895284, 'failed_orientations': 40264, 'edges_without_two_hole_orientation': 33, 'both_left_survive': 0, 'common_exception': 33}
+25 {'H0_H1_H2': [3707, 33, 0], 'lower': 104225} {'events': 3740, 'events_a339': 1152, 'common_special_gaps': 33, 'rows': 112200, 'alternatives': 25550314137, 'row_r1': 1669, 'rows_no_double_right_hole': 58, 'rows_no_two_hole_orientation': 0, 'accepted_right_a': 11398, 'accepted_right_b': 18554, 'accepted_right_diagonal': 0, 'alternatives_both_right_survive': 0, 'alternatives_single_right_survive': 29952, 'mixed_two_hole_pairs': 51100564682, 'failed_orientations': 63592, 'edges_without_two_hole_orientation': 256, 'both_left_survive': 0, 'common_exception': 256}
+lost by v {2: 11, 69: 71, 3: 6, 47: 21} single by v {69: 986, 3: 1348, 2: 81, 47: 884}
+first blocked mixed alternative
+p,z,v,c,d,h 37562 37699 3 72 37493 134 upward (source,result,present) [(72, 206, 1), (37493, 37627, 0)] mixed (u,w,x,y,present(x),present(y)) [(72, 37493, 37490, 206, 0, 1), (37493, 72, 69, 37627, 1, 0)]
+first no double upward
+p,z,v,c,d,h 217353 217482 2 339 217016 127 upward (source,result,present) [(339, 466, 0), (217016, 217143, 1)] mixed (u,w,x,y,present(x),present(y)) [(339, 217016, 217014, 466, 0, 0), (217016, 339, 337, 217143, 0, 1)]
+first mismatch
+p,z,v,c,d,h 38991 39126 57 206 38842 78 upward (source,result,present) [(206, 284, 0), (38842, 38920, 1)] mixed (u,w,x,y,present(x),present(y)) [(206, 38842, 38785, 284, 0, 0), (38842, 206, 149, 38920, 0, 1)]
+first missing 168
+p,z,v,c,d,h 89585 89751 1 3 89583 165 upward (source,result,present) [(3, 168, 0), (89583, 89748, 0)] mixed (u,w,x,y,present(x),present(y)) [(3, 89583, 89582, 168, 0, 0), (89583, 3, 2, 89748, 1, 0)]
+Counts by missing value [(168, 14267), (154, 12510), (146, 11998), (132, 10809), (176, 10319)] and on subset 339 [(168, 11040), (146, 8754), (188, 6766), (190, 5068), (210, 4983)]
+Legacy source-shift, actually (opposite summand, shift), keys 230803 top [((3, 143), 1322), ((4, 142), 1322), ((6, 140), 1322), ((8, 138), 1322), ((13, 133), 1322)]
+Correct (shifted summand, shift), keys 230872 top [((3, 143), 1322), ((4, 142), 1322), ((6, 140), 1322), ((8, 138), 1322), ((13, 133), 1322), ((18, 128), 1322), ((28, 118), 1322), ((38, 108), 1322)]
+Count of (3,143) when shifted value is missing 1322 legacy 1322
+Symmetric discrepancy mass/2 2065 2065
+Keys with unequal counts 2208
+Counts of 168 14267 11040
+Exploratory only. No Lean certificate.
+{
+  "status": "Finite diagnostic only. This record supersedes first_witness.source_shift in the indicated audit.json. No Lean certificate.",
+  "inputs": {
+    "terms.tsv": "f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2",
+    "scan.tsv": "0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa",
+    "audit.json": "95cc2677cbbc326e34895f1b97ba69554efdff62edd3f61ac4fbbfb5538f78d7"
+  },
+  "code": "e86b39d80e88b83c904cb19bca6fc98c5de11bff7147d3017dcb423d5465309c",
+  "rows": 227730,
+  "rows_crediting_the_wrong_source": 2065,
+  "first_such_row_i_p_z_v_c_d_h": [
+    48,
+    38991,
+    39126,
+    57,
+    206,
+    38842,
+    78
+  ],
+  "legacy": {
+    "keys": 230803,
+    "most_common": [
+      [
+        [
+          3,
+          143
+        ],
+        1322
+      ],
+      [
+        [
+          4,
+          142
+        ],
+        1322
+      ],
+      [
+        [
+          6,
+          140
+        ],
+        1322
+      ],
+      [
+        [
+          8,
+          138
+        ],
+        1322
+      ],
+      [
+        [
+          13,
+          133
+        ],
+        1322
+      ]
+    ]
+  },
+  "corrected": {
+    "keys": 230872,
+    "most_common": [
+      [
+        [
+          3,
+          143
+        ],
+        1322
+      ],
+      [
+        [
+          4,
+          142
+        ],
+        1322
+      ],
+      [
+        [
+          6,
+          140
+        ],
+        1322
+      ],
+      [
+        [
+          8,
+          138
+        ],
+        1322
+      ],
+      [
+        [
+          13,
+          133
+        ],
+        1322
+      ]
+    ]
+  },
+  "keys_with_count_differences": 2208,
+  "displaced_mass_after_cancellations": 2065,
+  "labels": [
+    "source",
+    "shift",
+    "original",
+    "corrected"
+  ]
+}
+Recorded inputs, extracted checks, paper rebuilds and earlier corrected diagnostics matched.

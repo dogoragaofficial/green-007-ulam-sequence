@@ -1,0 +1,11 @@
+# Working test 01 | Recover a candidate rotation from large summands
+
+17 December 2026, 11:15 CET. Mathematics Team Lead. Exploratory and unverified. No priority claim or approved reference.
+
+**Rationale.** Green7 and St15 motivate a rotation. S26 §§2 and 6 discuss a middle third and bounded smaller parents. Instead of fitting a full Fourier transform, select triples solely by the sizes of their summands. In a representation a+b=c use the phases of a,b and -c. Test whether large-summand triples by themselves pin down a narrow interval of plausible rotations. This requires an assumption about phases and does not derive that assumption from the recurrence.
+
+**Planned input.** Generate the original sequence by testing every value up to 100000 with exact unordered distinct pair counts. Verify the small prefix by a second, greedy definition. Use all triples with smaller summand >K, for K=100,1000,5000. Use the phases of all three terms. First window [3/10,7/10], then [33/100,67/100] for sensitivity. Take rotations in turns per integer in [0,1/2] to remove reflection. The search must take no numerical estimate for the frequency as input. Use exact closed rational intervals, keep singleton points. Report the case of absent triples. Contrast with a control set and check any candidate beyond the search range. No data-based adjustment of K or window without a new revision.
+
+**Tentative mechanism.** If the three fractional parts of aθ,bθ,−cθ lie in [1/3−ε,2/3+ε], they should sum to 1 or 2. In the first case each should be at most 1/3+2ε, and in the second at least 2/3−2ε. When ε<1/12 this suggests consistent choices of side across shared vertices. This algebra, the finite search, the connection to the classical sequence and any extrapolation all need separate verification. The principal problem is why a nonempty interval should survive arbitrary data at one fixed frequency. Even proof of that condition on the selected triples would not imply it on the rest of the terms.
+
+**Alternative set aside.** An exploratory depth check on the chain of successively larger parents suggests the chain may be too short to give linear growth by itself. Retain the script and investigate the entire family of triples instead. No impossibility inferred.

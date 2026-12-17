@@ -1,0 +1,33 @@
++ date -Iseconds
+2026-12-17T12:31:50+01:00
++ g++ --version
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ src=../../../Architect/GapForcing01
++ data=../../Gap02/Extend/run01/terms.tsv
++ sha256sum ../../Gap02/Extend/run01/terms.tsv ../../../Architect/GapForcing01/scan.tsv ../../../Architect/GapForcing01/audit.json ../../../Architect/GapForcing01/classes.json ../../../Architect/GapForcing01/boundary.json ../../../Architect/GapForcing01/audit.py ../../../Architect/GapForcing01/GapForcing.md audit_rows.cpp check.sh
+f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2  ../../Gap02/Extend/run01/terms.tsv
+0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa  ../../../Architect/GapForcing01/scan.tsv
+95cc2677cbbc326e34895f1b97ba69554efdff62edd3f61ac4fbbfb5538f78d7  ../../../Architect/GapForcing01/audit.json
+af19415406f7610635963fe58cdea8c1ae10ccbcd51db685eaa5923465c3a631  ../../../Architect/GapForcing01/classes.json
+7249160144e9251ba911a25baaf55de4c38fa820c21de14be8bf1f72f6ca2e76  ../../../Architect/GapForcing01/boundary.json
+954682ed4a3adc4bdd6f711f35261b0baa75d50a59ccdf9c0f2a29061af2e9fa  ../../../Architect/GapForcing01/audit.py
+9c29bb5320e9e16610039deae9b89baa318aeaabfac8db02e7b786ad0d1bd531  ../../../Architect/GapForcing01/GapForcing.md
+e97ee3f818b752f80c8b1cff09301dbf4463283b11228722f7d4d78022f48128  audit_rows.cpp
+74009324bb3d224e3034224d10fb1f136372b861836aa93c39a838136ff91c28  check.sh
++ g++ -std=c++20 -Wall -Wextra -Wpedantic -O3 -march=native audit_rows.cpp -o run01/check
++ run01/check ../../Gap02/Extend/run01/terms.tsv ../../../Architect/GapForcing01/scan.tsv
+modulus 2281701377 root 129140163 order 134217728
+forward and square 10.6048
+inverse and scale 22.3402
+all candidates 3..67108863 agree, ordered weight 24642437733225
+all scan.tsv fields agree on 7591 gaps, 227730 rows, 34268631163 alternatives, sparse witness tests 148279179 elapsed 23.0755
+
+real	0m23.094s
+user	0m20.536s
+sys	0m0.780s
++ date -Iseconds
+2026-12-17T12:32:16+01:00

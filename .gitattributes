@@ -1,0 +1,5 @@
+# The original reports and their checksums depend on exact bytes.
+GREEN-007/** -text
+Supplement/** -text
+*.pdf binary
+*.gz binary

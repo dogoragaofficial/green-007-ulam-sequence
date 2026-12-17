@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Gaps.Forcing.coverTwo",
+    "Green007.Gaps.Forcing.hitIndependent",
+    "Green007.Gaps.Forcing.oddObstruction",
+    "Green007.Gaps.Forcing.fixedEscape",
+    "Green007.Gaps.Forcing.uniformEscape",
+    "Green007.Gaps.Forcing.goodTail",
+    "Green007.Gaps.Forcing.manyGood",
+    "Green007.Gaps.Forcing.manyPairs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,17 @@
+Four.lean:38:8: error: `grind` has failed after reaching the thresholds `(instances := 1000)` and `(branches := 1024)`, use `+verbose` to obtain diagnostic information
+Four.lean:53:8: error: `grind` has failed after reaching the threshold `(instances := 1000)`, use `+verbose` to obtain diagnostic information
+Four.lean:55:6: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Four.lean:61:4: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Four.lean:4:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

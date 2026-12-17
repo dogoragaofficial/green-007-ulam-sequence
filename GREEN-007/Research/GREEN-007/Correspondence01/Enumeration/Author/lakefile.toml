@@ -1,0 +1,15 @@
+name = "enumeration01"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Green007"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Construction"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { warningAsError = true }

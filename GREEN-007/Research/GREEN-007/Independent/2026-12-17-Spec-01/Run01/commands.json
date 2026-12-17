@@ -1,0 +1,95 @@
+[
+  {
+    "label": "version",
+    "argv": [
+      "lean",
+      "--version"
+    ],
+    "startUTC": "2026-12-17T10:31:11.982168+00:00",
+    "endUTC": "2026-12-17T10:31:12.144390+00:00",
+    "exit": 0
+  },
+  {
+    "label": "lake-version",
+    "argv": [
+      "lake",
+      "--version"
+    ],
+    "startUTC": "2026-12-17T10:31:12.147538+00:00",
+    "endUTC": "2026-12-17T10:31:12.217986+00:00",
+    "exit": 0
+  },
+  {
+    "label": "module",
+    "argv": [
+      "lean",
+      "-DwarningAsError=true",
+      "Green007.lean"
+    ],
+    "startUTC": "2026-12-17T10:31:12.220609+00:00",
+    "endUTC": "2026-12-17T10:31:13.875109+00:00",
+    "exit": 0
+  },
+  {
+    "label": "build",
+    "argv": [
+      "lake",
+      "build",
+      "Green007"
+    ],
+    "startUTC": "2026-12-17T10:31:13.878190+00:00",
+    "endUTC": "2026-12-17T10:31:14.221758+00:00",
+    "exit": 0
+  },
+  {
+    "label": "audit",
+    "argv": [
+      "lake",
+      "env",
+      "lean",
+      "-DwarningAsError=true",
+      "Audit.lean"
+    ],
+    "startUTC": "2026-12-17T10:31:14.224801+00:00",
+    "endUTC": "2026-12-17T10:31:14.413070+00:00",
+    "exit": 0
+  },
+  {
+    "label": "replay",
+    "argv": [
+      "lake",
+      "env",
+      "leanchecker",
+      "-v",
+      "--fresh",
+      "Green007"
+    ],
+    "startUTC": "2026-12-17T10:31:14.423384+00:00",
+    "endUTC": "2026-12-17T10:32:01.000351+00:00",
+    "exit": 0
+  },
+  {
+    "label": "expanded",
+    "argv": [
+      "lake",
+      "env",
+      "lean",
+      "-DwarningAsError=true",
+      "Inspect.lean"
+    ],
+    "startUTC": "2026-12-17T10:32:01.006594+00:00",
+    "endUTC": "2026-12-17T10:32:01.203562+00:00",
+    "exit": 0
+  },
+  {
+    "label": "independent",
+    "argv": [
+      "lean",
+      "-DwarningAsError=true",
+      "IndependentRule.lean"
+    ],
+    "startUTC": "2026-12-17T10:32:01.212644+00:00",
+    "endUTC": "2026-12-17T10:32:01.350532+00:00",
+    "exit": 0
+  }
+]

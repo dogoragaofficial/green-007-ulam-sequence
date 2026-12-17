@@ -1,0 +1,45 @@
+import Construction
+
+/- GREEN-007 / Correspondence01 / Enumeration. Preliminary author proofs. -/
+namespace Green007.Proofs
+
+/-- E2. A last member and its predecessor would force a still larger member. -/
+theorem unbounded : Obligations.unbounded := by
+  have largest (P : Nat → Prop) (s : Nat) (hs : P s) (B : Nat)
+      (bound : ∀ t, P t → t ≤ B) : ∃ m, P m ∧ ∀ t, P t → t ≤ m := by
+    induction B with
+    | zero => exact ⟨s, hs, fun t ht => Nat.le_trans (bound t ht) (Nat.zero_le s)⟩
+    | succ k ih =>
+      by_cases last : P (k + 1)
+      · exact ⟨k + 1, last, bound⟩
+      · apply ih
+        intro t ht
+        have ne : t ≠ k + 1 := fun e => last (e ▸ ht)
+        have := bound t ht
+        omega
+  intro B
+  apply Classical.byContradiction
+  intro deny
+  have bound (t : Nat) (ht : ulam t = true) : t ≤ B :=
+    Nat.le_of_not_gt fun h => deny ⟨t, h, ht⟩
+  have one := (valueRule 1).mpr (Or.inl rfl)
+  have two := (valueRule 2).mpr (Or.inr (Or.inl rfl))
+  obtain ⟨b, hb, top⟩ := largest (fun t => ulam t = true) 2 two B bound
+  have h2 := top 2 two
+  obtain ⟨a, ⟨ha, hab⟩, prev⟩ :=
+    largest (fun t => ulam t = true ∧ t < b) 1 ⟨one, by omega⟩ b
+      (fun _ ht => Nat.le_of_lt ht.2)
+  have h1 := prev 1 ⟨one, by omega⟩
+  have unique : UniqueValueSum ulam (a + b) := by
+    refine ⟨a, b, ⟨h1, hab, ha, hb, rfl⟩, ?_⟩
+    rintro c d ⟨_, hcd, hc, hd, heq⟩
+    have dmax := top d hd
+    have cmax := prev c ⟨hc, Nat.lt_of_lt_of_le hcd dmax⟩
+    omega
+  have hit := (valueRule (a + b)).mpr (Or.inr (Or.inr ⟨by omega, unique⟩))
+  have := top (a + b) hit
+  omega
+
+end Green007.Proofs
+
+#print axioms Green007.Proofs.unbounded

@@ -1,0 +1,71 @@
+2026-12-17T12:34:48.2145265+01:00
+lean --version
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -DwarningAsError=true -o Green007.olean Green007.lean
+lean -DwarningAsError=true -o GapDefs.olean GapDefs.lean
+lean -DwarningAsError=true -o ForceDefs.olean ForceDefs.lean
+lean -o Challenge.olean Challenge.lean
+Challenge.lean:7:8: warning: declaration uses `sorry`
+Challenge.lean:10:8: warning: declaration uses `sorry`
+Challenge.lean:14:8: warning: declaration uses `sorry`
+Challenge.lean:25:8: warning: declaration uses `sorry`
+Challenge.lean:32:8: warning: declaration uses `sorry`
+Challenge.lean:35:8: warning: declaration uses `sorry`
+Challenge.lean:39:8: warning: declaration uses `sorry`
+Challenge.lean:42:8: warning: declaration uses `sorry`
+Challenge.lean:45:8: warning: declaration uses `sorry`
+Challenge.lean:49:8: warning: declaration uses `sorry`
+lean -DwarningAsError=true Names.lean
+Green007.Gaps.Forcing.prefix (i : Nat) : i ≤ 154 → (Green007.Gaps.Forcing.U i ↔ i ∈ Green007.Gaps.Forcing.prefixList)
+Green007.Gaps.Forcing.forcedAlternative (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m v : Nat),
+      0 < v →
+        v < Green007.Gaps.gap u m →
+          Green007.Gaps.Forcing.U v → ∃ s t, s < t ∧ Green007.Gaps.Forcing.Edge (u (m + 2)) v s t
+Green007.Gaps.Forcing.mixedHoles (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m v s t : Nat),
+      0 < v →
+        v < Green007.Gaps.gap u m →
+          Green007.Gaps.Forcing.Edge (u (m + 2)) v s t →
+            ¬Green007.Gaps.Forcing.U (u (m + 2) - s) →
+              ¬Green007.Gaps.Forcing.U (u (m + 3) - t) →
+                have p := u (m + 2);
+                have z := u (m + 3);
+                have x := p - s;
+                have y := z - t;
+                0 < x ∧
+                  0 < y ∧
+                    p < x + y ∧
+                      x + y < z ∧
+                        x + y + v = z ∧
+                          ¬Green007.Gaps.Forcing.U x ∧ ¬Green007.Gaps.Forcing.U y ∧ ¬Green007.Gaps.Forcing.U (x + y)
+Green007.Gaps.Forcing.mixedInjective (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m v s t i w a b : Nat),
+      0 < v →
+        v < Green007.Gaps.gap u m →
+          Green007.Gaps.Forcing.Edge (u (m + 2)) v s t →
+            0 < w →
+              w < Green007.Gaps.gap u i →
+                Green007.Gaps.Forcing.Edge (u (i + 2)) w a b →
+                  u (m + 2) - s = u (i + 2) - a → u (m + 3) - t = u (i + 3) - b → m = i ∧ v = w ∧ s = a ∧ t = b
+Green007.Gaps.Forcing.translateFree (a h : Nat) :
+  h < a → Green007.Gaps.Forcing.U a → Green007.Gaps.Forcing.Free (fun v => Green007.Gaps.Forcing.U (a + v)) h
+Green007.Gaps.Forcing.coverGap (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m h : Nat),
+      1 ≤ h →
+        h < Green007.Gaps.gap u m → Green007.Gaps.Forcing.Covered (Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3))) h
+Green007.Gaps.Forcing.twoProbes (P : Nat → Prop) : Green007.Gaps.Forcing.Covered P 57 → Green007.Gaps.Forcing.Two P 57
+Green007.Gaps.Forcing.fourProbes (P : Nat → Prop) : Green007.Gaps.Forcing.Covered P 77 → Green007.Gaps.Forcing.Four P 77
+Green007.Gaps.Forcing.twoRows (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m : Nat),
+      57 < Green007.Gaps.gap u m → Green007.Gaps.Forcing.Two (Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3))) 57
+Green007.Gaps.Forcing.fourRows (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (m : Nat),
+      77 < Green007.Gaps.gap u m → Green007.Gaps.Forcing.Four (Green007.Gaps.Forcing.Good (u (m + 2)) (u (m + 3))) 77
+2026-12-17T12:34:51.6975411+01:00

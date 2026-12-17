@@ -1,0 +1,21 @@
+Green007.Proofs.tableSize : Green007.Obligations.tableSize
+Green007.Proofs.tableSize : Green007.Obligations.tableSize
+'Green007.Proofs.tableSize' depends on axioms: [propext]
+Green007.Proofs.prefixStable : Green007.Obligations.prefixStable
+Green007.Proofs.prefixStable : Green007.Obligations.prefixStable
+'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green007.Proofs.oneRepresentation : Green007.Obligations.oneRepresentation
+Green007.Proofs.oneRepresentation : Green007.Obligations.oneRepresentation
+'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green007.Proofs.valueRule : Green007.Obligations.valueRule
+Green007.Proofs.valueRule : Green007.Obligations.valueRule
+'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green007.Proofs.unbounded : Green007.Obligations.unbounded
+Green007.Proofs.unbounded : Green007.Obligations.unbounded
+'Green007.Proofs.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green007.Proofs.valuesToGreedy : Green007.Obligations.valuesToGreedy
+Green007.Proofs.valuesToGreedy : Green007.Obligations.valuesToGreedy
+'Green007.Proofs.valuesToGreedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green007.Proofs.greedyExists : Green007.Obligations.greedyExists
+Green007.Proofs.greedyExists : Green007.Obligations.greedyExists
+'Green007.Proofs.greedyExists' depends on axioms: [propext, Classical.choice, Quot.sound]

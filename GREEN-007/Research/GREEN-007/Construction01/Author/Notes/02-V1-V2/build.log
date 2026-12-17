@@ -1,0 +1,4 @@
+ℹ [6/8] Built Solution (269ms)
+info: Solution.lean:28:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Solution.lean:29:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).

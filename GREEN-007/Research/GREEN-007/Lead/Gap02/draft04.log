@@ -1,0 +1,12 @@
+Solution.lean:120:24: error: Function expected at
+  ite_eq_left ?m.421
+but this term has type
+  (if ?m.419 then ?m.423 else ?m.424) = ?m.423
+
+Note: Expected a function because this term is being applied to the argument
+  _
+'Green007.Gaps.gapHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.budgetOfDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfBudget' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Green007.Gaps.lowerOfDirect' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

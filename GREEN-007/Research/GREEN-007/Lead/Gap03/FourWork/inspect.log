@@ -1,0 +1,2 @@
+Green007.Gaps.Forcing.fourProbes (P : Nat → Prop) : Green007.Gaps.Forcing.Covered P 77 → Green007.Gaps.Forcing.Four P 77
+'Green007.Gaps.Forcing.fourProbes' depends on axioms: [propext, Classical.choice, Quot.sound]

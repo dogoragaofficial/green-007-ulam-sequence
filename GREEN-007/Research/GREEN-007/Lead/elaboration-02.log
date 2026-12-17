@@ -1,0 +1,2 @@
+'Green007.phaseSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.interiorPairs' depends on axioms: [propext, Classical.choice, Quot.sound]

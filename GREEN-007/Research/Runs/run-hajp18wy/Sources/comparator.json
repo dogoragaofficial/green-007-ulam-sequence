@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Proofs.greedyToValues",
+    "Green007.Proofs.countCorrespondence",
+    "Green007.Proofs.indexCard",
+    "Green007.Proofs.valueCard"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

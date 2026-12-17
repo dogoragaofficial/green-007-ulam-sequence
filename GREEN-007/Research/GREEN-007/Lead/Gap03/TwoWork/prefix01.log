@@ -1,0 +1,10 @@
+✔ [7/17] Built Green007 (710ms)
+✔ [9/17] Built GapDefs (700ms)
+ℹ [11/17] Built Construction (813ms)
+info: Construction.lean:98:0: 'Green007.Proofs.tableSize' depends on axioms: [propext]
+info: Construction.lean:99:0: 'Green007.Proofs.prefixStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:100:0: 'Green007.Proofs.oneRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:101:0: 'Green007.Proofs.valueRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [13/17] Built ForceDefs (676ms)
+✔ [15/17] Built Prefix (26s)
+Build completed successfully (17 jobs).

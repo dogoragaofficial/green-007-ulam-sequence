@@ -1,0 +1,90 @@
+name = "counting01"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Green007"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Construction"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Enumeration"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Indexing"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "IndependentRule"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Counting"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "GapDefs"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Gaps"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "ForceDefs"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Probes"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Prefix"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Two"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Structure"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "ShiftDefs"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Cover"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "LocalGraph"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Escape"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "ProbesTail"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "MassDefs"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Splitting"
+leanOptions = { warningAsError = true }

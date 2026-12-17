@@ -1,0 +1,3 @@
++ lean -DwarningAsError=true -o Green007.olean Green007.lean
++ lean -DwarningAsError=true -o IndependentRule.olean IndependentRule.lean
++ lean -DwarningAsError=true ReviewSignatures.lean

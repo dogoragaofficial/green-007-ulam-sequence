@@ -1,0 +1,38 @@
+2026-12-17T13:18:58.9001203+01:00
+lean --version
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -DwarningAsError=true -o Green007.olean Green007.lean
+lean -DwarningAsError=true -o GapDefs.olean GapDefs.lean
+lean -DwarningAsError=true -o ForceDefs.olean ForceDefs.lean
+lean -DwarningAsError=true -o ShiftDefs.olean ShiftDefs.lean
+lean -DwarningAsError=true -o MassDefs.olean MassDefs.lean
+lean -o Challenge.olean Challenge.lean
+Challenge.lean:7:8: warning: declaration uses `sorry`
+Challenge.lean:12:8: warning: declaration uses `sorry`
+Challenge.lean:17:8: warning: declaration uses `sorry`
+Challenge.lean:21:8: warning: declaration uses `sorry`
+Challenge.lean:25:8: warning: declaration uses `sorry`
+Challenge.lean:29:8: warning: declaration uses `sorry`
+lean -DwarningAsError=true Names.lean
+Green007.Gaps.Forcing.massSplit (u : Nat → Nat) (P Q R : Nat → Prop) (L X T V n : Nat) :
+  (∀ (m : Nat), P m → L < Green007.Gaps.gap u m → Q m ∨ R m) →
+    Green007.Gaps.Forcing.mass u P X (L + T + V) n ≤
+      Green007.Gaps.Forcing.mass u Q X T n + Green007.Gaps.Forcing.mass u R X V n
+Green007.Gaps.Forcing.heavySplit (u : Nat → Nat) (P Q R : Nat → Prop) (L : Nat) :
+  Green007.Gaps.Forcing.Heavy u P →
+    (∀ (m : Nat), P m → L < Green007.Gaps.gap u m → Q m ∨ R m) →
+      Green007.Gaps.Forcing.Heavy u Q ∨ Green007.Gaps.Forcing.Heavy u R
+Green007.Gaps.Forcing.heavyOfFailure (u : Nat → Nat) :
+  Green007.Greedy u → ¬Green007.positiveLowerDensity → Green007.Gaps.Forcing.Heavy u fun x => True
+Green007.Gaps.Forcing.heavyProbe (u : Nat → Nat) :
+  Green007.Greedy u →
+    ∀ (P : Nat → Prop) (k : Nat),
+      Green007.Gaps.Forcing.Heavy u P →
+        ∃ v,
+          k < v ∧
+            Green007.Gaps.Forcing.U v ∧ Green007.Gaps.Forcing.Heavy u fun m => P m ∧ Green007.Gaps.Forcing.Works u v m
+Green007.Gaps.Forcing.persistentProbes (u : Nat → Nat) :
+  Green007.Greedy u → ¬Green007.positiveLowerDensity → ∃ f, Green007.Gaps.Forcing.Persistent u f
+Green007.Gaps.Forcing.lowerOfNoPersistence (u : Nat → Nat) :
+  Green007.Greedy u → (¬∃ f, Green007.Gaps.Forcing.Persistent u f) → Green007.positiveLowerDensity
+2026-12-17T13:19:03.6506812+01:00

@@ -1,0 +1,6 @@
+'Green007.Gaps.Forcing.massSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavyOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.heavyProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.persistentProbes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green007.Gaps.Forcing.lowerOfNoPersistence' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+{
+  "status": "exploratory, no Lean check",
+  "reuse_sha256": "deed18f3d7b1e13010ab2ded38ab2cc65a04ecdf689233f974db6c33fdd9ccef",
+  "x": 33554930,
+  "rows": 1550,
+  "edges": 0,
+  "types": [
+    0,
+    0,
+    0
+  ],
+  "max_charged": 0,
+  "lower_by_7": 222,
+  "retained": 1550,
+  "excluded_zero_based": []
+}

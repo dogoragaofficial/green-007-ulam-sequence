@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Gaps.Forcing.restrictCover",
+    "Green007.Gaps.Forcing.twoThreshold",
+    "Green007.Gaps.Forcing.fourThreshold",
+    "Green007.Gaps.Forcing.fourOnly"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

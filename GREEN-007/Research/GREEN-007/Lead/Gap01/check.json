@@ -1,0 +1,104 @@
+{
+  "status": "exploratory only",
+  "python": "3.13.14",
+  "sha256": "72e11af23e53542025c1229a9dcf057c24004f426fd7c987443e5f695b450959",
+  "short_path": {
+    "terms": 4728,
+    "endpoint": 61451,
+    "edges": 116,
+    "length": 61449,
+    "heavy_steps": [
+      {
+        "x": 61451,
+        "length": 13531,
+        "parent": 47920,
+        "ordinary_gap": 12
+      },
+      {
+        "x": 47920,
+        "length": 8008,
+        "parent": 39912,
+        "ordinary_gap": 130
+      },
+      {
+        "x": 39912,
+        "length": 18044,
+        "parent": 21868,
+        "ordinary_gap": 7
+      },
+      {
+        "x": 20643,
+        "length": 1023,
+        "parent": 19620,
+        "ordinary_gap": 100
+      },
+      {
+        "x": 17179,
+        "length": 2581,
+        "parent": 14598,
+        "ordinary_gap": 42
+      },
+      {
+        "x": 13531,
+        "length": 6107,
+        "parent": 7424,
+        "ordinary_gap": 25
+      }
+    ],
+    "heavy_length": 49294,
+    "ordinary_gap_at_heavy_steps": 316,
+    "ordinary_gap_full_prefix": 2883
+  },
+  "counts": {
+    "outside_03_07": 0,
+    "above_min_parent": 2171581,
+    "terms": 1240581,
+    "total_gaps": 16777195,
+    "large_a": 17947,
+    "gap_large_a": 682262
+  },
+  "by_gap_floor_log2": {
+    "1": 1425595,
+    "2": 86180,
+    "3": 1503858,
+    "4": 6994040,
+    "5": 5118883,
+    "6": 1320251,
+    "7": 303517,
+    "8": 24328,
+    "9": 543
+  },
+  "selected": 16,
+  "angles": {
+    "A": {
+      "pass_count": 14,
+      "failures": [
+        25966501,
+        32465964
+      ],
+      "worst": "0.038584736757146622481757498703159142502368439168843965784501158620592471429188124237",
+      "at": [
+        32465964,
+        32465964,
+        "x"
+      ]
+    },
+    "B": {
+      "pass_count": 16,
+      "failures": [],
+      "worst": "0.010287288474429636537263329559498860796998265238381330320252368881848183955254262483",
+      "at": [
+        22226309,
+        11021380,
+        "a"
+      ]
+    },
+    "max_outside_middle_third_B": {
+      "x": 6518631,
+      "numerator": 217259881812,
+      "denominator": 116625535493175,
+      "radians": "0.01170484741157409267904124179212256395081518653683412825790551084617566060420980073784",
+      "first_miss_wide_window": null
+    }
+  }
+}

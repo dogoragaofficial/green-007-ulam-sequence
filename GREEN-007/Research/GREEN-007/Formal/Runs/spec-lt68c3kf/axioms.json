@@ -1,0 +1,64 @@
+{
+  "Green007.A": [],
+  "Green007.Above": [],
+  "Green007.Converges": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Enumerates": [],
+  "Green007.Greedy": [],
+  "Green007.Increasing": [],
+  "Green007.IndexPair": [],
+  "Green007.Obligations.RatioCauchy": [],
+  "Green007.Obligations.countCorrespondence": [],
+  "Green007.Obligations.greedyExists": [],
+  "Green007.Obligations.greedyToValues": [],
+  "Green007.Obligations.lowerWithoutLimit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Obligations.naturalCriterion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Obligations.naturalImpliesLower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.Obligations.oneRepresentation": [],
+  "Green007.Obligations.prefixStable": [],
+  "Green007.Obligations.tableSize": [],
+  "Green007.Obligations.unbounded": [],
+  "Green007.Obligations.valueRule": [],
+  "Green007.Obligations.valuesToGreedy": [],
+  "Green007.PositiveLower": [],
+  "Green007.PositiveNatural": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.RealCut": [],
+  "Green007.UniqueIndexSum": [],
+  "Green007.UniqueValueSum": [],
+  "Green007.ValuePair": [],
+  "Green007.bitAt": [],
+  "Green007.countUpTo": [],
+  "Green007.positiveLowerDensity": [],
+  "Green007.positiveNaturalDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Green007.repCount": [],
+  "Green007.table": [],
+  "Green007.ulam": []
+}

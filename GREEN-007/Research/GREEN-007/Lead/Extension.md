@@ -1,0 +1,4 @@
+# Test 02 | Stress test after examining Test 01
+
+17 December 2026, 11:16 CET, Mathematics Team Lead. Exploratory, unverified.
+The first 70-term control spans only a short range. Match each of the 70 observed vertices to its nearest unused Ulam term above 5000 and at most 100000 outside the sample, breaking ties downwards. Give this control exactly the same interval search. Also try the nearest nonmember. Keep the 100000 midpoint fixed and test through a much longer prefix (up to 16777215 from the Experimenter if available). Record the first failures of both the all-term and triple tests. Separately, keep intersecting exact intervals with the later constraints, reporting empty sets if any. This extension was designed after observing the six original tests. No resampling until a desired outcome and no claim of statistical independence. The published frequency was known to the researchers but is not an input to either search.

@@ -1,0 +1,18 @@
++ date -Iseconds
+2026-12-17T11:16:58+01:00
++ sha256sum small.py check.sh convolution.cpp run01/terms.tsv
+9f8dda8d9e3d19b2d40fbe796e172e3db668b33247a3a47733b4d023f38763d9  small.py
+a42666cc05390550c5d5741e62e2b722c39260600d9df344d80d80578fd41463  check.sh
+c3a23ba8456390d263f7ea58bdf8f898b35f534236b24626e7fc6351f66c1f2d  convolution.cpp
+9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec  run01/terms.tsv
++ python3 -B small.py run01
+Entire independent forward-sum prefix and both parents agree through 65535
+members 5021 last 65522 no representation 11944 multiple 48570
+Literal path descent for 5019 nonseeds saved in small-paths.tsv
++ g++ -std=c++20 -O3 -Wall -Wextra -Wpedantic convolution.cpp -o run01/convolution
++ run01/convolution 16777215 run01/terms.tsv
+modulus 2013265921 n 33554432 limit 16777215
+members 1241890 last 16777196 none 3123359 unique 1241888 multiple 12411966 max_pairs 189895 sum_all_ordered 1542290772100
+PASS membership all candidates 3..16777215, distinct parent witnesses all nonseeds
++ date -Iseconds
+2026-12-17T11:17:08+01:00

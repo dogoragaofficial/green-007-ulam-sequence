@@ -1,0 +1,20 @@
+Four.lean:40:8: error: `grind` has failed after reaching the thresholds `(instances := 1000)` and `(branches := 1024)`, use `+verbose` to obtain diagnostic information
+Four.lean:55:8: error: `grind` has failed after reaching the thresholds `(instances := 1000)`, `(branches := 1024)`, and `(liaSteps := 10000)`, use `+verbose` to obtain diagnostic information
+Four.lean:80:6: error: failed to synthesize
+  Decidable
+    (∀ (b : Fin 78),
+      ↑b ∈ prefixList →
+        (¬↑b + 8 ∈ prefixList ∧ ¬↑b + 77 ∈ prefixList) ∧
+            (¬↑b + 47 ∈ prefixList ∧ ¬↑b + 48 ∈ prefixList) ∧
+              (¬↑b + 53 ∈ prefixList ∧ ¬↑b + 57 ∈ prefixList) ∧ ¬↑b + 69 ∈ prefixList ∧ ¬↑b + 72 ∈ prefixList ∨
+          (¬↑b + 1 ∈ prefixList ∧ ¬↑b + 2 ∈ prefixList) ∧
+              (¬↑b + 4 ∈ prefixList ∧ ¬↑b + 6 ∈ prefixList) ∧
+                (¬↑b + 36 ∈ prefixList ∧ ¬↑b + 38 ∈ prefixList) ∧ ¬↑b + 47 ∈ prefixList ∧ ¬↑b + 48 ∈ prefixList ∨
+            (¬↑b + 4 ∈ prefixList ∧ ¬↑b + 6 ∈ prefixList) ∧
+                (¬↑b + 18 ∈ prefixList ∧ ¬↑b + 26 ∈ prefixList) ∧
+                  (¬↑b + 36 ∈ prefixList ∧ ¬↑b + 38 ∈ prefixList) ∧ ¬↑b + 53 ∈ prefixList ∧ ¬↑b + 57 ∈ prefixList ∨
+              (¬↑b + 18 ∈ prefixList ∧ ¬↑b + 26 ∈ prefixList) ∧
+                (¬↑b + 36 ∈ prefixList ∧ ¬↑b + 38 ∈ prefixList) ∧
+                  (¬↑b + 47 ∈ prefixList ∧ ¬↑b + 48 ∈ prefixList) ∧ ¬↑b + 69 ∈ prefixList ∧ ¬↑b + 72 ∈ prefixList)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

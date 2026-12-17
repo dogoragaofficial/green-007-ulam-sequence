@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green007.Proofs.tableSize",
+    "Green007.Proofs.prefixStable",
+    "Green007.Proofs.oneRepresentation",
+    "Green007.Proofs.valueRule"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

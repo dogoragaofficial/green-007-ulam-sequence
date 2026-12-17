@@ -1,0 +1,16 @@
+{
+  "Challenge.lean": "d15fd1aae446550042479477837ac6eb7a6e0d41df49c8a68d6ecb3ea8e4ed72",
+  "Construction.lean": "4f3b6739b6c47406b73f70fdcc8c973af5094e5561d610f32647daea64a42de0",
+  "Counting.lean": "4b7a56eb9f741c79641cdb15764327d7fe070fa21903154811a4da26b430b88a",
+  "Enumeration.lean": "bac2016d95bab1e3081b5d0da0d80bdf1ac5fa54e3a874c74d27ae7fa10767b3",
+  "GapDefs.lean": "e527ff1d89b9be44513b2aae7e056d8c94b774c6738291e88f2e6d981e1aa624",
+  "Green007.lean": "3a10dff6ffbb3bd08ef5f06e103de87cf912d1dc5975d0a69f169e6b39df2464",
+  "IndependentRule.lean": "57bfb8f170ec8442ba0dc9cadc72f4f480ffa7edacaa3764adb3b32703144d6f",
+  "Indexing.lean": "ba7cf47b9b7ffbb28c7b823ec9f1c26b5274779f7853cb3d06548b6eace75b03",
+  "Solution.lean": "3daf101ae1f6a2f224535fd0ece9bc738091c0c6ac91ebedd80ca530be35e11c",
+  "claims.json": "903800d28d551f88b1a103d1407c15bc7e2ccf42a667b4cdab26159e749a8f87",
+  "comparator.json": "8337f1f066459ee1d14ba4445bf2ca8105bba29a095406a91f33209ec2193934",
+  "lake-manifest.json": "a330d7a558ec9064d6d0f27ac0a3dcbd7e1074d30546587bb09fc34c05252213",
+  "lakefile.toml": "21ec233833b4364b4146e2abc0aa3d6d28023f04254185129ff7474f8fd6ab50",
+  "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+}

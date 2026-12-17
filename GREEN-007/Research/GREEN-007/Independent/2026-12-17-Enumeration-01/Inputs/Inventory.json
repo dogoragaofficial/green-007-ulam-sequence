@@ -1,0 +1,102 @@
+{
+  "V1": {
+    "theorem": "Green007.Proofs.tableSize",
+    "scope": "For every natural N, the table through N has N+1 entries.",
+    "phase": "draft pending review"
+  },
+  "V2": {
+    "theorem": "Green007.Proofs.prefixStable",
+    "scope": "For all natural x ≤ N, the lookup for x in the table through N equals ulam x.",
+    "phase": "draft pending review"
+  },
+  "V3": {
+    "theorem": "Green007.Proofs.oneRepresentation",
+    "scope": "For every Boolean membership function s on naturals and every natural x, repCount s x equals one iff exactly one pair of positive members a < b of s has sum x.",
+    "phase": "draft pending review"
+  },
+  "V4": {
+    "theorem": "Green007.Proofs.valueRule",
+    "scope": "For every natural x, ulam x is true iff x is 1, x is 2, or x > 2 and exactly one pair of positive table members a < b has sum x.",
+    "phase": "draft pending review"
+  },
+  "E1": {
+    "theorem": "Green007.Proofs.greedyExists",
+    "scope": "Some function u from naturals to naturals satisfies the one-based Greedy predicate, including strict increase and all least-next conditions from index 2 onward.",
+    "phase": "registered only"
+  },
+  "E2": {
+    "theorem": "Green007.Proofs.unbounded",
+    "scope": "For each natural B there exists a natural x > B with ulam x true.",
+    "phase": "registered only"
+  },
+  "C1": {
+    "theorem": "Green007.Proofs.greedyToValues",
+    "scope": "Every Greedy u has exactly the true entries of ulam as its range on positive indices.",
+    "phase": "registered only"
+  },
+  "C2": {
+    "theorem": "Green007.Proofs.valuesToGreedy",
+    "scope": "Every u strictly increasing on positive indices whose positive-index range equals the true entries of ulam satisfies Greedy.",
+    "phase": "registered only"
+  },
+  "C3": {
+    "theorem": "Green007.Proofs.countCorrespondence",
+    "scope": "For every Greedy u, every natural N and every positive index i, i ≤ A(N) iff u(i) ≤ N.",
+    "phase": "registered only"
+  },
+  "G1": {
+    "theorem": "Green007.Proofs.naturalImpliesLower",
+    "scope": "For every Boolean set of naturals counted on [1,N], a strictly positive cut limit implies the eventual reciprocal lower bound.",
+    "phase": "registered only"
+  },
+  "G2": {
+    "theorem": "Green007.Proofs.lowerWithoutLimit",
+    "scope": "Some Boolean set of naturals counted on [1,N] satisfies that reciprocal bound but has no cut limit at all. The set need not be the Ulam set.",
+    "phase": "registered only"
+  },
+  "G3": {
+    "theorem": "Green007.Proofs.naturalCriterion",
+    "scope": "For each Boolean set s of naturals with C(N) its count on [1,N], a strictly positive cut limit is equivalent to the reciprocal lower bound together with the following condition. For each positive natural k some positive threshold works for all ordered M,N at or above it with k·C(M)·N < k·C(N)·M + M·N.",
+    "phase": "registered only"
+  },
+  "R1": {
+    "theorem": "Green007.Proofs.uniquePositive",
+    "scope": "For all Greedy u,v and every natural i with i ≥ 1, u i = v i. No constraint at index 0.",
+    "phase": "registered only"
+  },
+  "R2p": {
+    "theorem": "Green007.Proofs.pairShift",
+    "scope": "For every u : Nat → Nat and all natural n,x, UniqueIndexSum u n x iff OnePair (fun k => u (k+1)) n x.",
+    "phase": "registered only"
+  },
+  "R2a": {
+    "theorem": "Green007.Proofs.greedyShift",
+    "scope": "For every u : Nat → Nat, Greedy u iff IsUlam (fun k => u (k+1)).",
+    "phase": "registered only"
+  },
+  "R2b": {
+    "theorem": "Green007.Proofs.exactImage",
+    "scope": "For every v : Nat → Nat, IsUlam v iff there exists u with Greedy u and (fun k => u (k+1)) = v.",
+    "phase": "registered only"
+  },
+  "C4": {
+    "theorem": "Green007.Proofs.indexCard",
+    "scope": "For every Greedy u and every natural N there exists a list without repetition whose entries are exactly the positive i with u i ≤ N and whose length is A N.",
+    "phase": "registered only"
+  },
+  "C5": {
+    "theorem": "Green007.Proofs.valueCard",
+    "scope": "For every Greedy u and every natural N there exists a list without repetition whose entries are exactly the positive x ≤ N attained at a positive index of u and whose length is A N.",
+    "phase": "registered only"
+  },
+  "D1": {
+    "theorem": "Green007.Proofs.realBridge",
+    "scope": "For all C : Nat → Nat, PositiveNatural C iff there is a strictly positive real limit of (C N : ℝ) / (N : ℝ) as N tends to infinity.",
+    "phase": "registered only"
+  },
+  "D2": {
+    "theorem": "Green007.Proofs.anyRealBridge",
+    "scope": "For all C : Nat → Nat, (∃ d, RealCut d ∧ Converges C d) iff there is a real limit of (C N : ℝ) / (N : ℝ) as N tends to infinity, without requiring positivity.",
+    "phase": "registered only"
+  }
+}

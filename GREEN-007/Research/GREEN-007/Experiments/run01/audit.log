@@ -1,0 +1,6 @@
+PASS read back 1241888 nonseed rows and 176 block summaries including exact maxima, pooled sums and direct counts
+PASS jump list, edge counts and long gaps 96 late 62 of which right endpoint a>1024 37
+PASS pilot equal as bytes through 1048575
+late fraction first step >1024 0.014324962334533795
+fraction of late path distance for the five leading a values 0.5058890690090876
+term-file SHA256 9e8060b561f778e6c649a1d41fee08f4de3ba80a4b7b4355397c7f8e7a5b4fec

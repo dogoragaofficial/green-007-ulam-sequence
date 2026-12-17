@@ -1,0 +1,21 @@
+2026-12-17T12:40:57.7928033+01:00
+lean --version
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+lean -DwarningAsError=true -o Green007.olean Green007.lean
+lean -DwarningAsError=true -o GapDefs.olean GapDefs.lean
+lean -DwarningAsError=true -o ForceDefs.olean ForceDefs.lean
+lean -o Challenge.olean Challenge.lean
+Challenge.lean:7:8: warning: declaration uses `sorry`
+Challenge.lean:10:8: warning: declaration uses `sorry`
+Challenge.lean:13:8: warning: declaration uses `sorry`
+Challenge.lean:16:8: warning: declaration uses `sorry`
+lean -DwarningAsError=true Names.lean
+Green007.Gaps.Forcing.restrictCover (P : Nat → Prop) (i j : Nat) :
+  i ≤ j → Green007.Gaps.Forcing.Covered P j → Green007.Gaps.Forcing.Covered P i
+Green007.Gaps.Forcing.twoThreshold (h : Nat) :
+  (∀ (P : Nat → Prop), Green007.Gaps.Forcing.Covered P h → Green007.Gaps.Forcing.Two P h) ↔ 57 ≤ h
+Green007.Gaps.Forcing.fourThreshold (h : Nat) :
+  (∀ (P : Nat → Prop), Green007.Gaps.Forcing.Covered P h → Green007.Gaps.Forcing.Four P h) ↔ 77 ≤ h
+Green007.Gaps.Forcing.fourOnly (h : Nat) :
+  h ≤ 128 → Green007.Gaps.Forcing.Covered (fun v => v = 1 ∨ v = 2 ∨ v = 6 ∨ v = 36) h
+2026-12-17T12:41:01.3541262+01:00

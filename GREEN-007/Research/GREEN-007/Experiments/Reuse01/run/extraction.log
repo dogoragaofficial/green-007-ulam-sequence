@@ -1,0 +1,62 @@
++ date -Iseconds
+2026-12-17T13:10:05+01:00
++ uname -smr
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
++ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
++ g++ --version
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ python3 -VV
+Python 3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]
++ bash --version
+GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu)
+Copyright (C) 2025 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
++ sha256sum --version
+sha256sum (uutils coreutils) 0.8.0
++ sha256sum Protocol.md extract.sh extract.cpp inputs.sha256
+f2e52344e00580cebdd2bb5b56df1d370eb0a04170d0c07fc67d7d73f82fd9b2  Protocol.md
+d8387f0c214d9200087b78b4dd2fa830115d9403496c7f9c2dd62275f4082d56  extract.sh
+1b83febe5446aad4391d9f5f53faab1bab9cb6232271d2632b1a9ba19e7bf933  extract.cpp
+5a21b74e634a4009c0868a3b4981c7a1790ee11d7d91a9f596ef9d6fa6a6b714  inputs.sha256
+++ sha256sum ../../Lead/Gap02/Extend/run01/terms.tsv
+++ cut '-d ' -f1
+++ sed -n '1s/ .*//p' inputs.sha256
++ test f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2 = f22cf2f57902b7cc1894dd04e4d7e88fd33ba54a0ea927ddf2b0d8676da7ecb2
+++ sha256sum ../../Architect/GapForcing01/scan.tsv
+++ cut '-d ' -f1
+++ sed -n '2s/ .*//p' inputs.sha256
++ test 0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa = 0e077f18c8dcf779552eb7e443d014fb2d048c518c431d62da029886cc7eb0fa
++ g++ -std=c++20 -Wall -Wextra -Wpedantic -O3 extract.cpp -o run/extract
++ run/extract ../../Lead/Gap02/Extend/run01/terms.tsv ../../Architect/GapForcing01/scan.tsv run
+terms 4964115 last 67108825 gaps 7591 probes 1 2 3 4 6 8 11 13 16 18 26 28 36 38 47 48 53 57 62 69 72 77 82 87 97 99 102 106 114 126
+rows 227730 sum_R_from_file 34268631163 sparse_checks 148279179 no_double_upward 109 credit_rows 2065 first_mixed_0_1_2 201 68826 158703
+near probe checks 27394365 empty side lists 0
+
+real	0m4.818s
+user	0m1.058s
+sys	0m0.451s
++ sha256sum run/first.tsv run/near.tsv
+66a1b60e484cec678889ee75470a537227c30a9fae6465846327505c2011fb6d  run/first.tsv
+505038c14daedf8e6ceb656c1bea8d47cbba4d353fb0edafb03c92e2bdb747f2  run/near.tsv
++ date -Iseconds
+2026-12-17T13:10:12+01:00
