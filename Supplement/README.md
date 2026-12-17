@@ -11,6 +11,8 @@ The [two investigations into witness reuse](../GREEN-007/Research/START.md#what-
 
 ## Checking references in the literature supplement
 
+The [separate comparison ZIP](GREEN-007-Study04-Prior-Art.zip) contains the same 44 files listed in its [manifest](Literature/Study04-prior-art-20261217/Manifest.sha256) and the manifest itself. Its [assessment](Literature/Study04-prior-art-20261217/Review.md) covers the search through 17 December 2026. A search that finds no exact precedent cannot establish originality.
+
 The [search notes](Literature/Study04-prior-art-20261217/Search.md) explain the scope and limitations of the comparison. Run `python -B -X utf8 audit.py` from its folder to check the targets and bibliography without downloading external papers.
 
 The comparison was written in the original project directory. To resolve its relative paths, make a separate working copy of [the research project](../GREEN-007/Research/GREEN-007/) and copy the [comparison folder](Literature/Study04-prior-art-20261217/) into the working copy's `Literature/` directory, keeping the folder name. The 28 paths in `Internal.sha256` refer to the preserved project and are relative to the comparison folder. Leave the original archive tree unchanged for the main integrity check.
